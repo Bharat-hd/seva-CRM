@@ -8,11 +8,11 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 7,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Other,1,Industrial / Commercial,Unknown,Thane,Maharashtra,412,0,0,1,0.0,100536.00,0
 8,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 9,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3000.00,0.0,0
-10,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,1 BHK,Pune,Maharashtra,411,1,1,0,3000.00,0.0,0
+10,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,1 BHK,Pune,Maharashtra,411,1,1,0,3000.00,0.0,1
 11,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,2 BHK,Pune,Maharashtra,411,2,0,0,1700.00,0.0,0
 12,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
-13,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,3 BHK and Chember-5 nos,Pune,Maharashtra,411,1,0,0,4800.00,0.0,0
-14,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,2 BHK,Pune,Maharashtra,412,2,2,0,4000.00,0.0,0
+13,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,3 BHK and Chember-5 nos,Pune,Maharashtra,411,1,0,0,4800.00,0.0,1
+14,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,2 BHK,Pune,Maharashtra,412,2,2,0,4000.00,0.0,1
 15,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Other,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 16,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3999.99,0.0,0
 17,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2500.00,0.0,0
@@ -23,7 +23,7 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 23,1,Seva Facility Services Pvt Ltd  Pune,Organization,Other,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,2,0.0,92423.50,0
 24,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,as mentioned,Thane,Maharashta,993,1,0,0,1000.00,0.0,0
 25,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,Unknown,Thane,Maharashtra,421,0,0,0,0.0,0.0,0
-26,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Residential,Unknown,Unknown,Unknown,000,0,0,1,0.0,2400.00,0
+26,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Residential,Unknown,Unknown,Unknown,000,0,0,1,0.0,2400.00,1
 27,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Other,1,Industrial / Commercial,product sale,Pune,Maharashtra,412,1,0,1,2001.28,2001.28,0
 28,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 31,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,0,0.0,0.0,0
@@ -31,66 +31,66 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 33,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,2 BHK,Pune,Maharashtra,411,3,0,0,1800.00,0.0,0
 34,1,Seva Facility Services Pvt Ltd  Pune,Organization,Other,1,Unknown,Unknown,Ss,Ss,123,0,0,0,0.0,0.0,0
 35,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,ss,Test,Test,111,7,0,2,40516.57,5015.00,0
-36,1,Seva Facility Services Pvt Ltd  Pune,Organization,Other,1,Industrial / Commercial,single,Pune,Maharashtra,412,3,1,0,13920.00,0.0,0
+36,1,Seva Facility Services Pvt Ltd  Pune,Organization,Other,1,Industrial / Commercial,single,Pune,Maharashtra,412,3,1,0,13920.00,0.0,1
 37,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Residential / Owner,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-38,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
+38,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,1
 40,1,Seva Facility Services Pvt Ltd  Pune,Organization,Unknown,0,Industrial / Commercial,Unknown,Unknown,Unknown,000,0,0,3,0.0,16048.00,0
 43,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,59177.00,0
-44,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Society,Pune,Maharashtra,411,3,0,2,2733.33,42148.00,0
+44,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Society,Pune,Maharashtra,411,3,0,2,2733.33,42148.00,1
 45,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,nv,Pune,Maharashtra,411,2,0,0,4435.00,0.0,0
 46,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2.5 BHK,Pune,Maharashtra,412,1,0,0,2200.00,0.0,0
-47,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,2,0,0,2000.00,0.0,0
+47,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,2,0,0,2000.00,0.0,1
 48,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
-49,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 BHK,Pune,Maharashtra,411,1,1,0,9000.00,0.0,0
+49,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 BHK,Pune,Maharashtra,411,1,1,0,9000.00,0.0,1
 50,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,1,0.0,34975.20,0
 51,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,4000.00,0.0,0
 52,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Hyderabad,Telangana,500,0,0,3,0.0,203550.00,0
-53,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,4002.00,0.0,0
+53,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,4002.00,0.0,1
 54,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,single room,Nagpur,Maharashtra,440,1,0,0,900.00,0.0,0
 57,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
-58,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Commercial Society,Pune,Maharashtra,412,1,0,0,2500.00,0.0,0
+58,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Commercial Society,Pune,Maharashtra,412,1,0,0,2500.00,0.0,1
 59,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,37760.00,0
 60,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,0.00,0.0,0
 61,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,48321.00,0
-62,1,Seva Facility Services Pvt Ltd  Pune,Organization,Unknown,0,Industrial / Commercial,Unknown,Unknown,Unknown,000,0,0,1,0.0,25724.00,0
+62,1,Seva Facility Services Pvt Ltd  Pune,Organization,Unknown,0,Industrial / Commercial,Unknown,Unknown,Unknown,000,0,0,1,0.0,25724.00,1
 63,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,84960.00,0
 64,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,1,0.0,56000.00,0
-65,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,3,0.0,1680.00,0
-66,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,0
-67,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,At above address.,Pune,Maharashtra,412,1,0,0,3500.00,0.0,0
+65,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,3,0.0,1680.00,1
+66,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,1
+67,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,At above address.,Pune,Maharashtra,412,1,0,0,3500.00,0.0,1
 68,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Balcony Area,Pune,Maharashtra,411,1,0,0,1200.00,0.0,0
 69,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,11800.00,0
 70,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,3,0.0,275628.33,0
 71,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,1,0,0,6000.00,0.0,0
 72,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Chandrapur,Maharashtra,442,0,0,1,0.0,226560.00,0
-73,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,56640.00,0
+73,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,56640.00,1
 74,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,3,0.0,53296.67,0
-75,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,1,0,4999.98,0.0,0
-76,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,0
+75,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,1,0,4999.98,0.0,1
+76,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,1
 77,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,Unknown,Pune,Msfsdfas,123,0,0,0,0.0,0.0,0
-78,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,0
+78,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,1
 79,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Bunglow,Pune,Maharashtra,412,1,0,0,25000.00,0.0,0
-80,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,3400.00,0.0,0
+80,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,3400.00,0.0,1
 81,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,1,0.0,0.00,0
 82,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,1,0.0,249511.00,0
 83,1,Seva Facility Services Pvt Ltd  Pune,Organization,Unknown,1,Unknown,Unknown,Unknown,Unknown,000,0,0,3,0.0,31521.33,0
 84,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,400,0,0,1,0.0,277300.00,0
 85,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Residential,Row House,Pune,Maharashtra,412,2,1,0,4000.00,0.0,0
-86,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,1,0.0,94400.00,0
-87,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,1,0.0,141600.00,0
+86,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,1,0.0,94400.00,1
+87,1,Seva Facility Services Pvt Ltd  Pune,Unknown,Unknown,0,Unknown,Unknown,Unknown,Unknown,000,0,0,1,0.0,141600.00,1
 88,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2bhk,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
 89,1,Seva Facility Services Pvt Ltd  Pune,Organization,Unknown,1,Unknown,Unknown,Unknown,Unknown,000,0,0,2,0.0,22302.00,0
 90,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Resort,Pune,Maharashtra,412,2,0,1,6500.00,15000.00,0
-93,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,412,1,1,0,19824.00,0.0,0
+93,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,412,1,1,0,19824.00,0.0,1
 94,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,4500.00,0.0,0
-95,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,411,1,0,0,5900.00,0.0,0
+95,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,411,1,0,0,5900.00,0.0,1
 96,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,3000.00,0.0,0
-97,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3499.98,0.0,0
-98,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
+97,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3499.98,0.0,1
+98,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,1
 99,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,0,0,3000.00,0.0,0
-100,1,Seva Facility Services Pvt Ltd  Pune,Organization,Unknown,0,Industrial / Commercial,Unknown,Unknown,Unknown,000,1,0,1,7080.00,6490.00,0
-102,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3199.98,0.0,0
-103,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,0
+100,1,Seva Facility Services Pvt Ltd  Pune,Organization,Unknown,0,Industrial / Commercial,Unknown,Unknown,Unknown,000,1,0,1,7080.00,6490.00,1
+102,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3199.98,0.0,1
+103,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,1
 104,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,Office area 2200 sqft,Pune,Maharashtra,411,1,0,0,3540.00,0.0,0
 105,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 106,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,0,Pune,Maharashtra,413,1,0,2,1770.00,13511.00,0
@@ -98,27 +98,27 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 108,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,413,0,0,3,0.0,12744.00,0
 109,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,5,0.0,1746.40,0
 110,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Nashik,Maharashtra,422,0,0,1,0.0,15340.00,0
-111,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,1,0.0,151040.00,0
+111,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,1,0.0,151040.00,1
 112,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,2,0,0,2000.00,0.0,0
 113,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3999.99,0.0,0
 114,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,4956.00,0
-115,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Residential,3 BHK,Pune,Maharashtra,411,2,1,0,8000.00,0.0,0
+115,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Residential,3 BHK,Pune,Maharashtra,411,2,1,0,8000.00,0.0,1
 119,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,2800.00,0.0,0
 120,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,1,0,2800.00,0.0,0
 121,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,2850.00,0.0,0
 122,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,0,0.0,0.0,0
 125,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Unknown,Unknown,Fsdf,Sdfdfsa,000,0,0,0,0.0,0.0,0
 126,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Aurangabad,Maharashtra,431,0,0,4,0.0,38409.00,0
-127,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Unknown,Unknown,Ahmednagar,Maharashtra,414,0,0,1,0.0,32450.00,0
+127,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Unknown,Unknown,Ahmednagar,Maharashtra,414,0,0,1,0.0,32450.00,1
 128,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,2800.00,0.0,0
 129,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,1,0,0,3700.00,0.0,0
 130,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,12685.00,0
 131,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,0.00,0.0,0
-132,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,4000.00,0.0,0
-133,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,3000.00,0.0,0
+132,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,4000.00,0.0,1
+133,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,3000.00,0.0,1
 134,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 135,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Sq. Ft. 51741,Pune,Maharashtra,411,1,1,0,55460.00,0.0,0
-136,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,1,0,0,1500.00,0.0,0
+136,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,1,0,0,1500.00,0.0,1
 137,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,1,1,0,3399.99,0.0,0
 138,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Indore,Madhya Pradesh,452,1,0,0,1000.00,0.0,0
 139,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4999.98,0.0,0
@@ -130,46 +130,46 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 146,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3000.00,0.0,0
 147,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3799.98,0.0,0
 148,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,7906.00,0
-149,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,2,0.0,33040.00,0
+149,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,2,0.0,33040.00,1
 150,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,2,0.0,16520.00,0
 151,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,32000.00,0
-152,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Residential,Bunglow,Pune,Maharashtra,411,2,1,0,4250.00,0.0,0
+152,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Residential,Bunglow,Pune,Maharashtra,411,2,1,0,4250.00,0.0,1
 153,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,305856.00,0
 154,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Gurgaon,Haryana,122,0,0,1,0.0,199125.00,0
 155,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,412,0,0,11,0.0,31264.64,0
-156,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4500.00,0
+156,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4500.00,1
 157,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Hyderabad,Telangana,500,0,0,1,0.0,2360.00,0
-158,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,1,0.0,96288.00,0
-159,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,6490.00,0
+158,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,1,0.0,96288.00,1
+159,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,6490.00,1
 160,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 162,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Hyderabad,Telangana,500,0,0,1,0.0,115640.00,0
 163,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,9828.00,0
 164,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Hyderabad,Telangana,500,0,0,1,0.0,72216.00,0
 165,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,6,0.0,98726.67,0
-166,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,452,0,0,3,0.0,3520.33,0
+166,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,452,0,0,3,0.0,3520.33,1
 168,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Seawood,Maharashtra,400,0,0,1,0.0,7500.00,0
-169,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,3540.00,0
+169,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,3540.00,1
 172,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3999.99,0.0,0
-174,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,9440.00,0
-175,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,5428.00,0
+174,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,9440.00,1
+175,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,5428.00,1
 176,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Shirwal,Maharashtra,412,0,0,7,0.0,597842.79,0
-177,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,33320.00,0
+177,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,33320.00,1
 178,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Lonavala,Maharashtra,410,0,0,1,0.0,14160.00,0
 179,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Yadrav,Maharashtra,591,0,0,2,0.0,71803.00,0
 180,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Belagavi,Karnataka,590,0,0,1,0.0,64900.00,0
 181,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,441,0,0,0,0.0,0.0,0
 182,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,53808.00,0
 183,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,0
-184,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,1500.00,0.0,0
+184,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,1500.00,0.0,1
 185,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,1800.00,0.0,0
 186,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,4000.00,0.0,0
 187,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,1,0,3000.00,0.0,0
 188,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Hyderabad,Telangana,500,0,0,1,0.0,8260.00,0
-189,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,3,0.0,27454.67,0
+189,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,3,0.0,27454.67,1
 190,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 191,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3499.98,0.0,0
 192,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,3,0.0,56679.33,0
-193,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,0,0,2500.00,0.0,0
+193,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,0,0,2500.00,0.0,1
 194,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Chennai,Tamilnadu,600,0,0,2,0.0,31152.00,0
 195,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,8850.00,0
 196,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Chennai,Tamilnadu,600,0,0,2,0.0,31152.00,0
@@ -180,24 +180,24 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 201,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,0
 202,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Chennai,Tamilnadu,600,0,0,1,0.0,13570.00,0
 203,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3999.99,0.0,0
-204,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3000.00,0.0,0
+204,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3000.00,0.0,1
 205,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,4000.00,0.0,0
-206,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
-207,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,Unknown,Gujarat,Gujarat,384,0,0,7,0.0,202032.86,0
-209,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,Unknown,Dhule,Maharastra,424,0,0,1,0.0,177000.00,0
+206,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,1
+207,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,Unknown,Gujarat,Gujarat,384,0,0,7,0.0,202032.86,1
+209,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,Unknown,Dhule,Maharastra,424,0,0,1,0.0,177000.00,1
 210,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,Unknown,Punjab,Punjab,144,0,0,1,0.0,705640.00,0
-211,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,4,0.0,37258.50,0
-212,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,83072.00,0
-213,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Dombivali (W),Maharashtra,421,0,0,1,0.0,101008.00,0
-214,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,411,3,3,1,42400.00,150096.00,0
+211,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,4,0.0,37258.50,1
+212,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,83072.00,1
+213,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Dombivali (W),Maharashtra,421,0,0,1,0.0,101008.00,1
+214,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,411,3,3,1,42400.00,150096.00,1
 215,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,Unknown,Gujarat,Gujarat,384,0,0,1,0.0,705640.00,0
 216,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,146320.00,0
 217,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Unknown,Unknown,Safdsaf,Sfsaf,456,0,0,0,0.0,0.0,0
 218,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 219,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-220,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,2,0.0,23550.00,0
+220,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,2,0.0,23550.00,1
 221,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,3,0.0,10230.00,0
-222,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,50529.00,0
+222,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,50529.00,1
 223,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 224,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 225,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
@@ -210,76 +210,76 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 233,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pimpri-Chinchwad,Maharashtra,412,0,0,1,0.0,1800.00,0
 234,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,400,0,0,1,0.0,126024.00,0
 235,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-236,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,20414.00,0
+236,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,20414.00,1
 237,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 238,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 239,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 240,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,27022.00,0
-241,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Row House,Pune,Maharashtra,410,1,1,0,4999.98,0.0,0
+241,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Row House,Pune,Maharashtra,410,1,1,0,4999.98,0.0,1
 242,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,2,0.0,10620.00,0
 243,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,10620.00,0
-244,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,63513.50,0
-245,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,1,0.0,29028.00,0
+244,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,63513.50,1
+245,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,1,0.0,29028.00,1
 246,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,1800.00,0.0,0
 247,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3499.98,0.0,0
 248,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 249,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,4130.00,0
 250,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,3000.00,0.0,0
-251,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHk,Pune,Maharashtra,411,1,1,0,3499.98,0.0,0
-255,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,"3 BHk- we will area cover kitchen, drainage balcony area only spray treatment",Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
+251,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHk,Pune,Maharashtra,411,1,1,0,3499.98,0.0,1
+255,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,"3 BHk- we will area cover kitchen, drainage balcony area only spray treatment",Pune,Maharashtra,411,1,0,0,2000.00,0.0,1
 256,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,10620.00,0
 257,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1200.00,0.0,0
 258,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4999.98,0.0,0
 259,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHk,Pune,Maharashtra,411,2,1,0,2250.00,0.0,0
 260,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1400.00,0.0,0
-261,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,3999.99,0.0,0
+261,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,3999.99,0.0,1
 262,7,Seva Facility Services Pvt Ltd Hyderabad,Organization,Manager,1,Unknown,Unknown,Hyderabad,Telangana,500,0,0,2,0.0,39854.50,0
 263,11,Seva Facility Services Pvt Ltd Vashi,Organization,Sales / Coordinator,1,Unknown,Unknown,Satara,Maharashtra,415,0,0,1,0.0,29500.00,0
-264,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,3000.01,0.0,0
+264,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,3000.01,0.0,1
 265,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,2242.00,0
-266,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,3,0.0,21240.00,0
-267,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,452,0,0,2,0.0,1711.00,0
-268,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Durgapur,West Bengal,713,0,0,1,0.0,1168200.00,0
+266,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,3,0.0,21240.00,1
+267,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,452,0,0,2,0.0,1711.00,1
+268,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Durgapur,West Bengal,713,0,0,1,0.0,1168200.00,1
 269,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,4000.00,0.0,0
 270,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,67968.00,0
 271,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,34220.00,0
 272,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,0
-273,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1500.00,0.0,0
+273,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1500.00,0.0,1
 274,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1700.00,0.0,0
 275,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1BHK,Pune,Maharashtra,412,1,0,0,1500.00,0.0,0
 276,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,18762.00,0
-277,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,73750.00,0
+277,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,73750.00,1
 278,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1BHK,Pune,411033,411,1,1,0,3000.00,0.0,0
-279,10,Seva Facility Services Pvt Ltd Nagpur 2,Individual,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,2000.00,0
+279,10,Seva Facility Services Pvt Ltd Nagpur 2,Individual,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,2000.00,1
 282,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-283,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Navi Mumbai,Maharashtra,410,0,0,1,0.0,61950.00,0
+283,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Navi Mumbai,Maharashtra,410,0,0,1,0.0,61950.00,1
 284,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,2800.00,0.0,0
 285,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,2,1,0,3500.00,0.0,0
-286,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
+286,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,1
 287,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
 288,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
-289,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,3999.99,0.0,0
+289,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,3999.99,0.0,1
 290,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,271.40,0
-291,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,18880.00,0
+291,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,18880.00,1
 292,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,3500.00,0.0,0
 293,10,Seva Facility Services Pvt Ltd Nagpur 2,Organization,Manager,1,Industrial / Commercial,Unknown,Nagpur,Maharashtra,441,0,0,1,0.0,344560.00,0
 294,7,Seva Facility Services Pvt Ltd Hyderabad,Organization,Manager,1,Unknown,Unknown,Hyderabad,Telangana,500,0,0,1,0.0,70800.00,0
-295,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,132000.00,0
-296,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,9440.00,0
+295,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,132000.00,1
+296,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,9440.00,1
 297,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,106200.00,0
 298,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,42480.00,0
 299,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,36816.00,0
 300,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,1,0,1,21240.00,28320.00,0
-301,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,at above address,Pune,Maharashtra,411,1,0,1,3500.00,3500.00,0
+301,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,at above address,Pune,Maharashtra,411,1,0,1,3500.00,3500.00,1
 302,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,28886164.00,0
 303,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Banglore,Karnataka,560,0,0,1,0.0,696200.00,0
-304,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Raigad,Maharashtra,412,0,0,1,0.0,1840800.00,0
+304,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Raigad,Maharashtra,412,0,0,1,0.0,1840800.00,1
 307,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,2,0.0,4663360.00,0
 309,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,1,0.0,120360.00,0
 310,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Residential,2BHK,Pune,Maharashtra,411,2,1,0,2250.00,0.0,0
 311,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Society,Chinchwad,Maharashtra,411,2,1,1,22400.00,22400.00,0
 312,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Cbd Belapur,Maharashtra,400,0,0,1,0.0,5900.00,0
-313,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Residential,2 BHK,Pune,Maharahastra,412,3,3,0,1333.33,0.0,0
+313,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Residential,2 BHK,Pune,Maharahastra,412,3,3,0,1333.33,0.0,1
 314,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3BHK,Pune,Maharashtra,412,1,1,0,4999.98,0.0,0
 319,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1RK,Pune,Maharashtra,412,1,1,0,2500.00,0.0,0
 322,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,0,0.0,0.0,0
@@ -287,13 +287,13 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 324,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 325,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,412101,412,1,0,0,1800.00,0.0,0
 326,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,2BHK,Thane,Maharashtra,421,1,0,0,1200.00,0.0,0
-327,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,5310.00,0
+327,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,5310.00,1
 328,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Industrial / Commercial,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,23541.00,0
-329,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Bengaluru,Karnataka,560,0,0,2,0.0,170215.00,0
+329,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Bengaluru,Karnataka,560,0,0,2,0.0,170215.00,1
 330,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,4000.00,0.0,0
 331,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,5,0.0,29193.20,0
 332,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,At above address,Pune,Maharashtra,412,1,0,0,0.00,0.0,0
-333,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4500.00,0.0,0
+333,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4500.00,0.0,1
 334,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2BHk,Pune,Maharashtra,412,5,4,0,10400.00,0.0,0
 335,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,company,Pune,Maharashtra,411,3,0,1,944.00,16992.00,0
 336,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Bunglow,Pune,Maharashtra,410,1,0,0,9100.00,0.0,0
@@ -301,121 +301,121 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 338,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,2,2,0,3700.00,0.0,0
 339,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3000.00,0.0,0
 340,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,24000.00,0
-341,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,"Kaimur, Kaimur (Bhabua)",Bihar,821,0,0,2,0.0,309750.00,0
+341,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,"Kaimur, Kaimur (Bhabua)",Bihar,821,0,0,2,0.0,309750.00,1
 342,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,1bhk,Bhiwandi,Maharashtra,421,1,0,0,1000.00,0.0,0
-343,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3BHK,Pune,Maharashtra,411,1,0,0,2300.00,0.0,0
+343,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3BHK,Pune,Maharashtra,411,1,0,0,2300.00,0.0,1
 344,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Ratnagiri,Maharashtra,415,0,0,1,0.0,781012.50,0
 345,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,54811.00,0
-346,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,258093.14,0
+346,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,258093.14,1
 347,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,4.5BHK,Pune,Maharashtra,411,1,0,0,5400.00,0.0,0
 351,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,967600.00,0
 352,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,412101,412,2,0,0,2200.00,0.0,0
-353,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,1430750.00,0
+353,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,1430750.00,1
 354,11,Seva Facility Services Pvt Ltd Vashi,Individual,Sales / Coordinator,1,Residential,Unknown,Pudukkottai,Puducherry,605,1,0,0,7316.00,0.0,0
 355,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Residential,3 BHK,Pune,Maharashtra,411,1,1,0,5499.99,0.0,0
-356,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,23600.00,0
+356,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,23600.00,1
 357,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,2000.00,0
 358,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1300.00,0.0,0
 359,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Panvel,Maharashtra,410,0,0,1,0.0,47200.00,0
 360,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,23482.00,0
 361,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,127440.00,0
-362,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,1,0,0,1200.00,0.0,0
+362,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,1,0,0,1200.00,0.0,1
 364,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Navi Mumbai,Maharashtra,400,0,0,2,0.0,14514.00,0
-365,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,62705.20,0
-366,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharshtra,412,1,0,0,1700.00,0.0,0
+365,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,62705.20,1
+366,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharshtra,412,1,0,0,1700.00,0.0,1
 367,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Institutional,Unknown,Pune,Maharashtra,411,0,0,1,0.0,2950.00,0
 368,9,Seva Facility Services Pvt Ltd Nagpur 1,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,0.00,0
 369,7,Seva Facility Services Pvt Ltd Hyderabad,Organization,Manager,1,Industrial / Commercial,Unknown,Hyderabad,Telangana,500,0,0,1,0.0,74340.00,0
 370,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,2800.00,0.0,0
-371,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,35400.00,0
+371,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,35400.00,1
 372,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,8000.00,0
-373,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,50976.00,0
-374,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,at above address,Pune,Maharashtra,412,1,0,0,3500.00,0.0,0
-375,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Anand,Gujarat,388,0,0,3,0.0,1193373.33,0
+373,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,50976.00,1
+374,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,at above address,Pune,Maharashtra,412,1,0,0,3500.00,0.0,1
+375,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Anand,Gujarat,388,0,0,3,0.0,1193373.33,1
 376,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,31978.00,0
-377,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,2800.00,0.0,0
-378,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2.5 BHK,Pune,Maharshtra,412,1,1,0,3999.99,0.0,0
+377,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,2800.00,0.0,1
+378,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2.5 BHK,Pune,Maharshtra,412,1,1,0,3999.99,0.0,1
 380,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Raigad,Maharashtra,402,0,0,1,0.0,15000.00,0
-381,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,2,0.0,40120.00,0
+381,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,2,0.0,40120.00,1
 382,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Dharwad,Karnataka,580,0,0,1,0.0,4484.00,0
 383,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,28320.00,0
 384,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Residential,Unknown,Mumbai,Maharashtra,421,1,0,2,34220.00,18437.50,0
-385,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 Bed Room only,Pune,Maharashtra,412,1,0,0,2300.00,0.0,0
-386,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharshtra,411,0,0,1,0.0,127600.00,0
-387,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,2,0.0,7965.00,0
-388,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,4,0.0,238950.00,0
+385,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 Bed Room only,Pune,Maharashtra,412,1,0,0,2300.00,0.0,1
+386,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharshtra,411,0,0,1,0.0,127600.00,1
+387,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,2,0.0,7965.00,1
+388,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,4,0.0,238950.00,1
 389,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,1400.00,0.0,0
 390,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 391,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,9000.00,0
-392,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,3,0.0,94400.00,0
-393,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,0
+392,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,3,0.0,94400.00,1
+393,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,1
 394,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,4,0.0,13511.00,0
 395,7,Seva Facility Services Pvt Ltd Hyderabad,Organization,Manager,1,Unknown,Unknown,Hyderabad,Telangana,502,0,0,1,0.0,187089.00,0
-396,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Bhopal,Madhya Pradesh,462,0,0,3,0.0,3458285.00,0
-397,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Kutch,Gujarat,370,0,0,1,0.0,21004.00,0
+396,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Bhopal,Madhya Pradesh,462,0,0,3,0.0,3458285.00,1
+397,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Kutch,Gujarat,370,0,0,1,0.0,21004.00,1
 398,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Mundargi,Karnataka,582,0,0,1,0.0,77880.00,0
 399,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Nashik,Maharashtra,422,0,0,3,0.0,63523.33,0
-400,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Industrial / Commercial,Unknown,Amravati,Maharashtra,444,0,0,2,0.0,25901.00,0
-401,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,at above address,Pune,Maharashtra,412,1,0,0,1400.00,0.0,0
+400,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Industrial / Commercial,Unknown,Amravati,Maharashtra,444,0,0,2,0.0,25901.00,1
+401,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,at above address,Pune,Maharashtra,412,1,0,0,1400.00,0.0,1
 402,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4130.00,0
-403,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,3,0.0,33541.50,0
+403,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,3,0.0,33541.50,1
 404,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Unknown,Unknown,Dharuhera,Haryana,123,0,0,1,0.0,364711.45,0
 405,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,53808.00,0
-406,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3500.00,0.0,0
+406,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3500.00,0.0,1
 407,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2250.00,0.0,0
-408,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1400.00,0.0,0
+408,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1400.00,0.0,1
 409,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 bhk,Pune,Maharashtra,000,1,1,0,1333.33,0.0,0
 410,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3500.00,0.0,0
-411,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1200.00,0.0,0
+411,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1200.00,0.0,1
 412,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,2,0.0,56640.00,0
 413,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,1770.00,0
 414,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,8614.00,0
 415,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Ahmednagar,Gujrat,364,0,0,3,0.0,105413.33,0
 416,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,2,0.0,56758.00,0
 417,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,92984.00,0
-418,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Residential,Unknown,Thane,Maharashtra,421,0,0,1,0.0,78824.00,0
-419,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,35754.00,0
+418,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Residential,Unknown,Thane,Maharashtra,421,0,0,1,0.0,78824.00,1
+419,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,35754.00,1
 420,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 421,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Shop,Pune,Maharashtra,411,1,1,1,18000.00,18000.00,0
 422,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Khed,Maharashtra,412,0,0,2,0.0,59295.00,0
-423,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7670.00,0
+423,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7670.00,1
 424,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1500.00,0.0,0
 425,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,114800.00,0
-426,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,1,0,1,8400.00,21000.00,0
+426,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,1,0,1,8400.00,21000.00,1
 427,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,5900.00,0
-428,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,24072.00,0
+428,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,24072.00,1
 429,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,3,0.0,50740.00,0
 430,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2BHK,Pune,Maharashtra,412,2,2,0,4000.00,0.0,0
 433,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,835440.00,0
-434,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Hospital,Pune,Maharashtra,411,2,1,1,17700.00,35400.00,0
-435,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,90624.00,0
+434,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Hospital,Pune,Maharashtra,411,2,1,1,17700.00,35400.00,1
+435,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,90624.00,1
 436,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Bunglow,Pune,Maharashtra,412,1,0,1,105020.00,114000.00,0
-437,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,2,0.0,8850.00,0
+437,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,2,0.0,8850.00,1
 438,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,4,0.0,50589.55,0
-443,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,43660.00,0
-444,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Dist ; Sangareddy,Telangana,502,0,0,2,0.0,461380.00,0
+443,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,43660.00,1
+444,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Dist ; Sangareddy,Telangana,502,0,0,2,0.0,461380.00,1
 445,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,1,0,0,9000.00,0.0,0
 446,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,1,0,0,3000.00,0.0,0
-447,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Alwar,Rajasthan,301,0,0,1,0.0,52274.00,0
+447,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Alwar,Rajasthan,301,0,0,1,0.0,52274.00,1
 448,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,17700.00,0
 449,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,950 sqft,Pune,Maharashtra,411,1,1,0,4999.98,0.0,0
 451,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3499.98,0.0,0
 452,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,184080.00,0
-453,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7670.00,0
+453,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7670.00,1
 454,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,4130.00,0
 455,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Pune,Maharashtra,410,1,0,0,2000.00,0.0,0
 456,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,59472.00,0
-457,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,45725.00,0
+457,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,45725.00,1
 458,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Termite,Pune,Maharashtra,411,1,0,1,5500.00,7080.00,0
 459,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
 460,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2200.00,0.0,0
-462,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,0
+462,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,1
 463,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,2BHK,Thane,Maharashtra,400,1,0,0,1200.00,0.0,0
 464,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Bharuch,Gujarat,392,0,0,4,0.0,30975.00,0
 465,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,350.00,0
-466,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,0
-467,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2Bhk,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
-468,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,400,0,0,1,0.0,104784.00,0
+466,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3999.99,0.0,1
+467,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2Bhk,Pune,Maharashtra,412,1,0,0,2000.00,0.0,1
+468,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,400,0,0,1,0.0,104784.00,1
 469,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,400,0,0,1,0.0,104784.00,0
 470,6,Seva Facility Services Pvt Ltd - Baramati,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,413,0,0,0,0.0,0.0,0
 471,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4720.00,0
@@ -430,44 +430,44 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 482,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Raigad,Maharashtra,410,0,0,1,0.0,531000.00,0
 483,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,28.80,0
 484,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,1,0,2599.98,0.0,0
-485,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,62776.00,0
+485,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,62776.00,1
 486,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At about address,Pune,Maharashtra,412,1,0,0,0.00,0.0,0
 487,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2bhk,Pune,Maharashtra,412,1,1,0,0.00,0.0,0
-488,1,Seva Facility Services Pvt Ltd  Pune,Organization,Other,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,354000.00,0
-489,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,3699.99,0.0,0
+488,1,Seva Facility Services Pvt Ltd  Pune,Organization,Other,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,354000.00,1
+489,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,3699.99,0.0,1
 490,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,1,0,1,90000.00,106200.00,0
-491,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,47200.00,0
-492,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 Bhk,Pune,Maharashtra,412,1,1,0,3000.00,0.0,0
-497,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,office,Pune,Maharashtra,411,1,1,1,8496.00,25488.00,0
+491,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,47200.00,1
+492,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 Bhk,Pune,Maharashtra,412,1,1,0,3000.00,0.0,1
+497,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,office,Pune,Maharashtra,411,1,1,1,8496.00,25488.00,1
 498,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,6490.00,0
 499,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Dombivali East,Maharashtra,421,0,0,1,0.0,28320.00,0
-500,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,1bhk,Thane,Maharashtra,421,1,0,0,1200.00,0.0,0
+500,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,1bhk,Thane,Maharashtra,421,1,0,0,1200.00,0.0,1
 501,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,2,0.0,32863.00,0
 502,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,126024.00,0
 503,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,4,0.0,51639.75,0
-504,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,104076.00,0
+504,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,104076.00,1
 505,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Nashik,Maharashtra,422,0,0,6,0.0,65064.97,0
 506,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,410,1,1,4,62400.00,45046.50,0
 507,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,41064.00,0
 508,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4500.00,0.0,0
 509,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,2,0.0,7375.00,0
-510,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,64900.00,0
-511,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Dharwad,Karnataka,582,0,0,1,0.0,18124.80,0
+510,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,64900.00,1
+511,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Dharwad,Karnataka,582,0,0,1,0.0,18124.80,1
 512,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,3,0.0,46806.67,0
 513,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,5,0.0,240944.20,0
 514,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
 516,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,2700.00,0.0,0
-517,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1Bhk,Pune,Maharashtra,412,1,0,0,3000.00,0.0,0
-518,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharshtra,412,1,0,0,1400.00,0.0,0
+517,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1Bhk,Pune,Maharashtra,412,1,0,0,3000.00,0.0,1
+518,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharshtra,412,1,0,0,1400.00,0.0,1
 519,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Solapur,Maharashtra,413,0,0,4,0.0,175820.00,0
 520,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2Bhk,Pune,Maharashtra,412,1,1,0,4000.00,0.0,0
 521,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,410,0,0,2,0.0,32745.00,0
-522,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,967.60,0
+522,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,967.60,1
 523,6,Seva Facility Services Pvt Ltd - Baramati,Individual,Manager,1,Unknown,Unknown,Baramati,Maharashtra,413,0,0,1,0.0,7434.00,0
-524,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Institutional,Unknown,Pune,Maharashtra,412,1,0,0,3000.00,0.0,0
-525,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,415,0,0,1,0.0,65136.00,0
+524,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Institutional,Unknown,Pune,Maharashtra,412,1,0,0,3000.00,0.0,1
+525,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,415,0,0,1,0.0,65136.00,1
 526,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,100890.00,0
-527,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,411,1,0,3,3900.00,87792.00,0
+527,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,411,1,0,3,3900.00,87792.00,1
 528,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,179950.00,0
 529,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Residential,Unknown,Thane,Maharashtra,421,0,0,1,0.0,47200.00,0
 530,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,400,0,0,5,0.0,146036.80,0
@@ -477,113 +477,113 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 534,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1.5 BHK,Pune,Maharashtra,411,1,0,0,3000.00,0.0,0
 535,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1BHK,Pune,412105,412,1,1,0,2700.00,0.0,0
 536,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,412105.,412,1,1,0,2700.00,0.0,0
-538,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,94370.50,0
-539,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Other,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,106200.00,0
+538,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,94370.50,1
+539,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Other,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,106200.00,1
 540,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,1BHK,Kalyan,Maharashtra,421,1,0,0,1000.00,0.0,0
 541,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,5900.00,0
-542,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,2,0.0,6985.60,0
+542,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,2,0.0,6985.60,1
 543,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,58410.00,0
 544,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Residential,Unknown,Satara,Maharashtra,415,0,0,1,0.0,113280.00,0
-545,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,2800.00,0.0,0
+545,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,2800.00,0.0,1
 546,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,3,0.0,19156.67,0
 547,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,28320.00,0
-548,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,26904.00,0
-549,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4400.00,0
+548,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,26904.00,1
+549,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4400.00,1
 550,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,2,0,0,2050.00,0.0,0
 551,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,80240.00,0
 552,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,23364.00,0
 553,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Common area,Pune,Maharashtra,411,1,0,4,2100.00,23800.00,0
 554,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,52864.00,0
 555,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2bhk,Pune,Maharashtra,411,1,1,0,3699.00,0.0,0
-556,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,4189.00,0
+556,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,4189.00,1
 557,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,West Bengal,Maharashtra,713,0,0,1,0.0,48380.00,0
-558,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,1,0.0,203904.00,0
+558,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,1,0.0,203904.00,1
 559,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,6000.00,0.0,0
 560,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Khachrod,Madhya Pradesh,412,0,0,2,0.0,70210.00,0
 561,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2Bhk,Pune,Maharashtra,412,2,0,0,4000.00,0.0,0
 562,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,2,0.0,91332.00,0
 563,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,2,0.0,6844.00,0
-564,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,44722.00,0
+564,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,44722.00,1
 566,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,24780.00,0
-567,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Bungalow,Pune,Maharashtra,412,1,0,2,4000.00,28040.00,0
-568,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Unknown,Unknown,Thane,Maharashtra,410,0,0,1,0.0,6908.00,0
+567,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Bungalow,Pune,Maharashtra,412,1,0,2,4000.00,28040.00,1
+568,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Unknown,Unknown,Thane,Maharashtra,410,0,0,1,0.0,6908.00,1
 569,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,4130.00,0
 570,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,1,Pune,Maharashtra,411,1,0,1,8000.00,9440.00,0
 571,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 572,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 573,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,20650.00,0
 574,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Shirwal,Shirwal,000,0,0,2,0.0,36580.00,0
-575,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,5310.00,0
-576,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,4000.00,0.0,0
-579,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,1,0,1,12800.00,15104.00,0
-580,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2Bhk,Pune,Maharashtra,412,2,0,0,1000.00,0.0,0
-581,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai,Maharashtra,400,0,0,5,0.0,60274.40,0
+575,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,5310.00,1
+576,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,4000.00,0.0,1
+579,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,1,0,1,12800.00,15104.00,1
+580,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2Bhk,Pune,Maharashtra,412,2,0,0,1000.00,0.0,1
+581,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai,Maharashtra,400,0,0,5,0.0,60274.40,1
 582,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,8,0.0,126639.08,0
 583,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,1,0,4200.00,0.0,0
 584,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,484272.00,0
 585,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,400,0,0,1,0.0,19116.00,0
 588,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,411017,411,1,0,0,2000.00,0.0,0
-591,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,12980.00,0
-593,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,184800.00,0
-594,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,3,0.0,10368.27,0
+591,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,12980.00,1
+593,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,184800.00,1
+594,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,3,0.0,10368.27,1
 595,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 Bhk,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 596,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 Rooms,Pune,Maharashtra,411,1,0,0,5500.00,0.0,0
 597,14,Seva Facility Services Pvt Ltd Aurangabad,Individual,Manager,1,Unknown,Unknown,Aurangabad,Maharashtra,411,0,0,1,0.0,54280.00,0
-598,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,North Goa,Maharashtra,403,0,0,1,0.0,50400.00,0
+598,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,North Goa,Maharashtra,403,0,0,1,0.0,50400.00,1
 599,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,84960.00,0
 600,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,2800.00,0.0,0
 601,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
-602,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,at above address,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
-603,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,3799.98,0.0,0
+602,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,at above address,Pune,Maharashtra,412,1,0,0,2000.00,0.0,1
+603,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,3799.98,0.0,1
 604,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,45600.00,0
 605,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,1,0,0,1300.00,0.0,0
-606,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,88500.00,0
+606,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,88500.00,1
 607,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,12390.00,0
 608,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,6000.00,0.0,0
-611,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharrashtra,410,0,0,2,0.0,62663.90,0
+611,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharrashtra,410,0,0,2,0.0,62663.90,1
 612,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,106200.00,0
 613,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Solapur,Maharashtra,413,0,0,0,0.0,0.0,0
 614,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,4200.00,0.0,0
-615,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,48144.00,0
-616,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,414,0,0,1,0.0,107616.00,0
+615,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,48144.00,1
+616,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,414,0,0,1,0.0,107616.00,1
 617,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Bengaluru,Karnataka,560,0,0,1,0.0,573480.00,0
 620,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,400,0,0,2,0.0,1336515.20,0
 621,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,4000.00,0.0,0
 622,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,0,0,3000.00,0.0,0
-623,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,421,0,0,1,0.0,169920.00,0
-624,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Residential,Unknown,Pune,Maharashtra,411,3,1,9,333.93,3601.91,0
+623,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,421,0,0,1,0.0,169920.00,1
+624,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Residential,Unknown,Pune,Maharashtra,411,3,1,9,333.93,3601.91,1
 625,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,0
-626,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,2,0.0,348336.00,0
+626,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,2,0.0,348336.00,1
 627,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Pune,Maharashtra,411,2,0,0,1800.00,0.0,0
-630,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
+630,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,1
 633,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,1,0.0,27200.00,0
 634,11,Seva Facility Services Pvt Ltd Vashi,Organization,Sales / Coordinator,1,Residential,Unknown,Hyderabad,Telangana,500,0,0,1,0.0,14160.00,0
 638,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,2,0.0,212400.00,0
 640,11,Seva Facility Services Pvt Ltd Vashi,Individual,Sales / Coordinator,1,Residential,Unknown,Chennai,Tamil Nadu,600,0,0,1,0.0,42480.00,0
-641,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
-642,11,Seva Facility Services Pvt Ltd Vashi,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Balangir,Odisha,767,0,0,1,0.0,53690.00,0
-643,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,36000.00,0
+641,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1,Pune,Maharashtra,411,1,0,0,2000.00,0.0,1
+642,11,Seva Facility Services Pvt Ltd Vashi,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Balangir,Odisha,767,0,0,1,0.0,53690.00,1
+643,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,36000.00,1
 644,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2360.00,0.0,0
 645,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1500.00,0.0,0
 646,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,0,0,3000.00,0.0,0
-647,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4130.00,0
+647,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4130.00,1
 648,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,0,0.0,0.0,0
-649,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1300.00,0.0,0
+649,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1300.00,0.0,1
 650,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Hyderabad,500,0,0,2,0.0,160480.00,0
-651,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Industrial / Commercial,Unknown,Banglore,Karanata,560,0,0,1,0.0,141600.00,0
+651,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Industrial / Commercial,Unknown,Banglore,Karanata,560,0,0,1,0.0,141600.00,1
 652,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4000.00,0
 653,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 654,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
-655,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,114696.00,0
+655,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,114696.00,1
 656,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharshtra,412,1,0,0,7000.00,0.0,0
 657,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,413,0,0,1,0.0,10620.00,0
-658,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,2,0.0,42372.00,0
+658,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,2,0.0,42372.00,1
 659,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Vadodara,Gujarat,389,0,0,2,0.0,128030.00,0
-660,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,4130.00,0
-661,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,210099.00,0
+660,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,4130.00,1
+661,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,210099.00,1
 662,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
-663,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2.5 BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
-664,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,25000.00,0
+663,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2.5 BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,1
+664,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,25000.00,1
 665,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,141246.00,0
 666,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Aurangabad,Maharashtra,423,0,0,2,0.0,151984.00,0
 668,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,18832.80,0
@@ -596,34 +596,34 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 675,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharahstra,411,0,0,1,0.0,27000.00,0
 676,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,3,0.0,20905.67,0
 677,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3499.98,0.0,0
-678,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,15000.00,0
+678,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,15000.00,1
 679,12,Seva Facility Services Pvt Ltd HO,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Maheshwaram Mandal,Hyderabad,501,0,0,1,0.0,312700.00,0
-680,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,401,0,0,1,0.0,280840.00,0
-681,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2.5 BHK,Pune,Maharashtra,412,2,2,0,3799.98,0.0,0
+680,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,401,0,0,1,0.0,280840.00,1
+681,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2.5 BHK,Pune,Maharashtra,412,2,2,0,3799.98,0.0,1
 682,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,1850.00,0.0,0
 683,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Residential,Unknown,Pune,Maharashtra,411,2,2,0,250000.00,0.0,0
 684,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,22800.00,0
 685,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,2,1,0,1250.00,0.0,0
 688,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Residential,Unknown,Thane,Maharashtra,400,0,0,1,0.0,18998.00,0
-689,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,32400.00,0
+689,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,32400.00,1
 690,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,19790.00,0
 691,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3499.98,0.0,0
-692,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 RK,Pune,Maharashtra,411,1,0,0,1500.00,0.0,0
+692,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 RK,Pune,Maharashtra,411,1,0,0,1500.00,0.0,1
 693,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,410,0,0,0,0.0,0.0,0
-694,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,53100.00,0
+694,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,53100.00,1
 695,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
 696,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,1600.00,0.0,0
 697,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,6372.00,0
-698,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,77172.00,0
+698,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,77172.00,1
 699,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Purulia,West Bengal,700,0,0,2,0.0,53690.00,0
-700,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,113280.00,0
+700,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,113280.00,1
 701,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Balangir,Odisha,751,0,0,1,0.0,192340.00,0
 702,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Ahmednagar,Maharashtra,414,1,0,0,11800.00,0.0,0
-703,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,33040.00,0
+703,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,33040.00,1
 704,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Karnataka,560,0,0,1,0.0,265500.00,0
 705,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,11800.00,0
 706,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,4 BHK,Pune,Maharashtra,411,1,1,0,5499.99,0.0,0
-707,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Only Kitchen and outlet,Pune,Maharashtra,411,1,0,0,1400.00,0.0,0
+707,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Only Kitchen and outlet,Pune,Maharashtra,411,1,0,0,1400.00,0.0,1
 708,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1.5 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 709,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,7080.00,0
 710,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Bunglow,Pune,Maharashtra,412,1,0,0,2800.00,0.0,0
@@ -632,18 +632,18 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 713,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,3,0.0,21414.64,0
 714,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,7,0.0,39956.49,0
 715,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-717,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Residential,Unknown,Mysuru,Karnataka,570,0,0,2,0.0,175584.00,0
-718,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,27600.00,0
-719,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,212400.00,0
+717,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Residential,Unknown,Mysuru,Karnataka,570,0,0,2,0.0,175584.00,1
+718,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,27600.00,1
+719,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,212400.00,1
 720,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,36000.00,0
-721,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1500.00,0.0,0
-722,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,400,0,0,1,0.0,82128.00,0
-723,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Fatehgarh,Panjab,141,0,0,1,0.0,5310.00,0
+721,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1500.00,0.0,1
+722,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,400,0,0,1,0.0,82128.00,1
+723,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Fatehgarh,Panjab,141,0,0,1,0.0,5310.00,1
 724,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,18172.00,0
 726,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,2,0.0,315060.00,0
 727,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Director / Head,1,Industrial / Commercial,Unknown,Buldhana,Maharashtra,412,0,0,1,0.0,91450.00,0
 728,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,106200.00,0
-729,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,19470.00,0
+729,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,19470.00,1
 730,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
 731,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,4130.00,0
 732,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Junagadh,Gujarat,362,0,0,0,0.0,0.0,0
@@ -653,21 +653,21 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 737,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7670.00,0
 738,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 740,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,60180.00,0
-741,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,8000.00,0.0,0
-742,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,2 BHK,Amravati,Maharashtra,444,1,0,0,1300.00,0.0,0
-743,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,239304.00,0
+741,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,8000.00,0.0,1
+742,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,2 BHK,Amravati,Maharashtra,444,1,0,0,1300.00,0.0,1
+743,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,239304.00,1
 744,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,3000.00,0
 745,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,0.00,0
 746,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,15340.00,0
-747,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,2,0.0,33925.00,0
+747,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,2,0.0,33925.00,1
 748,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,2,0.0,16225.00,0
 749,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,288000.00,0
-750,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,11800.00,0
+750,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,11800.00,1
 751,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,2124.00,0
 756,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,11210.00,0
 757,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,"Palashi, Tal-Pandharpur, Dist-Solapur",Maharashtra,413,0,0,3,0.0,127046.67,0
-758,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 Bhk,Pune,Maharashtra,412,2,0,0,1500.00,0.0,0
-759,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,at above address,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
+758,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,1 Bhk,Pune,Maharashtra,412,2,0,0,1500.00,0.0,1
+759,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,at above address,Pune,Maharashtra,412,1,0,0,1800.00,0.0,1
 760,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Kitchen,Pune,Maharashtra,412,1,0,0,1500.00,0.0,0
 761,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3000.00,0.0,0
 763,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,3,0.0,13373.33,0
@@ -675,41 +675,41 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 765,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Wooden Pallet,Pune,Maharashtra,413,1,0,2,3800.00,6195.00,0
 766,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,50976.00,0
 767,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Kalyan,Maharashtra,421,0,0,1,0.0,52800.00,0
-768,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Aurangabad,Maharashtra,431,0,0,1,0.0,5310.00,0
+768,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Aurangabad,Maharashtra,431,0,0,1,0.0,5310.00,1
 769,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,2,0.0,50268.00,0
 771,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-772,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,18880.00,0
-773,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Unknown,Unknown,Baramati,Maharashtra,413,0,0,1,0.0,84960.00,0
+772,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,18880.00,1
+773,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Unknown,Unknown,Baramati,Maharashtra,413,0,0,1,0.0,84960.00,1
 774,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,2,0.0,24500.00,0
-775,12,Seva Facility Services Pvt Ltd HO,Organization,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Bengaluru Urban,Karnataka,560,0,0,1,0.0,2265594.10,0
+775,12,Seva Facility Services Pvt Ltd HO,Organization,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Bengaluru Urban,Karnataka,560,0,0,1,0.0,2265594.10,1
 776,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,4000.00,0.0,0
 777,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
 778,9,Seva Facility Services Pvt Ltd Nagpur 1,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,441,0,0,3,0.0,228133.33,0
 779,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Kalaburagi,Karnataka,585,0,0,1,0.0,113280.00,0
-780,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Akola,Maharashtra,444,0,0,1,0.0,1975320.00,0
-781,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,0.00,0
-782,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Hisar,Haryana,125,0,0,1,0.0,150000.00,0
+780,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Akola,Maharashtra,444,0,0,1,0.0,1975320.00,1
+781,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,0.00,1
+782,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Hisar,Haryana,125,0,0,1,0.0,150000.00,1
 783,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,2,0.0,93367.50,0
 784,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
 785,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,2950.00,0
-786,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Bharuch,Gujarat,392,0,0,1,0.0,28910.00,0
-787,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,7275.00,0
-788,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
+786,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Bharuch,Gujarat,392,0,0,1,0.0,28910.00,1
+787,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,7275.00,1
+788,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,1
 789,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,10000.00,0
-790,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Navi Mumbai,Maharashtra,410,0,0,2,0.0,51330.00,0
+790,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Navi Mumbai,Maharashtra,410,0,0,2,0.0,51330.00,1
 791,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Industrial / Commercial,Unknown,Dewas,Madhya Pradesh,458,0,0,2,0.0,3304767.00,0
 792,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,778800.00,0
 793,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Other,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,17500.00,0
 794,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,33984.00,0
 795,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7000.00,0
-796,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,75520.00,0
+796,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,75520.00,1
 797,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,1,0,3000.00,0.0,0
 801,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
 803,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
 804,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHk,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
 805,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Kolhapur,Maharshtra,416,0,0,1,0.0,689120.00,0
-806,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,29500.00,0
-807,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,2,0.0,68233.50,0
+806,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,29500.00,1
+807,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,2,0.0,68233.50,1
 808,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,13098.00,0
 809,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,421,0,0,1,0.0,58056.00,0
 810,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
@@ -717,47 +717,47 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 813,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,415,0,0,0,0.0,0.0,0
 814,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Ahmednagar,Maharashtra,411,0,0,1,0.0,59472.00,0
 815,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,22420.00,0
-816,11,Seva Facility Services Pvt Ltd Vashi,Organization,Director / Head,1,Industrial / Commercial,Unknown,Noida,Uttar Pradesh,201,0,0,1,0.0,164.26,0
+816,11,Seva Facility Services Pvt Ltd Vashi,Organization,Director / Head,1,Industrial / Commercial,Unknown,Noida,Uttar Pradesh,201,0,0,1,0.0,164.26,1
 817,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 818,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1700.00,0.0,0
 819,8,Seva Facility Services Pvt Ltd Indore,Organization,Other,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,3,0.0,19942.00,0
-820,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,"2nos Kitchen, Outlet spray and cloth cupboard",Pune,Maharashtra,411,1,0,0,3500.00,0.0,0
+820,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,"2nos Kitchen, Outlet spray and cloth cupboard",Pune,Maharashtra,411,1,0,0,3500.00,0.0,1
 821,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,14000.00,0
 822,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,2200.00,0
-823,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Haveri,Karnataka,581,0,0,2,0.0,10900.00,0
+823,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Haveri,Karnataka,581,0,0,2,0.0,10900.00,1
 824,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Haveri,Karnataka,581,0,0,1,0.0,11800.00,0
 825,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Industrial / Commercial,Unknown,Belagavi,Karnataka,581,0,0,2,0.0,11800.00,0
-826,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Industrial / Commercial,Unknown,Haveri,Karnataka,581,0,0,1,0.0,11800.00,0
+826,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Industrial / Commercial,Unknown,Haveri,Karnataka,581,0,0,1,0.0,11800.00,1
 828,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4130.00,0
 829,10,Seva Facility Services Pvt Ltd Nagpur 2,Individual,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,27900.00,0
 830,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Sonipat,Haryana,131,0,0,2,0.0,26668.00,0
-831,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Panchgani,Maharashtra,412,0,0,1,0.0,26550.00,0
+831,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Panchgani,Maharashtra,412,0,0,1,0.0,26550.00,1
 832,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,16670.00,0
 833,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,453,0,0,1,0.0,113.28,0
 834,9,Seva Facility Services Pvt Ltd Nagpur 1,Organization,Manager,1,Industrial / Commercial,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,25488.00,0
 835,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,11800.00,0
-836,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Hyderabad,Telangana,501,0,0,2,0.0,64900.00,0
+836,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Hyderabad,Telangana,501,0,0,2,0.0,64900.00,1
 837,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,42480.00,0
-838,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,7080.00,0
+838,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,7080.00,1
 839,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Dombivali (East),Maharashtra,421,0,0,2,0.0,12900.00,0
 840,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Bharuch,Gujarat,392,0,0,2,0.0,61183.00,0
-841,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Bharuch,Gujarat,392,0,0,3,0.0,62225.33,0
+841,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Unknown,Unknown,Bharuch,Gujarat,392,0,0,3,0.0,62225.33,1
 844,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 845,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,9000.00,0
 846,10,Seva Facility Services Pvt Ltd Nagpur 2,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,441,0,0,1,0.0,84960.00,0
-847,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,4 BHK,Pune,Maharashtra,411,1,0,0,6000.00,0.0,0
+847,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,4 BHK,Pune,Maharashtra,411,1,0,0,6000.00,0.0,1
 848,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,1246375.00,0
 849,10,Seva Facility Services Pvt Ltd Nagpur 2,Organization,Manager,1,Residential,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,3540.00,0
-850,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,22715.00,0
+850,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,22715.00,1
 851,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Gurugram,Haryana,122,0,0,1,0.0,232224.00,0
 852,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,12749.90,0
 853,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,12390.00,0
 854,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Industrial / Commercial,Shop,Pune,Maharashtra,411,1,0,0,2800.00,0.0,0
 855,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,32400.00,0
 856,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7080.00,0
-857,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,29736.00,0
-858,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,87200.00,0
-859,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,26000.00,0
+857,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,29736.00,1
+858,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,87200.00,1
+859,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,26000.00,1
 860,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,33512.00,0
 861,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,77880.00,0
 862,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,11800.00,0
@@ -775,17 +775,17 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 876,12,Seva Facility Services Pvt Ltd HO,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,1216580.00,0
 877,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,37760.00,0
 878,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,1BHK,Thane,Maharashtra,421,1,0,0,4500.00,0.0,0
-880,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
+880,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,1
 881,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,3776.00,0.0,0
-882,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Ahilyanagar,Maharashtra,422,1,0,0,750.00,0.0,0
-883,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,375.00,0
+882,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Ahilyanagar,Maharashtra,422,1,0,0,750.00,0.0,1
+883,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,375.00,1
 884,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,at above address,Pune,Maharashtra,410,2,2,2,33984.00,42834.00,0
 885,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2500.00,0.0,0
 886,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,37600.00,0
 887,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,1800.00,0.0,0
 888,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,132000.00,0
 889,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-890,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Kalyan,Maharashtra,421,0,0,1,0.0,143960.00,0
+890,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Kalyan,Maharashtra,421,0,0,1,0.0,143960.00,1
 891,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharshtra,412,0,0,0,0.0,0.0,0
 892,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,2,0.0,53572.00,0
 893,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,5427.99,0.0,0
@@ -794,85 +794,85 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 896,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4719.99,0.0,0
 897,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Industrial / Commercial,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,186558.00,0
 898,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,8000.00,0
-899,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
-900,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,0,0,2800.00,0.0,0
-901,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,flat,Amravati,Maharashtra,444,2,0,0,800.00,0.0,0
+899,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,1
+900,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,0,0,2800.00,0.0,1
+901,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,flat,Amravati,Maharashtra,444,2,0,0,800.00,0.0,1
 902,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,21240.00,0
 903,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,0,0.0,0.0,0
-904,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharshtra,412,1,0,0,2500.00,0.0,0
+904,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharshtra,412,1,0,0,2500.00,0.0,1
 905,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,5000.00,0
 906,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,132254.40,0
 907,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,14160.00,0
 908,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,3,0.0,1883.33,0
 909,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Bunglow,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
 910,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,28320.00,0
-911,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,42480.00,0
-912,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,9086.00,0
+911,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,42480.00,1
+912,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,9086.00,1
 913,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Institutional,Unknown,Pune,Maharashtra,411,0,0,3,0.0,142547.15,0
 914,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Residential,Unknown,Pune,Maharshtra,400,0,0,1,0.0,1459641.12,0
-915,10,Seva Facility Services Pvt Ltd Nagpur 2,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,12000.00,0
+915,10,Seva Facility Services Pvt Ltd Nagpur 2,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,12000.00,1
 916,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Only for kitchen,Nagpur,Maharashtra,412,1,0,0,1500.00,0.0,0
 917,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-919,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,2,0.0,26700.00,0
+919,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,2,0.0,26700.00,1
 920,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Unknown,Unknown,Palghar,Maharashtra,401,0,0,2,0.0,14927.00,0
-921,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Only kitchen and outlet spraying,Pune,Maharashtra,412,1,0,0,1500.00,0.0,0
+921,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Only kitchen and outlet spraying,Pune,Maharashtra,412,1,0,0,1500.00,0.0,1
 922,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,District Palghar,Maharashtra,421,0,0,3,0.0,32809.33,0
 924,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,3,0.0,297753.33,0
 925,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,204579.55,0
 926,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Belagavi,Karnataka,591,0,0,1,0.0,127440.00,0
 927,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,132750.00,0
-928,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,12000.00,0
+928,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,12000.00,1
 929,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,3,0.0,40344.20,0
 930,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,112100.00,0
 931,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3600.00,0.0,0
 933,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,1,0,3000.00,0.0,0
-934,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Bareilly,Uttar Pradesh,243,0,0,1,0.0,283200.00,0
+934,12,Seva Facility Services Pvt Ltd HO,Organization,Manager,1,Industrial / Commercial,Unknown,Bareilly,Uttar Pradesh,243,0,0,1,0.0,283200.00,1
 935,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,421,0,0,1,0.0,43188.00,0
 936,12,Seva Facility Services Pvt Ltd HO,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Gwalior,Madhya Pradesh,455,0,0,1,0.0,1472345.00,0
-937,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,11800.00,0
+937,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,11800.00,1
 938,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,17400.00,0
 939,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
-940,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,236000.00,0
+940,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,236000.00,1
 941,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Dombivali East.,Maharashtra,421,0,0,1,0.0,45200.00,0
 942,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,0,0.0,0.0,0
 943,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,25133.89,0
-944,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,1,0.0,6490.00,0
+944,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,1,0.0,6490.00,1
 945,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,1400.00,0.0,0
 947,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,212990.00,0
 948,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,18880.00,0
 949,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,5310.00,0
 950,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,4000.00,0.0,0
-951,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,District Pune.,Maharashtra,412,0,0,2,0.0,58410.00,0
+951,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,District Pune.,Maharashtra,412,0,0,2,0.0,58410.00,1
 952,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 953,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Residential,Unknown,Washim,Maharashtra,443,0,0,1,0.0,187620.00,0
 954,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,54280.00,0
 955,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Navi Mumbai,Maharashtra,410,0,0,1,0.0,112100.00,0
-956,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,Unknown,Ahmedabad,Gujarat,382,0,0,1,0.0,1585920.00,0
-957,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,19470.00,0
-958,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,15000.00,0
+956,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,Unknown,Ahmedabad,Gujarat,382,0,0,1,0.0,1585920.00,1
+957,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,19470.00,1
+958,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,15000.00,1
 959,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,66670.00,0
 960,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,4130.00,0
-961,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,12800.00,0
-962,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,50976.00,0
+961,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,12800.00,1
+962,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,50976.00,1
 963,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHK,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
 964,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,2,0.0,47436.00,0
-965,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Kolkata,West Bengal,700,0,0,1,0.0,607700.00,0
-966,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,36564.00,0
+965,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Kolkata,West Bengal,700,0,0,1,0.0,607700.00,1
+966,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,36564.00,1
 967,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
 968,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Industrial / Commercial,Unknown,Buldhana,Maharashtra,444,0,0,2,0.0,171247.50,0
 969,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2950.00,0.0,0
-970,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
+970,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,1
 971,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3500.00,0.0,0
-972,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,99120.00,0
-973,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,61200.00,0
+972,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,99120.00,1
+973,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,61200.00,1
 974,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,84960.00,0
 975,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,223851.90,0
 976,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Bunglow,Pune,Maharashtra,412,1,0,0,11000.00,0.0,0
-977,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,246384.00,0
+977,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,246384.00,1
 978,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,26550.00,0
 980,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,4 BHK,Pune,Maharashtra,411,1,1,0,4500.00,0.0,0
 981,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Dewas,Maharashtra,411,0,0,0,0.0,0.0,0
-983,12,Seva Facility Services Pvt Ltd HO,Organization,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Coimbatore,Tamil Nadu,641,0,0,1,0.0,37760.00,0
+983,12,Seva Facility Services Pvt Ltd HO,Organization,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Coimbatore,Tamil Nadu,641,0,0,1,0.0,37760.00,1
 984,1,Seva Facility Services Pvt Ltd  Pune,Individual,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Ambedkar Nagar,Up,211,0,0,1,0.0,47790.00,0
 985,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,11800.00,0
 986,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Nagpur,Maharashtra,411,0,0,0,0.0,0.0,0
@@ -882,12 +882,12 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 990,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,2500.00,0.0,0
 991,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2124.00,0.0,0
 992,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,0,0,2500.00,0.0,0
-993,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,76818.00,0
+993,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,76818.00,1
 994,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,at above address,Pune,Maharashtra,412,1,1,1,154300.00,174168.00,0
 995,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,415,0,0,1,0.0,449740.48,0
-996,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,1700.00,0.0,0
-997,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,324500.00,0
-998,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,410,0,0,1,0.0,9440.00,0
+996,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,1700.00,0.0,1
+997,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,324500.00,1
+998,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,410,0,0,1,0.0,9440.00,1
 999,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Ujjain,Madhya Pradesh,456,0,0,2,0.0,8110.14,0
 1000,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 Room,Pune,Maharashtra,412,1,0,0,2700.00,0.0,0
 1001,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,12390.00,0
@@ -899,86 +899,86 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 1007,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,3304.00,0
 1008,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,33000.00,0
 1015,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,4000.00,0
-1016,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,33984.00,0
+1016,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,33984.00,1
 1017,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,3000.00,0
-1018,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,456,0,0,2,0.0,20496.60,0
-1019,10,Seva Facility Services Pvt Ltd Nagpur 2,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,441,0,0,1,0.0,169920.00,0
-1020,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,410,0,0,1,0.0,152928.00,0
+1018,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,456,0,0,2,0.0,20496.60,1
+1019,10,Seva Facility Services Pvt Ltd Nagpur 2,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,441,0,0,1,0.0,169920.00,1
+1020,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,410,0,0,1,0.0,152928.00,1
 1021,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,37642.00,0
 1022,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,2000.00,0.0,0
-1023,12,Seva Facility Services Pvt Ltd HO,Organization,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Gujarat,Gujarat,380,0,0,2,0.0,118590.00,0
+1023,12,Seva Facility Services Pvt Ltd HO,Organization,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Gujarat,Gujarat,380,0,0,2,0.0,118590.00,1
 1024,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Baramati,Maharashtra,413,0,0,1,0.0,28320.00,0
-1025,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Chennai,Tamilnadu,600,0,0,1,0.0,2124.00,0
+1025,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Chennai,Tamilnadu,600,0,0,1,0.0,2124.00,1
 1026,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,411,1,0,0,2360.00,0.0,0
 1027,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1700.00,0.0,0
 1028,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,14160.00,0
-1029,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,67967.72,0
-1030,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,8260.00,0
+1029,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,67967.72,1
+1030,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,8260.00,1
 1034,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Byadgi,Karnataka,581,0,0,2,0.0,7817.50,0
 1035,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,400,0,0,1,0.0,4602.00,0
 1036,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,413,0,0,1,0.0,224200.00,0
-1037,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 Bhk,Pune,Maharashtra,412,1,0,0,7500.00,0.0,0
+1037,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 Bhk,Pune,Maharashtra,412,1,0,0,7500.00,0.0,1
 1038,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,13275.00,0
 1039,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Thane,Maharashtra,400,0,0,1,0.0,20650.00,0
 1040,9,Seva Facility Services Pvt Ltd Nagpur 1,Organization,Manager,1,Industrial / Commercial,Unknown,Nagpur,Maharashtra,441,0,0,1,0.0,5310.00,0
-1041,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4999.98,0.0,0
+1041,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4999.98,0.0,1
 1042,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,50000.00,0
-1043,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,411,0,0,1,0.0,48144.00,0
-1044,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,61596.00,0
+1043,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,411,0,0,1,0.0,48144.00,1
+1044,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,61596.00,1
 1045,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 1046,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Mysuru,Karnataka,570,0,0,5,0.0,118472.00,0
 1047,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,155760.00,0
 1048,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Dewas,Madhya Pradesh,455,0,0,2,0.0,66817.50,0
 1049,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,350.00,0
-1050,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,28800.00,0
-1051,1,Seva Facility Services Pvt Ltd  Pune,Organization,Operations / Facility / Purchase,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,3,0.0,75925.13,0
-1052,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,45312.00,0
-1053,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,82128.00,0
+1050,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,28800.00,1
+1051,1,Seva Facility Services Pvt Ltd  Pune,Organization,Operations / Facility / Purchase,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,3,0.0,75925.13,1
+1052,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,45312.00,1
+1053,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,82128.00,1
 1054,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,13000.00,0
 1055,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,2500.00,0
 1056,11,Seva Facility Services Pvt Ltd Vashi,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,400,0,0,2,0.0,73632.00,0
-1057,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,42480.00,0
-1058,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,West Jaintia Hills,Meghalaya,793,0,0,1,0.0,279424.00,0
-1059,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,24000.00,0
+1057,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,42480.00,1
+1058,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,West Jaintia Hills,Meghalaya,793,0,0,1,0.0,279424.00,1
+1059,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,24000.00,1
 1060,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,7000.00,0.0,0
-1061,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,12000.00,0.0,0
-1063,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,49560.00,0
+1061,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,12000.00,0.0,1
+1063,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,49560.00,1
 1064,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,411,0,0,2,0.0,44191.00,0
 1065,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,123900.00,0
 1066,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,124608.00,0
-1067,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,183608.00,0
+1067,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,183608.00,1
 1068,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
-1069,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,1,0,0,1800.00,0.0,0
+1069,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,412,1,0,0,1800.00,0.0,1
 1070,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,412101,000,0,0,0,0.0,0.0,0
-1071,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,32567.95,0
+1071,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,32567.95,1
 1072,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharshtra,411,0,0,1,0.0,36587.08,0
-1073,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,11210.00,0
-1074,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,26432.00,0
-1075,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,421,0,0,1,0.0,95344.00,0
+1073,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,11210.00,1
+1074,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,26432.00,1
+1075,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,421,0,0,1,0.0,95344.00,1
 1076,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,35400.00,0
 1077,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,1,0,3800.00,0.0,0
-1078,11,Seva Facility Services Pvt Ltd Vashi,Individual,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,7400.00,0
+1078,11,Seva Facility Services Pvt Ltd Vashi,Individual,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,7400.00,1
 1079,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,28320.00,0
 1080,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,16992.00,0
 1082,12,Seva Facility Services Pvt Ltd HO,Individual,Sales / Coordinator,1,Residential,Unknown,Amravati,Maharashtra,411,0,0,1,0.0,14160.00,0
-1083,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,35400.00,0
+1083,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,412,0,0,1,0.0,35400.00,1
 1084,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Dombivli West,Maharashtra,421,0,0,1,0.0,216648.00,0
 1085,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,13500.00,0
-1086,7,Seva Facility Services Pvt Ltd Hyderabad,Organization,Manager,1,Unknown,Unknown,Wanaparthy,Telangana,509,0,0,1,0.0,25960.00,0
+1086,7,Seva Facility Services Pvt Ltd Hyderabad,Organization,Manager,1,Unknown,Unknown,Wanaparthy,Telangana,509,0,0,1,0.0,25960.00,1
 1087,11,Seva Facility Services Pvt Ltd Vashi,Individual,Manager,1,Unknown,Unknown,Andheri West,Maharashtra,400,0,0,1,0.0,82222.40,0
 1090,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 1091,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,165200.00,0
 1092,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,36816.00,0
 1093,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Thane,Maharashtra,421,0,0,1,0.0,55460.00,0
-1094,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,23400.00,0
-1095,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Residential,Unknown,Indore,Madhya Pradesh,452,0,0,2,0.0,30031.00,0
-1096,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Residential,Unknown,Dhar,Madhya Pradesh,454,0,0,5,0.0,730467.20,0
+1094,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,23400.00,1
+1095,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Residential,Unknown,Indore,Madhya Pradesh,452,0,0,2,0.0,30031.00,1
+1096,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Residential,Unknown,Dhar,Madhya Pradesh,454,0,0,5,0.0,730467.20,1
 1097,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Residential,Unknown,Mumbai City,Maharashtra,421,0,0,1,0.0,9676.00,0
 1098,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,21240.00,0
 1099,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,42480.00,0
 1100,1,Seva Facility Services Pvt Ltd  Pune,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,157176.00,0
 1101,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,34810.00,0
-1103,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,2600.00,0
+1103,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,2600.00,1
 1104,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,26845.00,0
 1105,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,"Indore,",Madhya Pradesh,453,0,0,1,0.0,53808.00,0
 1106,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,160480.00,0
@@ -986,20 +986,20 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 1108,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,245440.00,0
 1109,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Unknown,Unknown,Mudiggere,Karnataka,573,0,0,1,0.0,62500.00,0
 1110,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,96288.00,0
-1111,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,10620.00,0
-1112,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4100.00,0
+1111,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,10620.00,1
+1112,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,4100.00,1
 1113,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,19470.00,0
 1114,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Chennai,Tamil Nadu,600,0,0,1,0.0,8496.00,0
-1115,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,21240.00,0
+1115,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,21240.00,1
 1116,10,Seva Facility Services Pvt Ltd Nagpur 2,Organization,Manager,1,Industrial / Commercial,Unknown,Nagpur,Maharashtra,411,0,0,2,0.0,17110.00,0
 1117,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Raigad,Maharashtra,411,0,0,1,0.0,130270.73,0
 1118,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,234230.00,0
-1119,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,6490.00,0
-1120,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,18880.00,0
+1119,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,6490.00,1
+1120,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,18880.00,1
 1121,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Navi Mumbai,Maharashtra,400,0,0,1,0.0,25370.00,0
 1122,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Unknown,Unknown,Mumbai,Maharashtra,421,0,0,1,0.0,112100.00,0
 1123,14,Seva Facility Services Pvt Ltd Aurangabad,Organization,Manager,1,Industrial / Commercial,Unknown,Aurangabad,Maharashtra,411,0,0,1,0.0,289100.00,0
-1124,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Ahmedabad,Gujarat,382,0,0,1,0.0,58410.00,0
+1124,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Ahmedabad,Gujarat,382,0,0,1,0.0,58410.00,1
 1125,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Hyderabad,Telagana,500,0,0,1,0.0,21240.00,0
 1126,9,Seva Facility Services Pvt Ltd Nagpur 1,Organization,Manager,1,Industrial / Commercial,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,169920.00,0
 1130,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Chennai,Tamilnadu,600,0,0,1,0.0,28320.00,0
@@ -1007,101 +1007,101 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 1132,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,5428.00,0
 1133,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,1770.00,0
 1138,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,12390.00,0
-1139,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,18000.00,0
+1139,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,18000.00,1
 1140,1,Seva Facility Services Pvt Ltd  Pune,Organization,Operations / Facility / Purchase,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,42480.00,0
 1141,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,32000.00,0
 1142,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,12980.00,0
-1143,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,11600.00,0
+1143,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,11600.00,1
 1144,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
-1145,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7080.00,0
+1145,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7080.00,1
 1146,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,2,0.0,20650.00,0
 1147,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,411,0,0,1,0.0,37051.06,0
 1148,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,120360.00,0
 1149,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Navi Mumbai,Maharashtra,410,0,0,1,0.0,495600.00,0
 1150,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,145848.00,0
-1151,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,14160.00,0
+1151,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,14160.00,1
 1152,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Davanagere District,Karnataka,577,0,0,1,0.0,1239000.00,0
 1153,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,424148.64,0
-1154,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,1416.00,0
-1155,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,212400.00,0
+1154,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,1416.00,1
+1155,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,212400.00,1
 1156,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Navi Mumbai,Maharashtra,400,0,0,1,0.0,5900.00,0
 1157,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Dewas,Maharashtra,411,0,0,1,0.0,7080.00,0
 1158,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,24780.00,0
 1159,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Unknown,Unknown,Hingoli,Maharashtra,431,0,0,1,0.0,18880.00,0
-1160,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,12064.32,0
+1160,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,12064.32,1
 1161,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Unknown,Unknown,Dist. Satara,Maharashtra,415,0,0,1,0.0,480024.00,0
-1162,8,Seva Facility Services Pvt Ltd Indore,Organization,Director / Head,1,Unknown,Unknown,Indore,Madhya Pradesh,452,0,0,2,0.0,12095.00,0
-1163,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,84960.00,0
+1162,8,Seva Facility Services Pvt Ltd Indore,Organization,Director / Head,1,Unknown,Unknown,Indore,Madhya Pradesh,452,0,0,2,0.0,12095.00,1
+1163,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,84960.00,1
 1164,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Unknown,Unknown,Kalaburagi,Karnataka,585,0,0,1,0.0,113280.00,0
 1165,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,145848.00,0
-1166,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,29700.00,0
-1167,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,62304.00,0
+1166,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,29700.00,1
+1167,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,62304.00,1
 1174,1,Seva Facility Services Pvt Ltd  Pune,Organization,Other,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,51448.00,0
-1175,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,73042.00,0
+1175,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,73042.00,1
 1176,1,Seva Facility Services Pvt Ltd  Pune,Individual,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,118000.00,0
-1177,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,323320.00,0
-1178,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,158592.00,0
+1177,12,Seva Facility Services Pvt Ltd HO,Individual,Director / Head,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,323320.00,1
+1178,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,158592.00,1
 1179,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Unknown,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,67968.00,0
 1180,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Bareilly,Uttar Pradesh,243,0,0,1,0.0,10384.00,0
 1181,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,1,0.0,21240.00,0
-1182,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Unknown,Unknown,Baramati,Maharashtra,413,0,0,1,0.0,49560.00,0
+1182,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Unknown,Unknown,Baramati,Maharashtra,413,0,0,1,0.0,49560.00,1
 1183,6,Seva Facility Services Pvt Ltd - Baramati,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,412,0,0,1,0.0,63720.00,0
 1185,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,410,0,0,1,0.0,84960.00,0
-1186,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,73632.00,0
-1187,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,49560.00,0
-1188,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,2,0.0,5369.00,0
+1186,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,1,0.0,73632.00,1
+1187,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,2,0.0,49560.00,1
+1188,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Unknown,Unknown,Mumbai,Maharashtra,400,0,0,2,0.0,5369.00,1
 1189,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,58026.50,0
-1190,9,Seva Facility Services Pvt Ltd Nagpur 1,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,0.00,0
+1190,9,Seva Facility Services Pvt Ltd Nagpur 1,Organization,Manager,1,Unknown,Unknown,Nagpur,Maharashtra,440,0,0,1,0.0,0.00,1
 1191,12,Seva Facility Services Pvt Ltd HO,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,412,0,0,1,0.0,336300.00,0
-1192,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,52795.35,0
-1193,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,10000.00,0
+1192,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,52795.35,1
+1193,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,10000.00,1
 1194,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,411,2,0,3,51.00,8883.33,0
 1195,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 1196,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Ahmednagar,Maharashtra,411,0,0,0,0.0,0.0,0
-1197,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,50150.00,0
+1197,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,50150.00,1
 1198,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Unknown,Unknown,Mumbai City,Maharashtra,411,0,0,1,0.0,87655.12,0
 1199,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,411,0,0,1,0.0,41064.00,0
 1200,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,1770.00,0
-1201,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,94872.00,0
-1202,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,41.30,0
+1201,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,94872.00,1
+1202,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,41.30,1
 1203,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Unknown,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 1204,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,72000.00,0
 1205,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,401,0,0,1,0.0,84960.00,0
-1206,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,411,1,0,1,2124.00,21240.00,0
+1206,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,At above address,Pune,Maharashtra,411,1,0,1,2124.00,21240.00,1
 1207,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,Unknown,Pune,Maharashtra,411,2,1,1,5.40,1.18,0
-1208,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,401,0,0,1,0.0,29854.00,0
+1208,12,Seva Facility Services Pvt Ltd HO,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,401,0,0,1,0.0,29854.00,1
 1209,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,0,0.0,0.0,0
 1213,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,12000.00,0
 1215,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,167088.00,0
-1216,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Kolkata,West Bengal,700,0,0,1,0.0,4248.00,0
-1217,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Kongaon,Maharashtra,421,0,0,1,0.0,5428.00,0
-1218,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,24800.00,0
+1216,1,Seva Facility Services Pvt Ltd  Pune,Organization,Sales / Coordinator,1,Industrial / Commercial,Unknown,Kolkata,West Bengal,700,0,0,1,0.0,4248.00,1
+1217,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Kongaon,Maharashtra,421,0,0,1,0.0,5428.00,1
+1218,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,24800.00,1
 1219,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,21240.00,0
 1220,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,104607.00,0
 1221,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Dombivli East,Maharashtra,421,0,0,1,0.0,51800.00,0
 1222,11,Seva Facility Services Pvt Ltd Vashi,Organization,Manager,1,Industrial / Commercial,Unknown,Mumbai,Maharashtra,400,0,0,3,0.0,572219.20,0
-1223,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,28320.00,0
+1223,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,28320.00,1
 1224,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,23600.00,0
 1226,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,127440.00,0
 1227,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Hyderabad,Telangana,500,0,0,1,0.0,1770.00,0
 1228,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Industrial / Commercial,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,8250.00,0
 1229,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,0,0.0,0.0,0
 1230,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2BHk,Pune,Maharashtra,412,1,0,0,2500.00,0.0,0
-1231,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,96288.00,0
+1231,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,96288.00,1
 1232,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,6000.00,0
 1233,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,9440.00,0.0,0
 1234,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,3 BHK,Pune,Maharashtra,411,1,1,0,4500.00,0.0,0
 1235,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Unknown,Unknown,Dhar,Madhya Pradesh,454,0,0,3,0.0,12338.87,0
 1236,4,Seva Facility Services Pvt Ltd Amravati ,Individual,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,45500.00,0
 1237,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Residential,Unknown,Amravati,Maharashtra,444,0,0,1,0.0,0.00,0
-1238,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHk,Pune,Maharashtra,411,1,0,0,2000.00,0.0,0
-1239,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,11450.00,0
-1240,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,1298.00,0
+1238,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHk,Pune,Maharashtra,411,1,0,0,2000.00,0.0,1
+1239,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,2,0.0,11450.00,1
+1240,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,1298.00,1
 1241,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,410,0,0,1,0.0,82128.00,0
 1242,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,0,0.0,0.0,0
 1243,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Residential,2 BHK,Chinchwad,Maharashtra,411,1,1,0,3999.99,0.0,0
-1244,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Industrial / Commercial,Unknown,Betul,Madhya Pradesh,460,0,0,1,0.0,169920.00,0
-1245,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,63307.00,0
+1244,4,Seva Facility Services Pvt Ltd Amravati ,Organization,Manager,1,Industrial / Commercial,Unknown,Betul,Madhya Pradesh,460,0,0,1,0.0,169920.00,1
+1245,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,2,0.0,63307.00,1
 1246,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,21240.00,0
 1247,8,Seva Facility Services Pvt Ltd Indore,Organization,Other,1,Industrial / Commercial,Unknown,Indore,Indore,452,0,0,1,0.0,1534.00,0
 1248,1,Seva Facility Services Pvt Ltd  Pune,Individual,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,151040.00,0
@@ -1110,34 +1110,34 @@ customer_id,branch_id,branch_name,customer_type,designation_group,has_org_contac
 1253,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,54000.00,0
 1254,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,36816.00,0
 1255,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,1,0.0,16992.00,0
-1256,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,283200.00,0
-1257,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7669.88,0
+1256,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,283200.00,1
+1257,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,7669.88,1
 1258,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,411,1,0,0,3000.00,0.0,0
 1259,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,5310.00,0.0,0
 1260,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Residential,Unknown,Pune,Maharashtra,411,0,0,1,0.0,2500.00,0
 1261,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,20060.00,0
 1262,8,Seva Facility Services Pvt Ltd Indore,Organization,Manager,1,Industrial / Commercial,Unknown,Indore,Madhya Pradesh,452,0,0,1,0.0,33040.00,0
-1263,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,106200.00,0
+1263,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,106200.00,1
 1264,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Other,1,Industrial / Commercial,Commercial,Mumbai,Maharashtra,421,1,1,1,50976.00,63720.00,0
 1265,12,Seva Facility Services Pvt Ltd HO,Organization,Director / Head,1,Industrial / Commercial,Unknown,Chennai,Tamil Nadu,600,0,0,1,0.0,129800.00,0
-1266,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,4283.16,0
+1266,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,4283.16,1
 1267,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,410,0,0,1,0.0,155760.00,0
 1268,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,47200.00,0
 1269,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,412,0,0,1,0.0,4838.00,0
-1270,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,95580.00,0
+1270,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Bhiwandi,Maharashtra,421,0,0,1,0.0,95580.00,1
 1271,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,4500.00,0.0,0
 1272,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,1,0,5500.00,0.0,0
 1273,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,1,0,5000.00,0.0,0
-1274,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,1,0,13000.00,0.0,0
-1275,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,36000.00,0
+1274,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,411,1,1,0,13000.00,0.0,1
+1275,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,36000.00,1
 1276,1,Seva Facility Services Pvt Ltd  Pune,Organization,Manager,1,Industrial / Commercial,Unknown,Pune,Maharashtra,411,0,0,1,0.0,244850.00,0
-1277,11,Seva Facility Services Pvt Ltd Vashi,Individual,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,153400.00,0
+1277,11,Seva Facility Services Pvt Ltd Vashi,Individual,Manager,1,Industrial / Commercial,Unknown,Mumbai City,Maharashtra,400,0,0,1,0.0,153400.00,1
 1279,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,As above,Thane,Maharashtra,421,1,0,0,1000.00,0.0,0
 1280,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,1700.00,0.0,0
 1281,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,1 BHK,Pune,Maharashtra,412,1,0,0,1200.00,0.0,0
 1282,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,Unknown,Thane,Maharashtra,421,0,0,0,0.0,0.0,0
-1283,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3800.00,0.0,0
-1284,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,5000.00,0.0,0
+1283,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,2 BHK,Pune,Maharashtra,412,1,0,0,3800.00,0.0,1
+1284,1,Seva Facility Services Pvt Ltd  Pune,Individual,Sales / Coordinator,1,Residential,3 BHK,Pune,Maharashtra,412,1,0,0,5000.00,0.0,1
 1285,1,Seva Facility Services Pvt Ltd  Pune,Individual,Other,1,Residential,Unknown,Pune,Maharashtra,411,1,0,0,1200.00,0.0,0
 1286,5,Seva Facility Services Pvt Ltd Bhiwandi,Individual,Manager,1,Residential,Unknown,Thane,Maharashtra,421,0,0,0,0.0,0.0,0
 1288,5,Seva Facility Services Pvt Ltd Bhiwandi,Organization,Manager,1,Industrial / Commercial,Unknown,Thane,Maharashtra,421,0,0,0,0.0,0.0,0

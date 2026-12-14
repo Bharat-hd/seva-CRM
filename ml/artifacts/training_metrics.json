@@ -20,54 +20,54 @@
     "rows_total": 409,
     "pos_count": 116,
     "neg_count": 293,
-    "feedback_ml_features_active": false,
-    "cv_roc_auc_mean": 0.8897,
-    "cv_roc_auc_std": 0.031,
-    "holdout_roc_auc": 0.8699,
-    "holdout_pr_auc": 0.7184,
-    "holdout_precision": 0.6071,
-    "holdout_recall": 0.7391,
-    "holdout_f1": 0.6667,
+    "feedback_ml_features_active": true,
+    "cv_roc_auc_mean": 0.9095,
+    "cv_roc_auc_std": 0.0399,
+    "holdout_roc_auc": 0.8913,
+    "holdout_pr_auc": 0.7469,
+    "holdout_precision": 0.72,
+    "holdout_recall": 0.7826,
+    "holdout_f1": 0.75,
     "top_features": [
       {
+        "feature": "cat__city_Test",
+        "importance": 0.0691
+      },
+      {
+        "feature": "num__fb_nps",
+        "importance": 0.0658
+      },
+      {
+        "feature": "num__fb_site_changed",
+        "importance": 0.0506
+      },
+      {
         "feature": "cat__cluster_id_0",
-        "importance": 0.0706
-      },
-      {
-        "feature": "num__amount",
-        "importance": 0.0692
-      },
-      {
-        "feature": "cat__customer_type_Organization",
         "importance": 0.0494
       },
       {
-        "feature": "num__has_fumigation",
-        "importance": 0.0467
+        "feature": "num__amount",
+        "importance": 0.048
       },
       {
-        "feature": "cat__property_type_Unknown",
-        "importance": 0.0431
+        "feature": "num__fb_satisfaction",
+        "importance": 0.0448
       },
       {
-        "feature": "cat__segment_Residential",
-        "importance": 0.0423
+        "feature": "cat__segment_Industrial / Commercial",
+        "importance": 0.0318
       },
       {
-        "feature": "cat__property_type_Bunglow",
-        "importance": 0.0423
+        "feature": "cat__cluster_id_4",
+        "importance": 0.0288
       },
       {
-        "feature": "cat__property_type_3 BHK",
-        "importance": 0.0406
+        "feature": "cat__customer_type_Organization",
+        "importance": 0.0284
       },
       {
-        "feature": "cat__city_Pune",
-        "importance": 0.0394
-      },
-      {
-        "feature": "cat__designation_group_Operations / Facility / Purchase",
-        "importance": 0.035
+        "feature": "num__fb_plan_fit_code",
+        "importance": 0.0281
       }
     ]
   },
@@ -75,54 +75,54 @@
     "rows_total": 1668,
     "pos_count": 524,
     "neg_count": 1144,
-    "feedback_ml_features_active": false,
-    "cv_roc_auc_mean": 0.814,
-    "cv_roc_auc_std": 0.0147,
-    "holdout_roc_auc": 0.8112,
-    "holdout_pr_auc": 0.687,
-    "holdout_precision": 0.5188,
-    "holdout_recall": 0.7905,
-    "holdout_f1": 0.6264,
+    "feedback_ml_features_active": true,
+    "cv_roc_auc_mean": 0.8302,
+    "cv_roc_auc_std": 0.0145,
+    "holdout_roc_auc": 0.8382,
+    "holdout_pr_auc": 0.7386,
+    "holdout_precision": 0.8261,
+    "holdout_recall": 0.5429,
+    "holdout_f1": 0.6552,
     "top_features": [
       {
-        "feature": "cat__city_Pune",
-        "importance": 0.2242
+        "feature": "cat__branch_str_1",
+        "importance": 0.1411
       },
       {
-        "feature": "cat__branch_str_1",
-        "importance": 0.1427
+        "feature": "cat__city_Pune",
+        "importance": 0.1268
+      },
+      {
+        "feature": "num__fb_site_changed",
+        "importance": 0.0998
+      },
+      {
+        "feature": "num__has_feedback",
+        "importance": 0.0689
       },
       {
         "feature": "cat__sourceoflead_Google",
-        "importance": 0.0717
-      },
-      {
-        "feature": "cat__city_Indore",
-        "importance": 0.0368
-      },
-      {
-        "feature": "cat__city_Nagpur",
-        "importance": 0.0338
-      },
-      {
-        "feature": "cat__branch_str_8",
-        "importance": 0.029
-      },
-      {
-        "feature": "cat__branch_str_5",
-        "importance": 0.0271
+        "importance": 0.0645
       },
       {
         "feature": "cat__branch_str_4",
-        "importance": 0.0266
+        "importance": 0.036
       },
       {
-        "feature": "cat__branch_str_7",
-        "importance": 0.0216
+        "feature": "cat__city_Nagpur",
+        "importance": 0.0289
       },
       {
-        "feature": "cat__city_Thane",
-        "importance": 0.0199
+        "feature": "num__fb_nps",
+        "importance": 0.0255
+      },
+      {
+        "feature": "cat__branch_str_5",
+        "importance": 0.0253
+      },
+      {
+        "feature": "cat__branch_str_8",
+        "importance": 0.0225
       }
     ]
   },
