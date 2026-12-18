@@ -1,10 +1,10 @@
 amc_id,contract_number,customer_id,service_id,branch_id,amc_type,start_date,end_date,frequency,total_amount,per_visit_amount,status,is_active,renewal_status,planned_visits,completed_visits,total_visits,allocated_visits,cancelled_visits,complaint_visits,last_visit_date,reschedule_count,has_feedback,fb_effectiveness_score,fb_schedule_score,fb_conduct_rating,fb_site_changed,fb_plan_fit_code,fb_satisfaction,fb_nps,fb_other_pests_json,fb_uncovered_areas_json,fb_other_pests_count,fb_uncovered_areas_count,annual_frequency,schedule_completion_rate,target_renewed
 1,AMC-2026-0001,683,297,1,Comprehensive,2026-03-20,2027-01-19,6,500000.00,83333.33,Active,1,PENDING,6,0,6,4,0,0,2027-01-19,0,0,,,,,,,,,,,,6.0,0.0000,
 7,AMC-2026-0007,685,303,1,Comprehensive,2026-03-19,2026-11-18,3,2500.00,833.33,Cancelled,0,PENDING,3,0,3,2,0,0,2026-11-18,0,0,,,,,,,,,,,,3.0,0.0000,0.0
-8,AMC-2026-0008,681,312,1,Comprehensive,2026-03-18,2026-11-17,3,3799.98,1266.66,Active,1,PENDING,3,0,3,0,0,0,2026-11-17,0,0,,,,,,,,,,,,3.0,0.0000,
+8,AMC-2026-0008,681,312,1,Comprehensive,2026-03-18,2026-11-17,3,3799.98,1266.66,Active,1,PENDING,3,0,3,0,0,0,2026-11-17,0,1,4.0,4.0,4.0,1.0,1.0,5.0,9.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,3.0,0.0000,
 12,AMC-2026-0012,706,313,1,Comprehensive,2026-03-27,2026-11-26,3,5499.99,1833.33,Active,1,PENDING,3,0,3,1,0,0,2026-11-26,0,0,,,,,,,,,,,,3.0,0.0000,
-13,AMC-2026-0013,214,169,1,Comprehensive,2025-11-15,2026-10-31,fortnight,127200.00,4892.31,Active,1,PENDING,26,0,26,14,0,0,2026-10-31,0,0,,,,,,,,,,,,26.0,0.0000,
-14,AMC-2026-0014,603,264,1,Warranty,2026-02-22,2026-10-24,3,3799.98,1266.66,Active,1,PENDING,3,0,3,0,0,0,2026-10-24,0,0,,,,,,,,,,,,3.0,0.0000,
+13,AMC-2026-0013,214,169,1,Comprehensive,2025-11-15,2026-10-31,fortnight,127200.00,4892.31,Active,1,PENDING,26,0,26,14,0,0,2026-10-31,0,1,4.0,4.0,4.0,0.0,1.0,5.0,9.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,26.0,0.0000,
+14,AMC-2026-0014,603,264,1,Warranty,2026-02-22,2026-10-24,3,3799.98,1266.66,Active,1,PENDING,3,0,3,0,0,0,2026-10-24,0,1,2.0,2.0,3.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,3.0,0.0000,
 17,AMC-0CE8E741,873,363,1,Comprehensive,2026-05-26,2027-01-25,3,3600.00,1200.00,Active,1,PENDING,3,0,3,1,0,0,2027-01-25,0,0,,,,,,,,,,,,3.0,0.0000,
 18,AMC-75440B80,893,372,1,Comprehensive,2026-06-02,2027-02-01,3,5427.99,1809.33,Active,1,PENDING,3,0,3,0,0,0,2027-02-01,0,0,,,,,,,,,,,,3.0,0.0000,
 19,AMC-41653E0B,896,373,1,Comprehensive,2026-06-04,2027-02-03,3,3999.99,1333.33,Active,1,PENDING,3,0,3,0,0,0,2027-02-03,0,0,,,,,,,,,,,,3.0,0.0000,
@@ -13,6 +13,6 @@ amc_id,contract_number,customer_id,service_id,branch_id,amc_type,start_date,end_
 22,AMC-0821BB4E,884,386,1,Comprehensive,2026-06-12,2027-06-12,fortnight,10856.00,285.68,Active,1,PENDING,36,0,38,0,0,0,2027-05-28,0,0,,,,,,,,,,,,26.0,0.0000,
 23,AMC-ADB98E93,971,393,1,Comprehensive,2026-06-21,2027-06-21,fortnight,3500.00,134.62,Active,1,PENDING,26,0,26,0,0,0,2027-06-06,0,0,,,,,,,,,,,,26.0,0.0000,
 24,AMC-4CE14B12,994,405,1,Comprehensive,2026-06-29,2027-06-29,fortnight,154300.00,1512.75,Active,1,PENDING,73,0,102,0,0,0,2027-06-24,0,0,,,,,,,,,,,,26.0,0.0000,
-25,AMC-F7F868AA,1041,407,1,Comprehensive,2026-07-09,2027-07-09,3,4999.98,1666.66,Active,1,PENDING,3,0,3,0,0,0,2027-03-10,0,0,,,,,,,,,,,,3.0,0.0000,
+25,AMC-F7F868AA,1041,407,1,Comprehensive,2026-07-09,2027-07-09,3,4999.98,1666.66,Active,1,PENDING,3,0,3,0,0,0,2027-03-10,0,1,3.0,4.0,5.0,0.0,1.0,4.0,10.0,[],[],0.0,0.0,3.0,0.0000,
 26,AMC-F67FAAA6,1207,416,1,Comprehensive,2026-09-03,2027-09-03,1,9.81,0.39,Active,1,PENDING,25,0,25,2,0,0,2027-08-29,0,0,,,,,,,,,,,,1.0,0.0000,
-27,AMC-CDF6FEA5,624,418,1,Comprehensive,2026-09-10,2027-09-10,1,1.00,0.04,Active,1,PENDING,25,0,25,3,0,0,2027-09-05,0,0,,,,,,,,,,,,1.0,0.0000,
+27,AMC-CDF6FEA5,624,418,1,Comprehensive,2026-09-10,2027-09-10,1,1.00,0.04,Active,1,PENDING,25,0,25,3,0,0,2027-09-05,0,1,3.0,3.0,4.0,1.0,1.0,4.0,9.0,[],"[""kitchen_pantry""]",0.0,1.0,1.0,0.0000,

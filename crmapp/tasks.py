@@ -175,3 +175,12 @@ def send_due_payment_alerts():
         payment.save(update_fields=["last_alert_sent"])
         print(f"[DEBUG] Updated last_alert_sent for {payment.payment_invoice_no}")
 
+
+@shared_task(bind=True, max_retries=2, default_retry_delay=300)
+def refresh_ml_recommendation_models(self):
+    """Extract latest CRM/feedback data and retrain ML recommendation artifacts in-place."""
+    try:
+        from ml.refresh_pipeline import run_refresh_pipeline
+        return run_refresh_pipeline()
+    except Exception as exc:
+        raise self.retry(exc=exc)

@@ -860,7 +860,7 @@
           <select name="customer_id" id="customerSelect" class="customer-select">
             {% for cust in customers %}
               <option value="{{ cust.id }}" {% if cust.id == selected_id %}selected{% endif %}>
-                {{ cust.name }} (ID: {{ cust.id }}) — {{ cust.location|title }}
+                {{ cust.name }} ({{ cust.customerid }}) — {{ cust.location|title }}
               </option>
             {% empty %}
               <option value="">No customers found</option>

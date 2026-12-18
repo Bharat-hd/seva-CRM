@@ -296,6 +296,11 @@ CELERY_BEAT_SCHEDULE.update({
         "task": "amc.tasks.auto_allocate_amc_work",
         "schedule": crontab(minute="*/1"),
     },
+
+    "ml-recommendation-model-nightly-refresh": {
+        "task": "crmapp.tasks.refresh_ml_recommendation_models",
+        "schedule": crontab(hour=2, minute=0),
+    },
 })
 
 

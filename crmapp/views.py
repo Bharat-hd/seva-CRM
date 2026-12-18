@@ -11597,21 +11597,22 @@ def _get_customer_list_and_location(selected_customer_id: int | None):
         cur = conn.cursor()
         cur.execute(
             """
-            SELECT id, fullname, customer_type, shifttopartycity, shifttopartystate
+            SELECT id, customerid, fullname, customer_type, shifttopartycity, shifttopartystate
             FROM crmapp_customer_details
             WHERE fullname IS NOT NULL AND TRIM(fullname) != ''
             ORDER BY id DESC
-            LIMIT 500
             """
         )
         rows = cur.fetchall()
-        for cid, name, ctype, city, state in rows:
+        for cid, cust_code, name, ctype, city, state in rows:
             city_clean = (city or "").strip()
             state_clean = (state or "").strip()
+            cust_code_clean = (cust_code or "").strip() or str(cid)
             loc = ", ".join([p for p in [city_clean, state_clean] if p]) or "Location not set"
             customers.append(
                 {
                     "id": cid,
+                    "customerid": cust_code_clean,
                     "name": name.strip(),
                     "customer_type": (ctype or "Customer").strip(),
                     "location": loc,

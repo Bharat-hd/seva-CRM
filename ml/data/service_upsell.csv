@@ -4,69 +4,69 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 3,8,0,Unknown,Residential,2BHK,One Time,Yes,GST,0,2000.0,1,2025-06-20,2025-06-06,0,0,0,0,0,1,0,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
 4,9,0,Unknown,Residential,2 BHK,AMC,Yes,GST,0,3000.0,2,2025-06-21,2025-06-14,0,0,0,0,0,0,0,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,1
 5,11,0,Unknown,Residential,2 BHK,One Time,Yes,GST,0,1700.0,1,2025-06-21,2025-06-20,0,0,0,0,0,1,0,2,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
-6,10,0,Unknown,Residential,1 BHK,Warranty,No,GST,0,3000.0,2,2025-06-21,2025-06-16,0,0,0,0,0,1,1,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,1
-7,13,0,Unknown,Residential,3 BHK and Chember-5 nos,One Time,Yes,GST,0,4800.0,1,2025-06-28,2025-06-19,0,0,0,0,2,1,0,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
-8,14,0,Unknown,Residential,2 BHK,AMC,Yes,GST,0,4000.0,1,2025-06-24,2025-06-24,0,0,0,0,0,0,0,2,0,,,,,,,,,,,,Residential / Owner,Pune,1,1
+6,10,0,Unknown,Residential,1 BHK,Warranty,No,GST,0,3000.0,2,2025-06-21,2025-06-16,0,0,0,0,0,1,1,1,1,3.0,3.0,5.0,1.0,0.0,5.0,10.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Residential / Owner,Pune,1,1
+7,13,0,Unknown,Residential,3 BHK and Chember-5 nos,One Time,Yes,GST,0,4800.0,1,2025-06-28,2025-06-19,0,0,0,0,2,1,0,1,1,3.0,1.0,4.0,0.0,0.0,3.0,5.0,[],[],0.0,0.0,Residential / Owner,Pune,1,0
+8,14,0,Unknown,Residential,2 BHK,AMC,Yes,GST,0,4000.0,1,2025-06-24,2025-06-24,0,0,0,0,0,0,0,2,1,4.0,4.0,5.0,0.0,1.0,4.0,10.0,[],[],0.0,0.0,Residential / Owner,Pune,1,1
 9,16,0,Unknown,Residential,2 BHK,AMC,Yes,GST,0,3999.99,Fortnight,2025-06-30,2025-06-30,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,1
 10,17,0,Unknown,Residential,3 BHK,One Time,Yes,GST,0,2500.0,1,2025-07-02,2025-06-30,0,0,0,0,0,1,1,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
 11,18,0,Unknown,Residential,2BHK,One Time,Yes,GST,0,2000.0,1,2025-07-03,2025-07-02,0,0,0,0,0,1,0,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
 12,19,0,Unknown,Residential,Balcony area,One Time,Yes,GST,0,2000.0,1,2025-04-24,2025-04-23,0,0,0,0,0,1,0,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
 13,21,0,Unknown,Residential,2 BHK,One Time,Yes,GST,0,11000.0,1,2025-07-03,2025-07-02,0,0,0,0,0,0,0,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
-14,14,0,Unknown,Residential,2 BHK,AMC,Yes,GST,0,4000.0,1,2025-07-27,2025-06-26,0,0,0,0,0,0,0,2,0,,,,,,,,,,,,Residential / Owner,Pune,1,1
+14,14,0,Unknown,Residential,2 BHK,AMC,Yes,GST,0,4000.0,1,2025-07-27,2025-06-26,0,0,0,0,0,0,0,2,1,4.0,4.0,5.0,0.0,1.0,4.0,10.0,[],[],0.0,0.0,Residential / Owner,Pune,1,1
 15,32,0,Unknown,Residential,Balcony area,One Time,Yes,GST,0,1500.0,1,2025-07-04,2025-07-01,0,0,0,0,0,1,0,1,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
 16,33,0,Unknown,Residential,2 BHK,One Time,Yes,GST,0,1800.0,1,2025-07-10,2025-07-09,0,0,0,0,0,2,0,3,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
 17,11,0,Unknown,Residential,2 BHK,One Time,Yes,GST,0,1700.0,1,2025-06-21,2025-06-20,0,0,0,0,0,0,0,2,0,,,,,,,,,,,,Residential / Owner,Pune,1,0
 18,27,0,Unknown,Industrial / Commercial,product sale,One Time,Yes,GST,0,2001.28,1,2025-07-07,2025-07-05,0,0,0,0,0,0,0,1,0,,,,,,,,,,,,Other,Pune,1,0
 19,35,0,Organization,Residential,3 BHK,One Time,Yes,GST,0,113540.0,1,2025-07-11,2025-07-02,2,1,0,1,1,1,1,7,0,,,,,,,,,,,,Sales / Coordinator,Test,1,0
-20,36,0,Unknown,Residential,At Above Address,AMC,Yes,GST,0,35400.0,1,2025-07-13,2025-07-10,0,0,0,0,3,1,0,3,0,,,,,,,,,,,,Other,Pune,1,1
-23,38,0,Individual,Residential,2 BHK,One Time,Yes,GST,0,2000.0,1,2025-07-13,2025-06-26,0,0,0,0,0,1,0,1,0,,,,,,,,,,,,Other,Pune,1,0
-24,44,0,Organization,Industrial / Commercial,at above address,One Time,Yes,GST,0,1800.0,1,2025-07-16,2025-07-16,0,0,0,0,0,0,0,3,0,,,,,,,,,,,,Manager,Pune,1,0
+20,36,0,Unknown,Residential,At Above Address,AMC,Yes,GST,0,35400.0,1,2025-07-13,2025-07-10,0,0,0,0,3,1,0,3,1,3.0,1.0,3.0,0.0,0.0,2.0,4.0,[],[],0.0,0.0,Other,Pune,1,1
+23,38,0,Individual,Residential,2 BHK,One Time,Yes,GST,0,2000.0,1,2025-07-13,2025-06-26,0,0,0,0,0,1,0,1,1,3.0,3.0,5.0,0.0,0.0,3.0,7.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Other,Pune,1,0
+24,44,0,Organization,Industrial / Commercial,at above address,One Time,Yes,GST,0,1800.0,1,2025-07-16,2025-07-16,0,0,0,0,0,0,0,3,1,3.0,4.0,4.0,0.0,0.0,4.0,7.0,[],"[""society_common_area""]",0.0,1.0,Manager,Pune,1,0
 25,46,0,Individual,Residential,2.5 BHK,One Time,Yes,GST,0,2200.0,1,2025-07-26,2025-07-16,0,0,0,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
-26,47,0,Individual,Residential,3 BHK,One Time,Yes,GST,0,2000.0,1,2025-07-19,2025-07-17,0,0,0,0,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
+26,47,0,Individual,Residential,3 BHK,One Time,Yes,GST,0,2000.0,1,2025-07-19,2025-07-17,0,0,0,0,0,1,0,2,1,3.0,2.0,3.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,Sales / Coordinator,Pune,1,0
 27,45,0,Organization,Unknown,nv,One Time,Yes,GST,0,1180.0,1,2025-07-23,2025-07-16,0,0,0,0,2,1,1,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
-28,49,0,Individual,Residential,1 BHK,AMC,Yes,GST,0,9000.0,1,2025-07-19,2025-07-18,0,0,0,0,1,1,0,1,0,,,,,,,,,,,,Manager,Pune,1,1
+28,49,0,Individual,Residential,1 BHK,AMC,Yes,GST,0,9000.0,1,2025-07-19,2025-07-18,0,0,0,0,1,1,0,1,1,3.0,4.0,4.0,1.0,0.0,5.0,8.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Manager,Pune,1,1
 29,51,0,Individual,Residential,2 BHK,One Time,Yes,GST,0,4000.0,2,2025-07-21,2025-07-16,0,0,0,0,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
 30,54,0,Individual,Residential,single room,One Time,Yes,GST,0,900.0,1,2025-07-19,2025-07-19,0,0,0,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Nagpur,1,0
 31,57,0,Individual,Residential,2 BHK,One Time,Yes,GST,0,2000.0,1,2025-07-22,2025-07-21,0,0,0,0,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
 32,35,0,Organization,Residential,dd,One Time,Yes,GST,0,62120.0,1,2025-07-24,2025-07-10,3,1,0,1,0,1,0,7,0,,,,,,,,,,,,Sales / Coordinator,Test,1,0
 33,35,0,Organization,Residential,ss,One Time,Yes,GST,0,27440.0,1,2025-07-24,2025-07-17,3,1,1,1,0,1,0,7,0,,,,,,,,,,,,Sales / Coordinator,Test,1,0
 34,45,0,Organization,Unknown,d,One Time,Yes,NON-GST,0,7690.0,1,2025-07-24,2025-07-17,0,0,0,0,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-35,44,0,Organization,Industrial / Commercial,Society,One Time,Yes,NON-GST,0,2900.0,1,2025-07-23,2025-07-22,0,0,0,0,0,2,2,3,0,,,,,,,,,,,,Manager,Pune,0,0
-36,58,0,Individual,Industrial / Commercial,Commercial Society,One Time,Yes,NON-GST,0,2500.0,1,2025-07-23,2025-07-23,0,0,0,0,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
-37,53,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4002.0,1,2025-07-21,2025-07-18,0,0,0,0,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-38,47,0,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-07-19,2025-07-17,0,0,0,0,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+35,44,0,Organization,Industrial / Commercial,Society,One Time,Yes,NON-GST,0,2900.0,1,2025-07-23,2025-07-22,0,0,0,0,0,2,2,3,1,3.0,4.0,4.0,0.0,0.0,4.0,7.0,[],"[""society_common_area""]",0.0,1.0,Manager,Pune,0,0
+36,58,0,Individual,Industrial / Commercial,Commercial Society,One Time,Yes,NON-GST,0,2500.0,1,2025-07-23,2025-07-23,0,0,0,0,0,1,1,1,1,3.0,2.0,3.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,Manager,Pune,0,0
+37,53,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4002.0,1,2025-07-21,2025-07-18,0,0,0,0,0,1,0,1,1,3.0,4.0,5.0,0.0,0.0,4.0,8.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+38,47,0,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-07-19,2025-07-17,0,0,0,0,0,1,0,2,1,3.0,2.0,3.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 39,33,0,Unknown,Residential,2 BHk,One Time,Yes,NON-GST,0,1800.0,1,2025-07-10,2025-07-09,0,0,0,0,0,0,0,3,0,,,,,,,,,,,,Residential / Owner,Pune,0,0
 40,60,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,0.0,1,2025-07-26,2025-07-26,0,0,0,0,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-41,66,0,Individual,Residential,2BHK,AMC,Yes,NON-GST,0,3999.99,1,2025-07-30,2025-07-30,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-42,67,0,Individual,Residential,At above address.,One Time,Yes,NON-GST,0,3500.0,Fortnight,2025-07-30,2025-07-24,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
+41,66,0,Individual,Residential,2BHK,AMC,Yes,NON-GST,0,3999.99,1,2025-07-30,2025-07-30,1,0,0,1,0,1,1,1,1,4.0,3.0,5.0,1.0,1.0,5.0,10.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Sales / Coordinator,Pune,0,1
+42,67,0,Individual,Residential,At above address.,One Time,Yes,NON-GST,0,3500.0,Fortnight,2025-07-30,2025-07-24,1,0,0,1,0,1,1,1,1,3.0,3.0,5.0,0.0,0.0,4.0,8.0,[],[],0.0,0.0,Manager,Pune,0,0
 43,68,0,Individual,Residential,Balcony Area,One Time,Yes,NON-GST,0,1200.0,1,2025-07-30,2025-07-30,0,0,0,0,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
 44,71,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,6000.0,1,2025-08-04,2025-08-01,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Amravati,0,0
-45,75,0,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4999.98,3,2025-08-02,2025-08-01,1,0,0,1,0,2,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-46,76,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-08-02,2025-08-02,1,0,0,1,1,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-47,78,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-08-05,2025-08-04,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+45,75,0,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4999.98,3,2025-08-02,2025-08-01,1,0,0,1,0,2,1,1,1,4.0,4.0,4.0,0.0,1.0,5.0,10.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Sales / Coordinator,Pune,0,1
+46,76,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-08-02,2025-08-02,1,0,0,1,1,1,1,1,1,3.0,4.0,5.0,1.0,1.0,4.0,10.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Sales / Coordinator,Pune,0,1
+47,78,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-08-05,2025-08-04,1,0,0,1,0,1,0,1,1,4.0,3.0,5.0,0.0,1.0,4.0,9.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,1
 48,79,0,Individual,Residential,Bunglow,One Time,Yes,NON-GST,0,25000.0,1,2025-08-05,2025-07-23,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 49,24,0,Unknown,Residential,as mentioned,One Time,Yes,NON-GST,0,1000.0,1,2025-08-05,2025-08-03,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Residential / Owner,Thane,0,0
-50,80,0,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3400.0,2,2025-08-07,2025-08-06,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+50,80,0,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3400.0,2,2025-08-07,2025-08-06,1,0,0,1,0,1,0,1,1,4.0,4.0,4.0,0.0,0.0,4.0,8.0,[],[],0.0,0.0,Manager,Pune,0,0
 51,85,0,Individual,Residential,Row House,AMC,No,NON-GST,0,6000.0,6,2025-08-08,2025-08-08,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,1
 52,88,0,Individual,Residential,2bhk,One Time,Yes,NON-GST,0,2000.0,1,2025-08-12,2025-08-11,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 53,35,0,Organization,Residential,jj,One Time,Yes,GST,0,15816.0,1,2025-08-20,2025-08-06,3,0,0,1,0,1,0,7,0,,,,,,,,,,,,Sales / Coordinator,Test,1,0
 54,90,0,Organization,Industrial / Commercial,Resort,One Time,Yes,NON-GST,0,5000.0,1,2025-08-13,2025-08-13,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,0,0
 55,94,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4500.0,3,2025-08-13,2025-08-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-56,93,0,Organization,Industrial / Commercial,At above address,AMC,Yes,GST,0,19824.0,12,2025-08-13,2025-08-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,1,1
-57,95,0,Organization,Industrial / Commercial,At above address,One Time,Yes,GST,0,5900.0,2,2025-08-13,2025-08-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,1,0
+56,93,0,Organization,Industrial / Commercial,At above address,AMC,Yes,GST,0,19824.0,12,2025-08-13,2025-08-13,1,0,0,1,0,1,0,1,1,3.0,4.0,4.0,1.0,1.0,5.0,8.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Manager,Pune,1,1
+57,95,0,Organization,Industrial / Commercial,At above address,One Time,Yes,GST,0,5900.0,2,2025-08-13,2025-08-13,1,0,0,1,0,1,0,1,1,4.0,4.0,4.0,0.0,0.0,3.0,8.0,[],[],0.0,0.0,Manager,Pune,1,0
 58,96,0,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3000.0,2,2025-08-14,2025-08-12,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-59,97,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3499.98,3,2025-08-14,2025-07-24,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
-60,98,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-08-16,2025-08-08,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+59,97,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3499.98,3,2025-08-14,2025-07-24,1,0,0,1,0,0,0,1,1,2.0,2.0,3.0,0.0,0.0,3.0,4.0,[],[],0.0,0.0,Manager,Pune,0,0
+60,98,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-08-16,2025-08-08,1,0,0,1,0,1,0,1,1,3.0,4.0,5.0,0.0,0.0,4.0,8.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Sales / Coordinator,Pune,0,0
 61,99,0,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,3000.0,1,2025-08-16,2025-08-14,1,0,0,1,0,2,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-62,102,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3199.98,3,2025-08-16,2025-08-16,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,1
-63,103,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-08-17,2025-08-16,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+62,102,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3199.98,3,2025-08-16,2025-08-16,1,0,0,1,0,1,0,1,1,3.0,3.0,4.0,1.0,1.0,4.0,9.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Operations / Facility / Purchase,Pune,0,1
+63,103,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-08-17,2025-08-16,1,0,0,1,0,0,0,1,1,4.0,3.0,4.0,0.0,1.0,4.0,9.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,1
 64,104,0,Organization,Residential,Office area 2200 sqft,One Time,Yes,GST,0,3540.0,1,2025-08-18,2025-08-18,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
 65,106,0,Organization,Residential,0,One Time,Yes,GST,0,1770.0,1,2025-08-18,2025-08-13,1,0,1,0,0,2,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
-66,100,0,Unknown,Industrial / Commercial,Unknown,One Time,Yes,GST,0,7080.0,1,2025-08-18,2025-08-13,2,0,1,0,0,0,0,1,0,,,,,,,,,,,,Unknown,Unknown,1,0
+66,100,0,Unknown,Industrial / Commercial,Unknown,One Time,Yes,GST,0,7080.0,1,2025-08-18,2025-08-13,2,0,1,0,0,0,0,1,1,3.0,4.0,4.0,0.0,0.0,4.0,8.0,"[""cockroaches""]",[],1.0,0.0,Unknown,Unknown,1,0
 67,112,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-08-23,2025-08-23,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 68,113,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-08-24,2025-08-23,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 69,112,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,2000.0,1,2025-08-23,2025-08-23,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-70,115,0,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,8000.01,1,2025-08-30,2025-08-29,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,1
+70,115,0,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,8000.01,1,2025-08-30,2025-08-29,1,0,0,1,0,1,0,2,1,4.0,3.0,5.0,1.0,0.0,5.0,8.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Operations / Facility / Purchase,Pune,0,1
 71,119,0,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,1,2025-08-31,2025-08-30,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 72,120,0,Individual,Residential,1 BHK,AMC,Yes,NON-GST,0,2800.0,3,2025-08-31,2025-08-30,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 73,121,0,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2850.0,2,2025-09-02,2025-07-28,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
@@ -74,14 +74,14 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 76,128,0,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,2,2025-09-13,2025-09-09,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 77,129,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,3700.0,1,2025-09-16,2025-09-15,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 78,131,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,0.0,2,2025-09-16,2025-09-08,0,0,0,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-79,132,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4000.0,1,2025-09-16,2025-09-15,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-80,133,0,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3000.0,2,2025-09-17,2025-09-15,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
+79,132,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4000.0,1,2025-09-16,2025-09-15,1,0,0,1,0,0,0,1,1,3.0,2.0,3.0,0.0,0.0,2.0,5.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+80,133,0,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3000.0,2,2025-09-17,2025-09-15,1,0,0,1,0,1,1,1,1,2.0,2.0,3.0,0.0,0.0,2.0,5.0,[],[],0.0,0.0,Manager,Pune,0,0
 81,135,0,Organization,Industrial / Commercial,Sq. Ft. 51741,AMC,Yes,GST,0,55460.0,4,2025-09-20,2025-08-26,1,0,0,1,0,2,0,1,0,,,,,,,,,,,,Manager,Pune,1,1
-82,136,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1500.0,1,2025-09-18,2025-09-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+82,136,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1500.0,1,2025-09-18,2025-09-13,1,0,0,1,0,1,0,1,1,3.0,4.0,5.0,0.0,0.0,3.0,8.0,[],"[""kitchen_pantry""]",0.0,1.0,Manager,Pune,0,0
 83,137,0,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,3399.99,3,2025-09-18,2025-09-17,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 84,138,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1000.0,1,2025-09-19,2025-09-19,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Indore,0,0
 85,139,0,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4999.98,3,2025-12-27,2025-09-19,1,0,0,1,2,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-86,36,0,Unknown,Industrial / Commercial,2 BHK,One Time,Yes,NON-GST,0,4000.0,2,2025-09-21,2025-09-16,1,0,0,1,0,0,0,3,0,,,,,,,,,,,,Other,Pune,0,0
+86,36,0,Unknown,Industrial / Commercial,2 BHK,One Time,Yes,NON-GST,0,4000.0,2,2025-09-21,2025-09-16,1,0,0,1,0,0,0,3,1,3.0,1.0,3.0,0.0,0.0,2.0,4.0,[],[],0.0,0.0,Other,Pune,0,0
 87,35,0,Organization,Residential,Unknown,One Time,Yes,NON-GST,0,58700.0,1,2025-09-20,2025-09-19,1,0,0,1,0,1,0,7,0,,,,,,,,,,,,Sales / Coordinator,Test,0,0
 88,141,0,Individual,Residential,3BHk,One Time,Yes,NON-GST,0,1800.0,1,2025-09-21,2025-09-18,1,0,0,1,3,1,1,1,0,,,,,,,,,,,,Manager,Indore,0,0
 89,143,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-09-21,2025-09-20,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
@@ -89,55 +89,55 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 91,145,0,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2300.0,1,2025-09-22,2025-09-22,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 93,146,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3000.0,1,2025-09-24,2025-09-22,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 94,147,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3799.98,3,2025-09-13,2025-09-10,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-95,152,0,Individual,Residential,1 Room,One Time,Yes,NON-GST,0,2500.0,2,2025-09-25,2025-09-24,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Director / Head,Pune,0,0
+95,152,0,Individual,Residential,1 Room,One Time,Yes,NON-GST,0,2500.0,2,2025-09-25,2025-09-24,1,0,0,1,0,1,0,2,1,4.0,3.0,4.0,0.0,0.0,5.0,9.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Director / Head,Pune,0,0
 96,172,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-09-27,2025-09-24,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 97,183,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-09-27,2025-09-27,1,0,0,1,1,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-98,184,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1500.0,1,2025-09-27,2025-09-26,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+98,184,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1500.0,1,2025-09-27,2025-09-26,1,0,0,1,0,1,0,1,1,4.0,3.0,4.0,0.0,0.0,4.0,8.0,[],[],0.0,0.0,Manager,Pune,0,0
 99,185,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1800.0,1,2025-09-27,2025-09-26,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 100,186,0,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,4000.0,1,2025-09-27,2025-09-26,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Director / Head,Pune,0,0
 101,187,0,Individual,Residential,1 BHK,AMC,Yes,NON-GST,0,3000.0,3,2025-09-27,2025-09-25,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 102,190,0,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-09-30,2025-09-29,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 103,191,0,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-09-29,2025-09-29,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,1
-104,193,0,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2500.0,1,2025-10-01,2025-09-29,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+104,193,0,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2500.0,1,2025-10-01,2025-09-29,1,0,0,1,0,1,1,1,1,3.0,2.0,4.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 105,197,1,Individual,Residential,3BHK,AMC,Yes,NON-GST,0,5499.99,3,2025-10-04,2025-09-28,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 106,201,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-10-04,2025-09-17,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 107,203,1,Individual,Residential,2 BHK,AMC,No,NON-GST,0,3999.99,3,2025-10-04,2025-10-04,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Director / Head,Pune,0,1
-108,204,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3000.0,3,2025-10-04,2025-10-04,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+108,204,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3000.0,3,2025-10-04,2025-10-04,1,0,0,1,0,0,0,1,1,3.0,4.0,5.0,1.0,0.0,5.0,9.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,1
 109,205,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4000.0,2,2025-10-05,2025-10-03,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-110,206,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-10-05,2025-10-01,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-111,241,1,Individual,Residential,Row House,AMC,Yes,NON-GST,0,4999.98,3,2025-10-15,2025-10-14,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+110,206,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-10-05,2025-10-01,1,0,0,1,0,1,0,1,1,4.0,3.0,5.0,0.0,0.0,3.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
+111,241,1,Individual,Residential,Row House,AMC,Yes,NON-GST,0,4999.98,3,2025-10-15,2025-10-14,1,0,0,1,0,1,1,1,1,4.0,3.0,4.0,1.0,1.0,4.0,10.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,1
 112,246,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1800.0,1,2025-10-16,2025-10-14,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 113,247,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-10-17,2025-10-10,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 114,248,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,2000.0,1,2025-10-15,2025-10-15,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 115,250,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3000.0,2,2025-10-17,2025-10-09,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-116,251,1,Individual,Residential,2 BHk,AMC,Yes,NON-GST,0,3499.98,3,2025-10-17,2025-10-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-117,255,1,Individual,Residential,"3 BHk- we will area cover kitchen, drainage balcony area only spray treatment",One Time,Yes,NON-GST,0,2000.0,1,2025-10-16,2025-10-15,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+116,251,1,Individual,Residential,2 BHk,AMC,Yes,NON-GST,0,3499.98,3,2025-10-17,2025-10-13,1,0,0,1,0,1,0,1,1,3.0,3.0,5.0,1.0,1.0,4.0,10.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,1
+117,255,1,Individual,Residential,"3 BHk- we will area cover kitchen, drainage balcony area only spray treatment",One Time,Yes,NON-GST,0,2000.0,1,2025-10-16,2025-10-15,1,0,0,1,0,0,0,1,1,3.0,4.0,5.0,0.0,0.0,4.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 118,257,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1200.0,1,2025-10-17,2025-10-17,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 119,258,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4999.98,3,2025-10-18,2025-10-16,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 120,259,1,Individual,Residential,1 BHk,One Time,Yes,NON-GST,0,1500.0,1,2025-10-18,2025-10-18,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 121,260,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1400.0,1,2025-12-04,2025-12-03,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-122,261,11,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,3999.99,3,2025-10-24,2025-10-23,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-123,264,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3000.01,1,2025-10-27,2025-10-27,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+122,261,11,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,3999.99,3,2025-10-24,2025-10-23,1,0,0,1,0,1,0,1,1,2.0,2.0,4.0,0.0,0.0,2.0,6.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+123,264,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3000.01,1,2025-10-27,2025-10-27,1,0,0,1,0,1,0,1,1,3.0,2.0,3.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,Manager,Pune,0,0
 124,269,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4000.0,2,2025-10-29,2025-10-28,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 125,272,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-10-29,2025-10-29,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-126,273,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1500.0,1,2025-10-30,2025-10-29,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+126,273,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1500.0,1,2025-10-30,2025-10-29,1,0,0,1,0,0,0,1,1,3.0,3.0,5.0,0.0,0.0,3.0,7.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,0
 127,274,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1700.0,1,2025-10-30,2025-10-29,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 128,275,11,Individual,Residential,1BHK,One Time,Yes,NON-GST,0,1500.0,1,2025-10-31,2025-10-06,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 129,278,1,Individual,Residential,1BHK,AMC,Yes,NON-GST,0,3000.0,1,2025-11-02,2025-10-31,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 130,284,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,2,2025-11-01,2025-10-28,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 131,285,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2500.0,1,2025-11-01,2025-10-31,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-132,286,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1800.0,1,2025-11-01,2025-10-31,1,0,0,1,0,2,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+132,286,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1800.0,1,2025-11-01,2025-10-31,1,0,0,1,0,2,0,1,1,3.0,3.0,5.0,0.0,0.0,3.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 133,287,1,Individual,Residential,3BHK,One Time,Yes,NON-GST,0,1800.0,1,2025-11-01,2025-11-01,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 134,288,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1800.0,1,2025-11-02,2025-11-01,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-135,289,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,3999.99,3,2025-11-02,2025-11-01,1,0,0,1,2,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+135,289,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,3999.99,3,2025-11-02,2025-11-01,1,0,0,1,2,1,1,1,1,3.0,1.0,3.0,0.0,0.0,2.0,4.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 136,292,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,3500.0,3,2025-11-03,2025-11-02,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 137,310,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,0.0,1,2025-11-07,2025-11-07,0,0,0,0,0,0,0,2,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,0
 138,310,1,Individual,Residential,2BHK,AMC,Yes,NON-GST,0,4500.0,1,2025-11-07,2025-11-07,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,1
-139,313,1,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,0.0,1,2025-11-08,2025-11-05,0,0,0,0,0,0,0,3,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,1
-140,313,0,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,0.0,1,2025-11-08,2025-11-05,0,0,0,0,0,0,0,3,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,1
+139,313,1,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,0.0,1,2025-11-08,2025-11-05,0,0,0,0,0,0,0,3,1,3.0,4.0,4.0,1.0,0.0,4.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Operations / Facility / Purchase,Pune,0,1
+140,313,0,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,0.0,1,2025-11-08,2025-11-05,0,0,0,0,0,0,0,3,1,3.0,4.0,4.0,1.0,0.0,4.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Operations / Facility / Purchase,Pune,0,1
 141,314,1,Individual,Residential,3BHK,AMC,Yes,NON-GST,0,4999.98,1,2025-11-08,2025-11-07,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-142,313,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,1,2025-11-08,2025-11-07,1,0,0,1,0,1,0,3,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,1
-143,301,1,Organization,Residential,at above address,One Time,Yes,NON-GST,0,3500.0,1,2025-11-08,2025-11-07,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+142,313,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,1,2025-11-08,2025-11-07,1,0,0,1,0,1,0,3,1,3.0,4.0,4.0,1.0,0.0,4.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Operations / Facility / Purchase,Pune,0,1
+143,301,1,Organization,Residential,at above address,One Time,Yes,NON-GST,0,3500.0,1,2025-11-08,2025-11-07,1,0,0,1,0,1,0,1,1,3.0,3.0,4.0,0.0,0.0,4.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Manager,Pune,0,0
 144,319,1,Individual,Residential,1RK,AMC,Yes,NON-GST,0,2500.0,1,2025-11-08,2025-11-07,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
 145,85,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,2000.0,1,2025-11-08,2025-11-08,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,0
 146,324,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,2000.0,1,2025-11-09,2025-11-08,1,0,0,1,0,2,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
@@ -146,7 +146,7 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 149,326,5,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,1200.0,1,2025-11-10,2025-11-10,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Thane,0,0
 151,330,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4000.0,2,2025-11-14,2025-11-12,1,0,0,1,2,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 152,332,1,Individual,Residential,At above address,One Time,Yes,NON-GST,0,0.0,1,2025-11-15,2025-11-11,0,0,0,0,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
-153,333,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4500.0,3,2025-11-15,2025-11-12,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Director / Head,Pune,0,1
+153,333,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4500.0,3,2025-11-15,2025-11-12,1,0,0,1,0,1,1,1,1,3.0,4.0,5.0,1.0,1.0,5.0,10.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Director / Head,Pune,0,1
 154,334,1,Individual,Residential,2BHk,AMC,Yes,NON-GST,0,12000.0,1,2025-11-13,2025-11-12,1,0,0,1,0,1,1,5,0,,,,,,,,,,,,Manager,Pune,0,1
 155,334,1,Individual,Residential,2BHk,AMC,Yes,NON-GST,0,12000.0,1,2025-11-13,2025-11-12,1,0,0,1,0,0,0,5,0,,,,,,,,,,,,Manager,Pune,0,1
 156,334,1,Individual,Residential,2BHk,AMC,Yes,NON-GST,0,12000.0,1,2025-11-13,2025-11-12,1,0,0,1,0,0,0,5,0,,,,,,,,,,,,Manager,Pune,0,1
@@ -158,9 +158,9 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 164,338,1,Individual,Residential,2 - BHK,AMC,Yes,NON-GST,0,3700.0,1,2025-11-14,2025-11-13,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 165,339,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3000.0,3,2025-11-13,2025-11-12,1,0,0,1,1,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 166,342,5,Individual,Residential,1bhk,One Time,Yes,NON-GST,0,1000.0,1,2025-11-13,2025-11-13,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Bhiwandi,0,0
-167,343,1,Individual,Residential,3BHK,One Time,Yes,NON-GST,0,2300.0,1,2025-11-15,2025-11-14,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+167,343,1,Individual,Residential,3BHK,One Time,Yes,NON-GST,0,2300.0,1,2025-11-15,2025-11-14,1,0,0,1,0,1,1,1,1,3.0,2.0,4.0,0.0,0.0,2.0,6.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 168,347,1,Individual,Residential,4.5BHK,One Time,Yes,NON-GST,0,5400.0,3,2025-11-14,2025-11-14,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-169,214,1,Individual,Industrial / Commercial,At above address,AMC,Yes,NON-GST,0,127200.0,Fortnight,2025-11-15,2025-09-29,3,0,0,1,0,1,1,3,0,,,,,,,,,,,,Manager,Pune,0,1
+169,214,1,Individual,Industrial / Commercial,At above address,AMC,Yes,NON-GST,0,127200.0,Fortnight,2025-11-15,2025-09-29,3,0,0,1,0,1,1,3,1,4.0,4.0,4.0,0.0,1.0,5.0,9.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Manager,Pune,0,1
 170,311,1,Organization,Industrial / Commercial,Society,AMC,Yes,NON-GST,0,22400.0,1,2025-11-15,2025-11-08,2,0,0,1,0,1,0,2,0,,,,,,,,,,,,Manager,Chinchwad,0,1
 171,354,11,Individual,Residential,Unknown,One Time,Yes,GST,0,7316.0,1,2025-11-15,2025-11-15,2,0,1,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pudukkottai,1,0
 172,352,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2200.0,1,2025-11-16,2025-11-15,1,0,0,1,0,1,1,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
@@ -168,29 +168,29 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 174,352,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2200.0,1,2025-11-16,2025-11-15,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 175,338,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3700.0,1,2025-11-16,2025-11-13,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 176,358,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1300.0,1,2025-11-17,2025-11-17,1,0,0,1,1,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-177,362,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,1200.0,1,2025-11-19,2025-11-18,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
-178,366,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1700.0,1,2025-11-20,2025-11-20,1,0,0,1,2,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+177,362,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,1200.0,1,2025-11-19,2025-11-18,1,0,0,1,0,1,1,1,1,3.0,4.0,4.0,0.0,0.0,4.0,8.0,[],[],0.0,0.0,Manager,Pune,0,0
+178,366,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1700.0,1,2025-11-20,2025-11-20,1,0,0,1,2,1,1,1,1,3.0,1.0,4.0,0.0,0.0,2.0,4.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 179,370,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,2,2025-11-21,2025-11-21,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-180,374,1,Individual,Residential,at above address,One Time,Yes,NON-GST,0,3500.0,1,2025-11-21,2025-11-21,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-181,377,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,1,2025-11-24,2025-11-22,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-182,378,1,Individual,Residential,2.5 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-11-24,2025-11-22,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-183,385,1,Individual,Residential,1 Bed Room only,One Time,Yes,NON-GST,0,2300.0,2,2025-11-25,2025-11-25,1,0,0,1,1,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-184,44,0,Organization,Residential,Society,One Time,Yes,NON-GST,0,3500.0,1,2025-11-25,2025-11-24,1,0,0,1,0,1,0,3,0,,,,,,,,,,,,Manager,Pune,0,0
+180,374,1,Individual,Residential,at above address,One Time,Yes,NON-GST,0,3500.0,1,2025-11-21,2025-11-21,1,0,0,1,0,1,0,1,1,4.0,3.0,5.0,0.0,0.0,3.0,7.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Sales / Coordinator,Pune,0,0
+181,377,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,1,2025-11-24,2025-11-22,1,0,0,1,0,1,1,1,1,3.0,4.0,4.0,0.0,0.0,4.0,7.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Sales / Coordinator,Pune,0,0
+182,378,1,Individual,Residential,2.5 BHK,AMC,Yes,NON-GST,0,3999.99,3,2025-11-24,2025-11-22,1,0,0,1,0,1,0,1,1,3.0,4.0,5.0,1.0,0.0,4.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,1
+183,385,1,Individual,Residential,1 Bed Room only,One Time,Yes,NON-GST,0,2300.0,2,2025-11-25,2025-11-25,1,0,0,1,1,1,1,1,1,2.0,2.0,3.0,0.0,0.0,3.0,4.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+184,44,0,Organization,Residential,Society,One Time,Yes,NON-GST,0,3500.0,1,2025-11-25,2025-11-24,1,0,0,1,0,1,0,3,1,3.0,4.0,4.0,0.0,0.0,4.0,7.0,[],"[""society_common_area""]",0.0,1.0,Manager,Pune,0,0
 185,389,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1400.0,1,2025-11-27,2025-11-26,1,0,0,1,0,2,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 186,390,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-11-27,2025-11-26,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-187,393,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-11-28,2025-11-27,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-188,401,1,Individual,Residential,at above address,One Time,Yes,NON-GST,0,1400.0,1,2025-12-03,2025-12-03,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-189,406,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3500.0,2,2025-12-05,2025-12-04,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+187,393,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-11-28,2025-11-27,1,0,0,1,0,1,0,1,1,4.0,4.0,5.0,1.0,1.0,5.0,9.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,1
+188,401,1,Individual,Residential,at above address,One Time,Yes,NON-GST,0,1400.0,1,2025-12-03,2025-12-03,1,0,0,1,0,0,0,1,1,4.0,4.0,4.0,0.0,0.0,4.0,7.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+189,406,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3500.0,2,2025-12-05,2025-12-04,1,0,0,1,0,1,0,1,1,2.0,2.0,3.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 190,407,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2250.0,1,2025-12-06,2025-12-05,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-191,408,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1400.0,1,2025-12-06,2025-12-05,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+191,408,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1400.0,1,2025-12-06,2025-12-05,1,0,0,1,0,1,0,1,1,3.0,4.0,5.0,0.0,0.0,3.0,8.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,0
 192,409,1,Individual,Residential,2 bhk,AMC,Yes,NON-GST,0,1333.33,3,2025-12-06,2025-12-05,1,0,0,1,0,2,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 193,410,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3500.0,2,2025-12-06,2025-12-06,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-194,411,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1200.0,3,2025-12-07,2025-12-06,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+194,411,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1200.0,3,2025-12-07,2025-12-06,1,0,0,1,0,1,1,1,1,4.0,3.0,4.0,0.0,0.0,4.0,7.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 195,424,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1500.0,1,2025-12-10,2025-12-10,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 196,430,0,Individual,Residential,2BHK,AMC,Yes,NON-GST,0,4000.0,1,2025-12-12,2025-12-10,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,0,1
 197,430,0,Individual,Residential,2BHK,AMC,Yes,NON-GST,0,4000.0,1,2025-12-12,2025-12-10,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Manager,Pune,0,1
 198,421,1,Organization,Industrial / Commercial,Shop,AMC,Yes,NON-GST,0,18000.0,1,2025-12-12,2025-12-08,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
-199,434,4,Organization,Industrial / Commercial,Hospital,AMC,Yes,NON-GST,0,0.0,1,2025-12-22,2025-12-15,0,0,0,0,0,1,0,2,0,,,,,,,,,,,,Manager,Pune,0,1
+199,434,4,Organization,Industrial / Commercial,Hospital,AMC,Yes,NON-GST,0,0.0,1,2025-12-22,2025-12-15,0,0,0,0,0,1,0,2,1,4.0,4.0,5.0,1.0,1.0,4.0,9.0,"[""rodents_rats""]",[],1.0,0.0,Manager,Pune,0,1
 200,335,1,Organization,Industrial / Commercial,company,One Time,Yes,NON-GST,0,0.0,1,2025-12-18,2025-12-17,0,0,0,0,0,0,0,3,0,,,,,,,,,,,,Manager,Pune,0,0
 201,445,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,9000.0,1,2025-12-20,2025-12-19,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 202,446,1,Individual,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,3000.0,2,2025-12-20,2025-12-16,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
@@ -201,40 +201,40 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 207,458,1,Organization,Residential,Termite,One Time,Yes,NON-GST,0,5500.0,1,2025-12-28,2025-12-27,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
 208,459,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2000.0,1,2025-12-28,2025-12-27,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 209,460,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2200.0,1,2025-12-29,2025-12-29,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-210,462,1,Individual,Residential,2BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-12-30,2025-12-29,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+210,462,1,Individual,Residential,2BHK,AMC,Yes,NON-GST,0,3499.98,3,2025-12-30,2025-12-29,1,0,0,1,0,1,1,1,1,3.0,4.0,5.0,1.0,1.0,4.0,8.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Sales / Coordinator,Pune,0,1
 211,463,5,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,1200.0,1,2025-12-28,2025-12-23,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Thane,0,0
-212,466,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2026-01-01,2025-12-30,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Director / Head,Pune,0,1
-213,467,1,Individual,Residential,2Bhk,One Time,Yes,NON-GST,0,2000.0,1,2026-01-03,2026-01-01,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
+212,466,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,3,2026-01-01,2025-12-30,1,0,0,1,0,0,0,1,1,4.0,4.0,5.0,0.0,0.0,4.0,10.0,[],[],0.0,0.0,Director / Head,Pune,0,1
+213,467,1,Individual,Residential,2Bhk,One Time,Yes,NON-GST,0,2000.0,1,2026-01-03,2026-01-01,1,0,0,1,0,1,1,1,1,3.0,3.0,4.0,0.0,0.0,4.0,8.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Manager,Pune,0,0
 214,90,1,Organization,Industrial / Commercial,At above address,One Time,Yes,NON-GST,0,8000.0,1,2026-01-07,2026-01-06,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,0,0
 215,479,1,Organization,Residential,Bunglow,One Time,Yes,GST,0,5310.0,1,2026-01-07,2026-01-06,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,1,0
 216,35,1,Organization,Industrial / Commercial,ss,One Time,No,NON-GST,0,999.99,1,2026-01-07,2026-01-01,1,0,0,1,0,1,0,7,0,,,,,,,,,,,,Sales / Coordinator,Test,0,0
-217,434,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,GST,0,35400.0,1,2025-12-22,2025-12-10,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,1,0
-218,426,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,8400.0,1,2025-12-21,2025-12-10,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+217,434,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,GST,0,35400.0,1,2025-12-22,2025-12-10,1,0,0,1,0,0,0,2,1,4.0,4.0,5.0,1.0,1.0,4.0,9.0,"[""rodents_rats""]",[],1.0,0.0,Manager,Pune,1,0
+218,426,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,8400.0,1,2025-12-21,2025-12-10,1,0,0,1,0,0,0,1,1,4.0,3.0,5.0,0.0,0.0,4.0,7.0,[],"[""warehouse_godown""]",0.0,1.0,Manager,Pune,0,0
 219,300,1,Organization,Residential,Unknown,One Time,Yes,GST,0,21240.0,1,2026-01-11,2025-11-05,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,1,0
 220,311,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,22400.0,1,2025-11-10,2025-11-07,2,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Chinchwad,0,0
 221,484,1,Individual,Residential,1 BHK,AMC,Yes,NON-GST,0,2599.98,3,2026-01-11,2026-01-09,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 222,486,1,Organization,Industrial / Commercial,At about address,One Time,Yes,NON-GST,0,0.0,1,2026-01-11,2026-01-10,0,0,0,0,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 223,487,1,Individual,Residential,2bhk,AMC,Yes,NON-GST,0,0.0,1,2026-01-11,2026-01-10,0,0,0,0,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
-224,489,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,3699.99,3,2026-01-13,2026-01-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-225,492,1,Individual,Residential,1 Bhk,AMC,Yes,NON-GST,0,3000.0,1,2026-01-17,2026-01-13,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
-226,500,5,Individual,Residential,1bhk,One Time,Yes,NON-GST,0,1200.0,1,2026-01-23,2026-01-17,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Thane,0,0
+224,489,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,3699.99,3,2026-01-13,2026-01-13,1,0,0,1,0,1,0,1,1,4.0,4.0,5.0,0.0,0.0,3.0,7.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Sales / Coordinator,Pune,0,0
+225,492,1,Individual,Residential,1 Bhk,AMC,Yes,NON-GST,0,3000.0,1,2026-01-17,2026-01-13,1,0,0,1,0,0,0,1,1,4.0,3.0,4.0,1.0,0.0,5.0,8.0,[],[],0.0,0.0,Manager,Pune,0,1
+226,500,5,Individual,Residential,1bhk,One Time,Yes,NON-GST,0,1200.0,1,2026-01-23,2026-01-17,1,0,0,1,0,0,0,1,1,4.0,3.0,4.0,0.0,0.0,4.0,8.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Manager,Thane,0,0
 227,508,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4500.0,3,2026-01-20,2026-01-19,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 228,479,1,Organization,Residential,Bunglow,One Time,Yes,GST,0,7670.0,1,2026-01-22,2026-01-17,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,1,0
-229,497,1,Organization,Industrial / Commercial,office,AMC,Yes,GST,0,8496.0,4,2026-01-23,2026-01-16,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,1,1
+229,497,1,Organization,Industrial / Commercial,office,AMC,Yes,GST,0,8496.0,4,2026-01-23,2026-01-16,1,0,0,1,0,0,0,1,1,4.0,4.0,4.0,1.0,0.0,5.0,10.0,[],[],0.0,0.0,Manager,Pune,1,1
 230,384,5,Organization,Residential,Unknown,One Time,Yes,GST,0,34220.0,1,2025-12-01,2025-11-21,1,0,1,0,0,0,0,1,0,,,,,,,,,,,,Manager,Mumbai,1,0
 231,514,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-01-24,2026-01-23,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 232,516,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2700.0,3,2026-01-24,2025-01-23,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-233,517,1,Individual,Residential,1Bhk,One Time,Yes,NON-GST,0,3000.0,1,2026-01-24,2026-01-22,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
-234,518,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1400.0,1,2026-01-24,2026-01-24,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+233,517,1,Individual,Residential,1Bhk,One Time,Yes,NON-GST,0,3000.0,1,2026-01-24,2026-01-22,1,0,0,1,0,1,0,1,1,3.0,3.0,5.0,0.0,0.0,3.0,8.0,[],"[""society_common_area""]",0.0,1.0,Manager,Pune,0,0
+234,518,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1400.0,1,2026-01-24,2026-01-24,1,0,0,1,0,1,0,1,1,4.0,3.0,5.0,0.0,0.0,3.0,7.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 235,520,1,Individual,Residential,2Bhk,AMC,Yes,NON-GST,0,4000.0,1,2026-01-30,2026-01-27,1,0,0,1,1,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
-236,524,1,Individual,Institutional,Unknown,One Time,Yes,NON-GST,0,3000.0,1,2026-01-28,2026-01-27,2,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+236,524,1,Individual,Institutional,Unknown,One Time,Yes,NON-GST,0,3000.0,1,2026-01-28,2026-01-27,2,0,0,1,0,0,0,1,1,3.0,4.0,5.0,0.0,0.0,4.0,7.0,[],[],0.0,0.0,Manager,Pune,0,0
 237,532,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-01-30,2026-01-29,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 238,534,1,Individual,Residential,1.5 BHK,One Time,Yes,NON-GST,0,3000.0,2,2026-01-31,2026-01-29,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 239,535,1,Individual,Residential,1BHK,AMC,Yes,NON-GST,0,2700.0,3,2026-01-31,2026-01-31,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 240,536,1,Individual,Residential,1 BHK,AMC,Yes,NON-GST,0,2700.0,3,2026-01-31,2026-01-31,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-241,527,1,Organization,Industrial / Commercial,At above address,One Time,Yes,NON-GST,0,3900.0,1,2026-01-31,2026-01-28,3,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+241,527,1,Organization,Industrial / Commercial,At above address,One Time,Yes,NON-GST,0,3900.0,1,2026-01-31,2026-01-28,3,0,0,1,0,0,0,1,1,3.0,2.0,3.0,0.0,0.0,3.0,5.0,[],[],0.0,0.0,Manager,Pune,0,0
 242,540,5,Individual,Residential,1BHK,One Time,Yes,NON-GST,0,1000.0,1,2026-01-24,2026-01-24,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Kalyan,0,0
-243,545,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,1,2026-02-07,2026-02-06,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+243,545,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,1,2026-02-07,2026-02-06,1,0,0,1,0,0,0,1,1,4.0,3.0,5.0,0.0,0.0,4.0,7.0,"[""cockroaches""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 244,550,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,1800.0,1,2026-02-06,2026-02-06,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 245,555,1,Individual,Residential,2bhk,AMC,Yes,NON-GST,0,3699.0,3,2026-02-07,2026-02-06,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 246,559,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,6000.0,2,2026-02-10,2026-02-09,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
@@ -243,72 +243,72 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 249,553,0,Organization,Industrial / Commercial,Common area,One Time,Yes,NON-GST,0,2100.0,1,2026-02-11,2026-02-07,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 250,571,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-02-14,2026-02-13,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 251,572,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,2000.0,1,2026-02-14,2026-02-13,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-252,576,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4000.0,1,2026-02-15,2026-02-14,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-253,580,0,Individual,Residential,2Bhk,One Time,Yes,NON-GST,0,0.0,1,2026-02-16,2026-02-16,0,0,0,0,0,1,1,2,0,,,,,,,,,,,,Manager,Pune,0,0
-254,580,0,Individual,Residential,2Bhk,One Time,Yes,NON-GST,0,2000.0,1,2026-02-16,2026-02-16,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,0,0
+252,576,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4000.0,1,2026-02-15,2026-02-14,1,0,0,1,0,0,0,1,1,3.0,2.0,3.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+253,580,0,Individual,Residential,2Bhk,One Time,Yes,NON-GST,0,0.0,1,2026-02-16,2026-02-16,0,0,0,0,0,1,1,2,1,3.0,4.0,4.0,0.0,0.0,3.0,7.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Manager,Pune,0,0
+254,580,0,Individual,Residential,2Bhk,One Time,Yes,NON-GST,0,2000.0,1,2026-02-16,2026-02-16,1,0,0,1,0,0,0,2,1,3.0,4.0,4.0,0.0,0.0,3.0,7.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Manager,Pune,0,0
 255,583,1,Individual,Residential,2BHK,AMC,Yes,NON-GST,0,4200.0,3,2026-02-19,2026-02-18,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-256,567,1,Organization,Residential,Bungalow,One Time,Yes,NON-GST,0,4000.0,1,2026-02-19,2026-02-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+256,567,1,Organization,Residential,Bungalow,One Time,Yes,NON-GST,0,4000.0,1,2026-02-19,2026-02-13,1,0,0,1,0,1,0,1,1,3.0,2.0,4.0,0.0,0.0,2.0,4.0,[],[],0.0,0.0,Manager,Pune,0,0
 257,588,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-02-19,2026-02-18,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 258,570,1,Organization,Industrial / Commercial,1,One Time,Yes,NON-GST,0,8000.0,1,2026-02-19,2026-02-16,1,0,1,0,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 259,595,1,Individual,Residential,2 Bhk,One Time,Yes,NON-GST,0,2000.0,1,2026-02-20,2026-02-19,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 260,596,1,Individual,Residential,2 Rooms,One Time,Yes,NON-GST,0,5500.0,2,2026-02-20,2026-02-19,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 261,600,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,2800.0,2,2026-02-21,2026-02-20,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 262,601,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1800.0,1,2026-02-21,2026-02-20,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-263,602,1,Individual,Industrial / Commercial,at above address,One Time,Yes,NON-GST,0,2000.0,1,2026-02-21,2026-02-21,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
-264,603,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,3799.98,3,2026-02-22,2026-02-21,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+263,602,1,Individual,Industrial / Commercial,at above address,One Time,Yes,NON-GST,0,2000.0,1,2026-02-21,2026-02-21,1,0,0,1,0,1,0,1,1,4.0,3.0,4.0,0.0,0.0,4.0,8.0,[],"[""warehouse_godown""]",0.0,1.0,Manager,Pune,0,0
+264,603,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,3799.98,3,2026-02-22,2026-02-21,1,0,0,1,0,0,0,1,1,2.0,2.0,3.0,0.0,0.0,3.0,6.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 265,605,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1300.0,1,2026-02-21,2026-02-20,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
 269,608,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,6000.0,1,2026-02-23,2026-02-22,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
 270,614,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,4200.0,3,2026-02-24,2026-02-24,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-271,36,1,Unknown,Industrial / Commercial,single,One Time,Yes,GST,0,2360.0,1,2026-02-25,2026-02-24,1,0,0,1,0,1,0,3,0,,,,,,,,,,,,Other,Pune,1,0
+271,36,1,Unknown,Industrial / Commercial,single,One Time,Yes,GST,0,2360.0,1,2026-02-25,2026-02-24,1,0,0,1,0,1,0,3,1,3.0,1.0,3.0,0.0,0.0,2.0,4.0,[],[],0.0,0.0,Other,Pune,1,0
 272,621,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,4000.0,1,2026-03-07,2026-02-24,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 273,622,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,3000.0,1,2026-03-07,2026-02-20,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 274,490,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,90000.0,1,2026-03-01,2026-02-17,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 276,625,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2026-02-27,2026-02-27,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-277,579,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,12800.0,1,2026-02-28,2026-02-27,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Pune,0,0
+277,579,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,12800.0,1,2026-02-28,2026-02-27,1,0,0,1,0,1,1,1,1,3.0,2.0,4.0,0.0,0.0,2.0,5.0,[],[],0.0,0.0,Manager,Pune,0,0
 278,627,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1800.0,1,2026-02-28,2026-02-28,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Manager,Pune,0,0
 279,627,1,Individual,Residential,2 bhk,One Time,Yes,NON-GST,0,1800.0,1,2026-02-28,2026-02-27,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Manager,Pune,0,0
-280,630,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-03-04,2026-03-02,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-281,152,1,Individual,Residential,Bunglow,AMC,Yes,NON-GST,0,6000.0,3,2026-03-04,2026-03-02,1,0,0,1,0,1,1,2,0,,,,,,,,,,,,Director / Head,Pune,0,1
-282,641,1,Individual,Residential,1,One Time,Yes,NON-GST,0,2000.0,1,2026-03-08,2026-03-02,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+280,630,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-03-04,2026-03-02,1,0,0,1,0,1,0,1,1,3.0,4.0,4.0,0.0,0.0,3.0,7.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
+281,152,1,Individual,Residential,Bunglow,AMC,Yes,NON-GST,0,6000.0,3,2026-03-04,2026-03-02,1,0,0,1,0,1,1,2,1,4.0,3.0,4.0,0.0,0.0,5.0,9.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Director / Head,Pune,0,1
+282,641,1,Individual,Residential,1,One Time,Yes,NON-GST,0,2000.0,1,2026-03-08,2026-03-02,1,0,0,1,0,0,0,1,1,4.0,3.0,5.0,0.0,0.0,4.0,7.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Manager,Pune,0,0
 283,644,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2360.0,1,2026-03-07,2026-03-06,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 284,645,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1500.0,1,2026-03-07,2026-03-06,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 285,259,1,Individual,Residential,1 BHK,AMC,Yes,NON-GST,0,3000.0,3,2026-03-07,2026-03-05,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 286,646,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,3000.0,1,2026-03-07,2026-02-20,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-287,649,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1300.0,1,2026-03-07,2026-03-07,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+287,649,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1300.0,1,2026-03-07,2026-03-07,1,0,0,1,0,1,1,1,1,4.0,4.0,4.0,0.0,0.0,4.0,7.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 288,653,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-03-08,2026-03-07,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 289,654,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-03-08,2026-03-07,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 290,656,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,7000.0,2,2026-03-08,2026-03-06,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 291,662,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-03-12,2026-03-10,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-292,663,1,Individual,Residential,2.5 BHK,One Time,Yes,NON-GST,0,1800.0,1,2026-03-12,2026-03-10,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+292,663,1,Individual,Residential,2.5 BHK,One Time,Yes,NON-GST,0,1800.0,1,2026-03-12,2026-03-10,1,0,0,1,0,1,0,1,1,4.0,4.0,5.0,0.0,0.0,4.0,7.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,0
 293,670,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1500.0,1,2026-03-14,2026-03-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 294,671,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1500.0,1,2026-03-14,2026-03-12,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 295,672,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-03-14,2026-03-11,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 296,677,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2026-03-16,2026-03-16,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 297,683,1,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,500000.0,6,2026-03-20,2026-03-18,1,0,1,0,0,0,0,2,0,,,,,,,,,,,,Other,Pune,0,1
 298,683,1,Individual,Residential,Unknown,AMC,NOT SELECTED,GST,0,0.0,NOT SELECTED,2026-03-20,2026-03-18,0,0,0,0,0,1,0,2,0,,,,,,,,,,,,Other,Pune,1,1
-301,681,1,Individual,Residential,2.5 BHK,AMC,Yes,NON-GST,0,3799.98,3,2026-03-18,2026-03-17,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+301,681,1,Individual,Residential,2.5 BHK,AMC,Yes,NON-GST,0,3799.98,3,2026-03-18,2026-03-17,1,0,0,1,0,1,0,2,1,4.0,4.0,4.0,1.0,1.0,5.0,9.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,1
 302,682,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1850.0,1,2026-03-18,2026-03-16,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 303,685,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,2500.0,1,2026-03-19,2026-03-18,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 304,691,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3499.98,3,2026-03-20,2026-03-19,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-305,692,1,Individual,Residential,1 RK,One Time,Yes,NON-GST,0,1500.0,1,2026-03-21,2026-03-13,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+305,692,1,Individual,Residential,1 RK,One Time,Yes,NON-GST,0,1500.0,1,2026-03-21,2026-03-13,1,0,0,1,0,1,0,1,1,4.0,3.0,5.0,0.0,0.0,4.0,7.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Sales / Coordinator,Pune,0,0
 306,695,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-03-22,2026-03-20,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 309,696,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1600.0,1,2026-03-21,2026-03-19,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 310,702,0,Organization,Industrial / Commercial,Unknown,One Time,Yes,GST,0,11800.0,1,2026-03-24,2026-03-24,1,0,1,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Ahmednagar,1,0
 311,685,1,Individual,Residential,Unknown,AMC,NOT SELECTED,GST,0,0.0,NOT SELECTED,2026-03-19,2026-03-25,0,0,0,0,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,1
-312,681,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3799.98,3,2026-03-18,2026-03-17,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+312,681,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3799.98,3,2026-03-18,2026-03-17,1,0,0,1,0,1,0,2,1,4.0,4.0,4.0,1.0,1.0,5.0,9.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,1
 313,706,1,Individual,Residential,4 BHK,AMC,Yes,NON-GST,0,5499.99,3,2026-03-27,2026-03-25,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-314,707,1,Individual,Residential,Only Kitchen and outlet,One Time,Yes,NON-GST,0,1400.0,1,2026-03-27,2026-03-26,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+314,707,1,Individual,Residential,Only Kitchen and outlet,One Time,Yes,NON-GST,0,1400.0,1,2026-03-27,2026-03-26,1,0,0,1,0,1,1,1,1,2.0,2.0,3.0,0.0,0.0,3.0,4.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 315,708,1,Individual,Residential,1.5 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-03-27,2026-03-26,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 316,710,1,Individual,Residential,Bunglow,One Time,Yes,NON-GST,0,2800.0,1,2026-03-27,2026-03-27,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-319,721,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1500.0,1,2026-03-29,2026-03-29,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-320,214,1,Individual,Industrial / Commercial,Unknown,AMC,NOT SELECTED,GST,0,0.0,NOT SELECTED,2025-11-15,2026-04-01,0,0,0,0,0,1,0,3,0,,,,,,,,,,,,Manager,Pune,1,1
-321,214,1,Individual,Industrial / Commercial,Unknown,AMC,NOT SELECTED,GST,0,0.0,NOT SELECTED,2026-04-04,2026-04-01,0,0,0,0,0,0,0,3,0,,,,,,,,,,,,Manager,Pune,1,1
+319,721,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1500.0,1,2026-03-29,2026-03-29,1,0,0,1,0,1,0,1,1,4.0,3.0,4.0,0.0,0.0,4.0,7.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
+320,214,1,Individual,Industrial / Commercial,Unknown,AMC,NOT SELECTED,GST,0,0.0,NOT SELECTED,2025-11-15,2026-04-01,0,0,0,0,0,1,0,3,1,4.0,4.0,4.0,0.0,1.0,5.0,9.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Manager,Pune,1,1
+321,214,1,Individual,Industrial / Commercial,Unknown,AMC,NOT SELECTED,GST,0,0.0,NOT SELECTED,2026-04-04,2026-04-01,0,0,0,0,0,0,0,3,1,4.0,4.0,4.0,0.0,1.0,5.0,9.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Manager,Pune,1,1
 322,730,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-04-02,2026-03-26,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-323,741,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,8000.0,2,2026-04-06,2026-04-03,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-324,742,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1300.0,1,2026-04-08,2026-04-07,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Amravati,0,0
-325,758,1,Individual,Residential,1 Bhk,One Time,Yes,NON-GST,0,1500.0,1,2026-04-10,2026-04-09,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,0,0
-326,758,1,Individual,Residential,1 Bhk,One Time,Yes,NON-GST,0,1500.0,1,2026-04-10,2026-04-09,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Pune,0,0
-327,759,1,Individual,Residential,at above address,One Time,Yes,NON-GST,0,1800.0,1,2026-04-10,2026-04-09,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+323,741,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,8000.0,2,2026-04-06,2026-04-03,1,0,0,1,0,0,0,1,1,3.0,4.0,5.0,0.0,0.0,3.0,7.0,[],"[""society_common_area""]",0.0,1.0,Sales / Coordinator,Pune,0,0
+324,742,0,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1300.0,1,2026-04-08,2026-04-07,1,0,0,1,0,0,0,1,1,3.0,3.0,4.0,0.0,0.0,4.0,8.0,[],[],0.0,0.0,Manager,Amravati,0,0
+325,758,1,Individual,Residential,1 Bhk,One Time,Yes,NON-GST,0,1500.0,1,2026-04-10,2026-04-09,1,0,0,1,0,0,0,2,1,4.0,4.0,5.0,0.0,0.0,4.0,8.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Manager,Pune,0,0
+326,758,1,Individual,Residential,1 Bhk,One Time,Yes,NON-GST,0,1500.0,1,2026-04-10,2026-04-09,1,0,0,1,0,0,0,2,1,4.0,4.0,5.0,0.0,0.0,4.0,8.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Manager,Pune,0,0
+327,759,1,Individual,Residential,at above address,One Time,Yes,NON-GST,0,1800.0,1,2026-04-10,2026-04-09,1,0,0,1,0,0,0,1,1,3.0,4.0,4.0,0.0,0.0,4.0,7.0,"[""cockroaches""]","[""kitchen_pantry""]",1.0,1.0,Sales / Coordinator,Pune,0,0
 328,760,1,Individual,Residential,Kitchen,One Time,Yes,NON-GST,0,1500.0,1,2026-04-10,2026-04-10,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 329,506,1,Organization,Industrial / Commercial,At above address,AMC,Yes,NON-GST,0,62400.0,12,2026-04-10,2026-04-09,3,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
 330,761,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3000.0,3,2026-04-11,2026-04-09,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
@@ -318,7 +318,7 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 334,776,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,4000.0,2,2026-04-18,2026-04-18,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 335,777,1,Individual,Residential,2,One Time,Yes,NON-GST,0,1800.0,1,2026-04-18,2026-04-15,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 336,784,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1800.0,1,2026-04-26,2026-04-25,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-337,788,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-04-29,2026-03-20,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+337,788,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-04-29,2026-03-20,1,0,0,1,0,1,0,1,1,3.0,4.0,4.0,0.0,0.0,4.0,7.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 338,797,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3000.0,3,2026-05-02,2026-05-02,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 340,801,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-05-02,2026-04-30,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 341,803,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,1,2026-05-05,2026-05-04,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
@@ -327,30 +327,30 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 347,812,1,Individual,Residential,50kg,One Time,Yes,NON-GST,0,8496.0,1,2026-04-09,2026-04-03,2,0,1,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 348,818,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1700.0,1,2026-05-09,2026-05-09,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 349,765,6,Organization,Industrial / Commercial,Wooden Pallet,One Time,Yes,NON-GST,0,3800.0,1,2026-05-07,2026-04-11,1,1,0,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-350,820,1,Individual,Residential,"2nos Kitchen, Outlet spray and cloth cupboard",One Time,Yes,NON-GST,0,3500.0,1,2026-05-11,2026-05-07,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+350,820,1,Individual,Residential,"2nos Kitchen, Outlet spray and cloth cupboard",One Time,Yes,NON-GST,0,3500.0,1,2026-05-11,2026-05-07,1,0,0,1,0,1,1,1,1,3.0,4.0,4.0,0.0,0.0,3.0,7.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 351,285,1,Individual,Residential,2.5 BHK,AMC,Yes,NON-GST,0,4500.0,1,2026-05-10,2026-05-08,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-352,847,1,Individual,Residential,4 BHK,One Time,Yes,NON-GST,1,6000.0,NOT SELECTED,2026-05-18,2026-05-05,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+352,847,1,Individual,Residential,4 BHK,One Time,Yes,NON-GST,1,6000.0,NOT SELECTED,2026-05-18,2026-05-05,1,0,0,1,0,0,0,1,1,3.0,3.0,5.0,0.0,0.0,3.0,7.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,0
 355,854,1,Individual,Industrial / Commercial,Shop,One Time,Yes,NON-GST,0,2800.0,NOT SELECTED,2026-05-20,2026-05-19,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 356,863,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,3499.98,NOT SELECTED,2026-05-21,2026-05-20,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 363,873,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,1,3600.0,NOT SELECTED,2026-05-26,2026-05-23,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 364,878,5,Individual,Residential,1BHK,One Time,Yes,NON-GST,1,4500.0,NOT SELECTED,2026-05-07,2026-05-01,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Manager,Thane,0,0
 365,33,1,Unknown,Residential,2 BHK,One Time,Yes,NON-GST,1,1800.0,NOT SELECTED,2026-05-27,2026-05-26,1,0,0,1,0,1,1,3,0,,,,,,,,,,,,Residential / Owner,Pune,0,0
-366,880,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2000.0,NOT SELECTED,2026-05-27,2026-05-25,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+366,880,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2000.0,NOT SELECTED,2026-05-27,2026-05-25,1,0,0,1,0,1,0,1,1,4.0,3.0,4.0,0.0,0.0,4.0,8.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,0
 367,881,1,Individual,Residential,Unknown,One Time,Yes,GST,1,3776.0,NOT SELECTED,2026-05-27,2026-05-21,1,1,0,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
-368,882,12,Individual,Residential,Unknown,One Time,Yes,NON-GST,1,750.0,NOT SELECTED,2026-05-27,2026-05-22,2,0,1,0,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Ahilyanagar,0,0
+368,882,12,Individual,Residential,Unknown,One Time,Yes,NON-GST,1,750.0,NOT SELECTED,2026-05-27,2026-05-22,2,0,1,0,0,0,0,1,1,4.0,3.0,4.0,0.0,0.0,4.0,8.0,[],"[""kitchen_pantry""]",0.0,1.0,Sales / Coordinator,Ahilyanagar,0,0
 369,885,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2500.0,NOT SELECTED,2026-05-28,2026-05-26,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 370,887,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,1800.0,NOT SELECTED,2026-05-30,2026-05-29,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 371,884,1,Organization,Industrial / Commercial,Unknown,AMC,Yes,GST,0,57112.0,NOT SELECTED,2026-06-01,2026-05-27,3,0,1,1,0,0,0,2,0,,,,,,,,,,,,Director / Head,Pune,1,1
 372,893,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,1,5427.99,1,2026-06-02,2026-06-02,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 373,896,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,1,4719.99,1,2026-06-04,2026-06-02,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-374,899,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,1,2000.0,NOT SELECTED,2026-06-03,2026-06-03,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-375,900,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,1,2800.0,NOT SELECTED,2026-06-04,2026-06-02,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-376,901,4,Individual,Residential,flat,One Time,Yes,NON-GST,0,800.0,NOT SELECTED,2026-06-29,2026-06-28,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Manager,Amravati,0,0
-377,901,4,Individual,Residential,flat,One Time,Yes,NON-GST,0,800.0,NOT SELECTED,2026-06-29,2026-06-28,1,0,0,1,0,0,0,2,0,,,,,,,,,,,,Manager,Amravati,0,0
-379,904,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,1,2500.0,NOT SELECTED,2026-06-04,2026-06-03,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+374,899,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,1,2000.0,NOT SELECTED,2026-06-03,2026-06-03,1,0,0,1,0,1,1,1,1,3.0,4.0,4.0,0.0,0.0,4.0,7.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
+375,900,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,1,2800.0,NOT SELECTED,2026-06-04,2026-06-02,1,0,0,1,0,1,0,1,1,4.0,4.0,4.0,0.0,0.0,4.0,7.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+376,901,4,Individual,Residential,flat,One Time,Yes,NON-GST,0,800.0,NOT SELECTED,2026-06-29,2026-06-28,1,0,0,1,0,1,0,2,1,3.0,3.0,4.0,0.0,0.0,4.0,7.0,[],[],0.0,0.0,Manager,Amravati,0,0
+377,901,4,Individual,Residential,flat,One Time,Yes,NON-GST,0,800.0,NOT SELECTED,2026-06-29,2026-06-28,1,0,0,1,0,0,0,2,1,3.0,3.0,4.0,0.0,0.0,4.0,7.0,[],[],0.0,0.0,Manager,Amravati,0,0
+379,904,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,1,2500.0,NOT SELECTED,2026-06-04,2026-06-03,1,0,0,1,0,1,1,1,1,2.0,2.0,3.0,0.0,0.0,2.0,5.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 380,909,1,Individual,Residential,Bunglow,One Time,Yes,NON-GST,0,1800.0,NOT SELECTED,2026-06-05,2026-06-04,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
 381,916,1,Individual,Residential,Only for kitchen,One Time,Yes,NON-GST,1,1500.0,NOT SELECTED,2026-06-06,2026-06-05,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Nagpur,0,0
-382,921,1,Individual,Residential,Only kitchen and outlet spraying,One Time,Yes,NON-GST,1,1500.0,NOT SELECTED,2026-06-07,2026-06-06,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+382,921,1,Individual,Residential,Only kitchen and outlet spraying,One Time,Yes,NON-GST,1,1500.0,NOT SELECTED,2026-06-07,2026-06-06,1,0,0,1,0,0,0,1,1,3.0,3.0,5.0,0.0,0.0,4.0,7.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
 383,933,1,Individual,Residential,1 BHK,AMC,Yes,NON-GST,1,3000.0,NOT SELECTED,2026-06-10,2026-05-23,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 384,931,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,1,3600.0,NOT SELECTED,2026-06-10,2026-06-09,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
 385,939,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,2000.0,NOT SELECTED,2026-06-12,2026-06-11,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
@@ -360,38 +360,38 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 389,963,1,Individual,Residential,2BHK,One Time,Yes,NON-GST,0,2000.0,NOT SELECTED,2026-06-20,2026-06-18,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 390,967,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,1800.0,NOT SELECTED,2026-06-19,2026-06-18,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 391,969,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2950.0,1,2026-06-20,2026-06-07,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-392,970,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2000.0,NOT SELECTED,2026-06-20,2026-06-19,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+392,970,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2000.0,NOT SELECTED,2026-06-20,2026-06-19,1,0,0,1,0,1,1,1,1,3.0,3.0,5.0,0.0,0.0,4.0,7.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,0
 393,971,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,3500.0,NOT SELECTED,2026-06-21,2026-06-14,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 394,976,1,Individual,Residential,Bunglow,One Time,Yes,NON-GST,1,11000.0,NOT SELECTED,2026-06-24,2026-06-22,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 395,980,1,Individual,Residential,4 BHK,AMC,Yes,NON-GST,1,4500.0,NOT SELECTED,2026-06-23,2026-06-23,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 396,988,1,Individual,Residential,Kitchen and Outlet Spray Treatmenet,One Time,Yes,NON-GST,1,1500.0,NOT SELECTED,2026-06-25,2026-06-24,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 397,990,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,1,2500.0,NOT SELECTED,2026-06-26,2026-06-25,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 398,992,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,1,2500.0,NOT SELECTED,2026-06-26,2026-06-23,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-399,996,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,1700.0,NOT SELECTED,2026-06-27,2026-06-26,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+399,996,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,1700.0,NOT SELECTED,2026-06-27,2026-06-26,1,0,0,1,0,0,0,1,1,4.0,4.0,4.0,0.0,0.0,4.0,8.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Sales / Coordinator,Pune,0,0
 400,991,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2124.0,1,2026-06-22,2026-06-22,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 401,1000,1,Individual,Residential,1 Room,One Time,Yes,NON-GST,1,2700.0,NOT SELECTED,2026-06-28,2026-06-27,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 402,1022,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2000.0,NOT SELECTED,2026-07-01,2026-07-01,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 403,1026,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,2360.0,1,2026-07-03,2026-07-02,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 404,1027,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,1,1700.0,NOT SELECTED,2026-07-03,2026-07-03,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 405,994,1,Organization,Industrial / Commercial,at above address,AMC,Yes,NON-GST,0,154300.0,NOT SELECTED,2026-06-29,2026-06-26,3,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
-406,1037,1,Individual,Residential,2 Bhk,One Time,Yes,NON-GST,1,7500.0,NOT SELECTED,2026-07-07,2026-07-07,1,0,0,1,0,1,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-407,1041,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,1,4999.98,NOT SELECTED,2026-07-09,2026-07-08,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+406,1037,1,Individual,Residential,2 Bhk,One Time,Yes,NON-GST,1,7500.0,NOT SELECTED,2026-07-07,2026-07-07,1,0,0,1,0,1,1,1,1,4.0,3.0,5.0,0.0,0.0,4.0,8.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+407,1041,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,1,4999.98,NOT SELECTED,2026-07-09,2026-07-08,1,0,0,1,0,0,0,1,1,3.0,4.0,5.0,0.0,1.0,4.0,10.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,1
 408,1060,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,1,7000.0,NOT SELECTED,2026-07-15,2026-07-13,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-409,1061,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,1,12000.0,NOT SELECTED,2026-07-15,2026-07-14,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-410,1069,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1800.0,NOT SELECTED,2026-07-16,2026-07-13,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+409,1061,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,1,12000.0,NOT SELECTED,2026-07-15,2026-07-14,1,0,0,1,0,0,0,1,1,3.0,3.0,4.0,0.0,0.0,4.0,7.0,"[""cockroaches""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
+410,1069,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1800.0,NOT SELECTED,2026-07-16,2026-07-13,1,0,0,1,0,0,0,1,1,3.0,3.0,5.0,0.0,0.0,3.0,8.0,"[""cockroaches""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 411,1077,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,1,3800.0,NOT SELECTED,2026-07-18,2026-07-17,1,0,0,1,0,2,1,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-412,624,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,0.79,NOT SELECTED,2026-08-28,2026-08-27,1,0,1,0,0,2,0,3,0,,,,,,,,,,,,Other,Pune,0,0
+412,624,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,0.79,NOT SELECTED,2026-08-28,2026-08-27,1,0,1,0,0,2,0,3,1,3.0,3.0,4.0,1.0,1.0,4.0,9.0,[],"[""kitchen_pantry""]",0.0,1.0,Other,Pune,0,0
 413,1194,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,2.0,NOT SELECTED,2026-08-30,2026-08-29,2,0,1,1,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Mumbai City,0,0
 414,1194,1,Organization,Industrial / Commercial,Unknown,One Time,Yes,NON-GST,0,100.0,NOT SELECTED,2026-08-29,2026-08-07,1,0,1,0,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Mumbai City,0,0
 416,1207,1,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,9.81,NOT SELECTED,2026-09-03,2026-09-03,1,0,1,0,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 417,1207,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1.0,NOT SELECTED,2026-09-04,2026-09-03,1,0,1,0,0,0,0,2,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-418,624,1,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,1.0,NOT SELECTED,2026-09-10,2026-09-05,1,0,1,0,0,0,0,3,0,,,,,,,,,,,,Other,Pune,0,1
-419,1206,1,Organization,Industrial / Commercial,At above address,One Time,Yes,GST,0,2124.0,NOT SELECTED,2026-09-10,2026-09-05,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Pune,1,0
-420,624,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1000.0,NOT SELECTED,2026-09-12,2026-09-12,1,0,0,1,0,0,0,3,0,,,,,,,,,,,,Other,Pune,0,0
+418,624,1,Individual,Residential,Unknown,AMC,Yes,NON-GST,0,1.0,NOT SELECTED,2026-09-10,2026-09-05,1,0,1,0,0,0,0,3,1,3.0,3.0,4.0,1.0,1.0,4.0,9.0,[],"[""kitchen_pantry""]",0.0,1.0,Other,Pune,0,1
+419,1206,1,Organization,Industrial / Commercial,At above address,One Time,Yes,GST,0,2124.0,NOT SELECTED,2026-09-10,2026-09-05,1,0,0,1,0,1,0,1,1,3.0,3.0,4.0,0.0,0.0,4.0,8.0,[],[],0.0,0.0,Manager,Pune,1,0
+420,624,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1000.0,NOT SELECTED,2026-09-12,2026-09-12,1,0,0,1,0,0,0,3,1,3.0,3.0,4.0,1.0,1.0,4.0,9.0,[],"[""kitchen_pantry""]",0.0,1.0,Other,Pune,0,0
 421,1230,1,Individual,Residential,2BHk,One Time,Yes,NON-GST,0,2500.0,NOT SELECTED,2026-09-13,2026-09-12,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 422,1233,1,Individual,Residential,2 BHK,One Time,Yes,GST,0,9440.0,NOT SELECTED,2026-09-15,2026-09-03,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,1,0
 423,1234,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4500.0,NOT SELECTED,2026-09-15,2026-09-11,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,1
-424,1238,1,Individual,Residential,2 BHk,One Time,Yes,NON-GST,0,2000.0,NOT SELECTED,2026-09-16,2026-09-16,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Pune,0,0
+424,1238,1,Individual,Residential,2 BHk,One Time,Yes,NON-GST,0,2000.0,NOT SELECTED,2026-09-16,2026-09-16,1,0,0,1,0,0,0,1,1,3.0,4.0,4.0,0.0,0.0,4.0,7.0,[],"[""kitchen_pantry"", ""doors_entry_seals""]",0.0,2.0,Manager,Pune,0,0
 425,1243,1,Individual,Residential,2 BHK,AMC,Yes,NON-GST,0,3999.99,NOT SELECTED,2026-09-19,2026-09-18,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Manager,Chinchwad,0,1
 426,1258,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,3000.0,NOT SELECTED,2026-09-23,2026-09-21,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
 427,1259,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,5310.0,1,2026-09-23,2026-09-18,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
@@ -399,12 +399,12 @@ service_id,customer_id,branch_id,customer_type,segment,property_type,contract_ty
 429,1271,1,Individual,Residential,3 BHK,AMC,Yes,NON-GST,0,4500.0,NOT SELECTED,2026-10-02,2026-10-01,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 430,1272,1,Individual,Residential,3 BHK,Warranty,Yes,NON-GST,0,5500.0,NOT SELECTED,2026-10-03,2026-10-01,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
 431,1273,1,Individual,Residential,3 BHK,Warranty,Yes,NON-GST,0,5000.0,NOT SELECTED,2026-10-03,2026-09-30,1,0,0,1,0,2,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
-432,1274,1,Individual,Residential,3 BHK,Warranty,Yes,NON-GST,0,13000.0,NOT SELECTED,2026-10-06,2026-09-28,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
+432,1274,1,Individual,Residential,3 BHK,Warranty,Yes,NON-GST,0,13000.0,NOT SELECTED,2026-10-06,2026-09-28,1,0,0,1,0,1,0,1,1,4.0,3.0,4.0,1.0,1.0,5.0,8.0,"[""cockroaches""]","[""society_common_area""]",1.0,1.0,Sales / Coordinator,Pune,0,1
 434,1279,5,Individual,Residential,As above,One Time,Yes,NON-GST,0,1000.0,NOT SELECTED,2026-09-10,2026-09-01,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Manager,Thane,0,0
 435,1280,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,1700.0,NOT SELECTED,2026-10-02,2026-10-02,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Other,Pune,0,0
 436,1281,1,Individual,Residential,1 BHK,One Time,Yes,NON-GST,0,1200.0,NOT SELECTED,2026-10-03,2026-10-03,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-437,1283,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3800.0,NOT SELECTED,2026-10-04,2026-10-04,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
-438,1284,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,5000.0,NOT SELECTED,2026-10-03,2026-10-03,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,0
+437,1283,1,Individual,Residential,2 BHK,One Time,Yes,NON-GST,0,3800.0,NOT SELECTED,2026-10-04,2026-10-04,1,0,0,1,0,1,0,1,1,2.0,2.0,4.0,0.0,0.0,3.0,5.0,[],[],0.0,0.0,Sales / Coordinator,Pune,0,0
+438,1284,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,5000.0,NOT SELECTED,2026-10-03,2026-10-03,1,0,0,1,0,1,0,1,1,4.0,3.0,5.0,0.0,0.0,3.0,8.0,"[""rodents_rats""]",[],1.0,0.0,Sales / Coordinator,Pune,0,0
 439,1285,1,Individual,Residential,Unknown,One Time,Yes,NON-GST,0,1200.0,NOT SELECTED,2026-10-01,2026-10-01,1,0,0,1,0,0,0,1,0,,,,,,,,,,,,Other,Pune,0,0
-440,115,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,8000.0,NOT SELECTED,2026-10-06,2026-10-05,1,0,0,1,0,1,0,2,0,,,,,,,,,,,,Operations / Facility / Purchase,Pune,0,0
+440,115,1,Individual,Residential,3 BHK,One Time,Yes,NON-GST,0,8000.0,NOT SELECTED,2026-10-06,2026-10-05,1,0,0,1,0,1,0,2,1,4.0,3.0,5.0,1.0,0.0,5.0,8.0,"[""rodents_rats""]","[""kitchen_pantry"", ""doors_entry_seals""]",1.0,2.0,Operations / Facility / Purchase,Pune,0,0
 441,1303,1,Individual,Residential,2 BHK,Warranty,Yes,NON-GST,0,8200.0,NOT SELECTED,2026-10-07,2026-10-06,1,0,0,1,0,1,0,1,0,,,,,,,,,,,,Sales / Coordinator,Pune,0,1
