@@ -34,69 +34,54 @@ def _normalize_email(value):
     """Normalize email addresses for matching."""
     return (value or "").strip().lower()
 
+def _normalize_name(value):
+    if not value:
+        return ""
+
+    return " ".join(str(value).strip().lower().split())
+
 
 def build_customer_features():
     """
     Build customer-level behavioral features using Seva CRM models.
 
-    Leads are linked through phone/email identifiers.
-    Ambiguous matches are deliberately excluded.
+    Leads are linked through normalized customer names.
+    Ambiguous customer-name matches are deliberately excluded.
     """
 
     customers = list(customer_details.objects.all())
     leads = list(lead_management.objects.all())
 
     # --------------------------------------------------
-    # 1. Build customer lookup indexes
+    # 1. Build customer name lookup
     # --------------------------------------------------
 
-    phone_index = defaultdict(set)
-    email_index = defaultdict(set)
+    name_index = defaultdict(set)
 
     for customer in customers:
         customer_id = customer.pk
 
-        for value in (
-            customer.primarycontact,
-            customer.secondarycontact,
-            customer.or_contact,
-        ):
-            phone = _normalize_phone(value)
-            if phone:
-                phone_index[phone].add(customer_id)
+        name = _normalize_name(customer.fullname)
 
-        for value in (
-            customer.primaryemail,
-            customer.secondaryemail,
-        ):
-            email = _normalize_email(value)
-            if email:
-                email_index[email].add(customer_id)
+        if name:
+            name_index[name].add(customer_id)
+
 
     # --------------------------------------------------
-    # 2. Match leads to customers
+    # 2. Match leads to customers using name
     # --------------------------------------------------
 
     customer_leads = defaultdict(list)
 
     for lead in leads:
-        candidates = set()
+        lead_name = _normalize_name(lead.customername)
 
-        for value in (
-            lead.primarycontact,
-            lead.secondarycontact,
-            lead.or_contact,
-        ):
-            phone = _normalize_phone(value)
-            if phone:
-                candidates.update(phone_index.get(phone, set()))
+        if not lead_name:
+            continue
 
-        email = _normalize_email(lead.customeremail)
-        if email:
-            candidates.update(email_index.get(email, set()))
+        candidates = name_index.get(lead_name, set())
 
-        # Only accept a match if all available identifiers
-        # point to exactly one customer.
+        # Match only when the name identifies exactly one customer
         if len(candidates) == 1:
             matched_customer_id = next(iter(candidates))
             customer_leads[matched_customer_id].append(lead)
@@ -104,6 +89,9 @@ def build_customer_features():
     # --------------------------------------------------
     # 3. Collect follow-up counts
     # --------------------------------------------------
+
+    # Count follow-up activities using the same table
+    # displayed in Lead Management -> View Follow-up History.
 
     matched_lead_ids = [
         lead.pk
@@ -113,47 +101,13 @@ def build_customer_features():
 
     followup_counts = defaultdict(int)
 
-    followup_models = (
-        main_followup,
-        firstfollowup,
-        secondfollowup,
-        thirdfollowup,
-        finalfollowup,
-    )
-
-    for model in followup_models:
-        counts = (
-            model.objects
-            .filter(lead_id__in=matched_lead_ids)
-            .values_list("lead_id", flat=True)
-        )
-
-        for lead_id in counts:
-            followup_counts[lead_id] += 1
-
-    # Latest main follow-up outcome per lead
-    latest_followups = {}
-
-    for followup in main_followup.objects.filter(
+    followups = main_followup.objects.filter(
         lead_id__in=matched_lead_ids
-    ).order_by("lead_id", "-created_at", "-pk"):
+    ).values_list("lead_id", flat=True)
 
-        latest_followups.setdefault(
-            followup.lead_id,
-            followup.order_status,
-        )
+    for lead_id in followups:
+        followup_counts[lead_id] += 1
 
-    # Latest final-follow-up outcome per lead
-    final_outcomes = {}
-
-    for followup in finalfollowup.objects.filter(
-        lead_id__in=matched_lead_ids
-    ).order_by("lead_id", "-pk"):
-
-        final_outcomes.setdefault(
-            followup.lead_id,
-            followup.finalstatus,
-        )
 
     # --------------------------------------------------
     # 4. Collect invoice information
@@ -347,6 +301,36 @@ def build_customer_features():
 
             if previous_date is None or contract_date > previous_date:
                 latest_amc_dates[customer_id] = contract_date
+
+    # --------------------------------------------------
+    # Get latest follow-up status for each matched lead
+    # --------------------------------------------------
+
+    latest_followups = {}
+
+    followup_records = main_followup.objects.filter(
+        lead_id__in=matched_lead_ids
+    ).order_by("created_at", "pk")
+
+    for followup in followup_records:
+        latest_followups[followup.lead_id] = (
+            followup.order_status or ""
+        ).strip()
+
+    # --------------------------------------------------
+    # Get latest final follow-up outcome for each lead
+    # --------------------------------------------------
+
+    final_outcomes = {}
+
+    for followup in finalfollowup.objects.filter(
+        lead_id__in=matched_lead_ids
+    ).order_by("lead_id", "-pk"):
+
+        final_outcomes.setdefault(
+            followup.lead_id,
+            (followup.finalstatus or "").strip()
+        )
 
     # --------------------------------------------------
     # 5. Build final customer features
