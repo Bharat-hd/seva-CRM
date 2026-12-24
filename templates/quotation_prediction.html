@@ -590,19 +590,23 @@
     }
 
     .qp-toolbar {
-        padding: 12px 18px;
+        padding: 16px 18px;
         border-bottom: 1px solid var(--qp-border);
         background: var(--qp-surface);
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        gap: 10px;
+        display: grid;
+        grid-template-columns: minmax(220px, 1.7fr) minmax(170px, 1.15fr) minmax(145px, 1fr) minmax(185px, 1.25fr) minmax(115px, .75fr) auto;
+        grid-template-areas:
+            "search status priority sort perpage apply"
+            "dates dates dates dates . reset";
+        align-items: end;
+        gap: 13px 12px;
     }
 
     .qp-search-box {
+        grid-area: search;
         position: relative;
-        flex: 1 1 240px;
-        max-width: 340px;
+        min-width: 0;
+        max-width: none;
     }
 
     .qp-search-box i {
@@ -620,14 +624,80 @@
         border-color: #dbe3f0;
         font-size: 13px;
         color: var(--qp-text) !important;
+        width: 100%;
+        min-width: 0;
     }
 
+    .qp-toolbar select[name="status"] { grid-area: status; }
+    .qp-toolbar select[name="priority"] { grid-area: priority; }
+    .qp-toolbar select[name="sort"] { grid-area: sort; }
+    .qp-toolbar select[name="per_page"] { grid-area: perpage; }
+
     .qp-toolbar .form-select {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
         border-radius: 10px;
         border-color: #dbe3f0;
         font-size: 13px;
         color: var(--qp-text) !important;
-        max-width: 195px;
+    }
+
+    .qp-toolbar .qp-apply-btn { grid-area: apply; white-space: nowrap; }
+    .qp-toolbar .qp-reset-btn { grid-area: reset; justify-self: end; white-space: nowrap; }
+
+    .qp-date-range {
+        grid-area: dates;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(150px, 1fr));
+        gap: 12px;
+        min-width: 0;
+    }
+
+    .qp-date-field { min-width: 0; }
+    .qp-date-field label {
+        display: block;
+        margin-bottom: 5px;
+        color: var(--qp-muted);
+        font-size: 12px;
+        font-weight: 700;
+    }
+    .qp-date-field input {
+        width: 100%;
+        min-width: 0;
+        border-radius: 10px;
+        border-color: #dbe3f0;
+        font-size: 13px;
+        min-height: 36px;
+    }
+
+    @media (max-width: 1250px) {
+        .qp-toolbar {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-areas:
+                "search search status"
+                "priority sort perpage"
+                "dates dates apply"
+                ". . reset";
+        }
+    }
+
+    @media (max-width: 700px) {
+        .qp-toolbar {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-areas:
+                "search search"
+                "status priority"
+                "sort perpage"
+                "dates dates"
+                "apply reset";
+        }
+        .qp-date-range { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 420px) {
+        .qp-toolbar { grid-template-columns: 1fr; grid-template-areas: "search" "status" "priority" "sort" "perpage" "dates" "apply" "reset"; }
+        .qp-date-range { grid-template-columns: 1fr; }
     }
 
     /* Table Styling */
@@ -856,11 +926,11 @@
                 <div class="qp-hero-badges">
                     <span class="qp-pastel-pill">
                         <span class="qp-dot {% if model_ready %}qp-dot-ready{% else %}qp-dot-wait{% endif %}"></span>
-                        {% if model_ready %}ML Scoring Active{% else %}Operational Mode Â· {{ training_count }}/{{ training_target }} Closed Quotes{% endif %}
+                        {% if model_ready %}ML Scoring Active{% else %}Operational Mode · {{ training_count }}/{{ training_target }} Closed Quotes{% endif %}
                     </span>
                     <span class="qp-pastel-pill">
                         <i class="fa-solid fa-indian-rupee-sign text-primary"></i>
-                        Open Pipeline: â‚¹{{ total_pending_value|floatformat:2 }}
+                        Open Pipeline: ₹{{ total_pending_value|floatformat:2 }}
                     </span>
 
                 </div>
@@ -869,7 +939,7 @@
                 <a href="{% url 'display_quotation' %}" class="qp-btn-soft">
                     <i class="fa-solid fa-file-invoice"></i> All Quotations
                 </a>
-                <a href="?{% if search_query %}q={{ search_query|urlencode }}&{% endif %}{% if selected_status %}status={{ selected_status|urlencode }}&{% endif %}{% if selected_priority %}priority={{ selected_priority|urlencode }}&{% endif %}sort={{ sort_by|urlencode }}&export=csv" class="qp-btn-soft">
+                <a href="?{% if search_query %}q={{ search_query|urlencode }}&{% endif %}{% if selected_status %}status={{ selected_status|urlencode }}&{% endif %}{% if selected_priority %}priority={{ selected_priority|urlencode }}&{% endif %}{% if selected_start_date %}start_date={{ selected_start_date|urlencode }}&{% endif %}{% if selected_end_date %}end_date={{ selected_end_date|urlencode }}&{% endif %}sort={{ sort_by|urlencode }}&export=csv" class="qp-btn-soft">
                     <i class="fa-solid fa-file-csv text-success"></i> Export CSV
                 </a>
                 <a href="{% url 'quotation_prediction_dashboard' %}" class="qp-btn-primary">
@@ -897,7 +967,7 @@
                 <span class="qp-kpi-label">Pending Pipeline</span>
                 <span class="qp-kpi-icon qp-ic-sky"><i class="fa-solid fa-indian-rupee-sign"></i></span>
             </div>
-            <div class="qp-kpi-value">â‚¹{{ total_pending_value|floatformat:2 }}</div>
+            <div class="qp-kpi-value">₹{{ total_pending_value|floatformat:2 }}</div>
             <div class="qp-kpi-sub">{{ pending_quotations }} open latest quotations</div>
         </div>
 
@@ -907,7 +977,7 @@
                 <span class="qp-kpi-icon qp-ic-rose"><i class="fa-solid fa-bell"></i></span>
             </div>
             <div class="qp-kpi-value">{{ overdue_count|add:followup_due_count }}</div>
-            <div class="qp-kpi-sub">{{ overdue_count }} overdue Â· {{ followup_due_count }} due today</div>
+            <div class="qp-kpi-sub">{{ overdue_count }} overdue · {{ followup_due_count }} due today</div>
         </div>
 
         <div class="qp-kpi-card qp-kpi-peach">
@@ -925,7 +995,7 @@
                 <span class="qp-kpi-icon qp-ic-mint"><i class="fa-solid fa-database"></i></span>
             </div>
             <div class="qp-kpi-value">{{ training_count }}</div>
-            <div class="qp-kpi-sub">{{ training_wins }} wins Â· {{ training_losses }} losses</div>
+            <div class="qp-kpi-sub">{{ training_wins }} wins · {{ training_losses }} losses</div>
         </div>
 
         <div class="qp-kpi-card qp-kpi-peri">
@@ -953,7 +1023,7 @@
             <div class="qp-card-head">
                 <div>
                     <h2 class="qp-card-title"><i class="fa-solid fa-chart-area" style="color:#6366f1;"></i> Monthly Quotation Trend</h2>
-                    <p class="qp-card-subtitle">Quotation count &amp; total value (â‚¹) across active months</p>
+                    <p class="qp-card-subtitle">Quotation count &amp; total value (₹) across active months</p>
                 </div>
                 <span class="badge rounded-pill" style="background:#eef2ff;color:#4338ca;border:1px solid #c7d2fe;">{{ total_quotations }} Total</span>
             </div>
@@ -992,13 +1062,13 @@
                 <div>
                     <h2 class="qp-card-title">
                         <i class="fa-solid fa-ranking-star" style="color:#16a34a;"></i>
-                        {% if model_ready %}Pipeline Value by Priority{% else %}Top Open Quotations (â‚¹){% endif %}
+                        {% if model_ready %}Pipeline Value by Priority{% else %}Top Open Quotations (₹){% endif %}
                     </h2>
                     <p class="qp-card-subtitle">
                         {% if model_ready %}Deal value grouped by predicted conversion priority{% else %}Highest-value pending quotations requiring follow-up{% endif %}
                     </p>
                 </div>
-                <span class="badge rounded-pill" style="background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0;">â‚¹{{ total_pending_value|floatformat:0 }}</span>
+                <span class="badge rounded-pill" style="background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0;">₹{{ total_pending_value|floatformat:0 }}</span>
             </div>
             <div class="qp-chart-body">
                 <div class="qp-canvas-rect">
@@ -1039,13 +1109,15 @@
             {% if model_ready %}
             <select name="priority" class="form-select form-select-sm">
                 <option value="">All priorities</option>
-                <option value="High" {% if selected_priority == 'High' %}selected{% endif %}>High Priority (â‰¥70%)</option>
-                <option value="Medium" {% if selected_priority == 'Medium' %}selected{% endif %}>Medium Priority (40â€“69%)</option>
+                <option value="High" {% if selected_priority == 'High' %}selected{% endif %}>High Priority (≥70%)</option>
+                <option value="Medium" {% if selected_priority == 'Medium' %}selected{% endif %}>Medium Priority (40–69%)</option>
                 <option value="Low" {% if selected_priority == 'Low' %}selected{% endif %}>Low Priority (&lt;40%)</option>
             </select>
             {% endif %}
 
             <select name="sort" class="form-select form-select-sm">
+                <option value="date_desc" {% if sort_by == 'date_desc' %}selected{% endif %}>Sort: Newest Date First</option>
+                <option value="date_asc" {% if sort_by == 'date_asc' %}selected{% endif %}>Sort: Oldest Date First</option>
                 <option value="name_asc" {% if sort_by == 'name_asc' %}selected{% endif %}> Sort: Customer Name (A-Z)</option>
 
                 <option value="name_desc" {% if sort_by == 'name_desc' %}selected{% endif %}>Sort: Customer Name (Z-A)</option>
@@ -1065,10 +1137,21 @@
                 <option value="100" {% if per_page == 100 %}selected{% endif %}>100 / page</option>
             </select>
 
-            <button type="submit" class="btn btn-sm px-3 fw-semibold" style="background:#6366f1;color:#fff;border-radius:9px;">
+            <div class="qp-date-range">
+                <div class="qp-date-field">
+                    <label for="qp-start-date">Start Date</label>
+                    <input id="qp-start-date" type="date" name="start_date" value="{{ selected_start_date }}" class="form-control form-control-sm">
+                </div>
+                <div class="qp-date-field">
+                    <label for="qp-end-date">End Date</label>
+                    <input id="qp-end-date" type="date" name="end_date" value="{{ selected_end_date }}" class="form-control form-control-sm">
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-sm px-3 fw-semibold qp-apply-btn" style="background:#6366f1;color:#fff;border-radius:9px;">
                 <i class="fa-solid fa-filter me-1"></i> Apply
             </button>
-            <a href="{% url 'quotation_prediction_dashboard' %}" class="btn btn-sm btn-outline-secondary px-3" style="border-radius:9px;">
+            <a href="{% url 'quotation_prediction_dashboard' %}" class="btn btn-sm btn-outline-secondary px-3 qp-reset-btn" style="border-radius:9px;">
                 Reset
             </a>
         </form>
@@ -1116,7 +1199,7 @@
                             </span>
                         </td>
                         <td>
-                            <div class="fw-medium">{{ row.quotation_date|date:"d M Y"|default:"â€”" }}</div>
+                            <div class="fw-medium">{{ row.quotation_date|date:"d M Y"|default:"—" }}</div>
                             <div class="qp-subtext">{{ row.age_days }}d old</div>
                         </td>
                         <td>
@@ -1137,7 +1220,7 @@
                                 {% else %}No follow-up date{% endif %}
                             </div>
                         </td>
-                        <td class="text-end qp-amount">â‚¹{{ row.amount|floatformat:2 }}</td>
+                        <td class="text-end qp-amount">₹{{ row.amount|floatformat:2 }}</td>
                         <td>
                             {% if row.probability != None %}
                                 <div class="qp-prob-wrap">
@@ -1218,22 +1301,22 @@
         {% if filtered_count > 0 %}
         <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 border-top" style="background:#fafcff;">
             <span class="small text-muted">
-                Showing <strong>{{ page_obj.start_index }}â€“{{ page_obj.end_index }}</strong> of <strong>{{ filtered_count }}</strong> Â· Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+                Showing <strong>{{ page_obj.start_index }}–{{ page_obj.end_index }}</strong> of <strong>{{ filtered_count }}</strong> · Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
             </span>
             <nav aria-label="Quotation pagination">
                 <ul class="pagination pagination-sm mb-0">
                     <li class="page-item {% if not page_obj.has_previous %}disabled{% endif %}">
-                        <a class="page-link" href="{% if page_obj.has_previous %}?q={{ search_query|urlencode }}&status={{ selected_status|urlencode }}&priority={{ selected_priority|urlencode }}&sort={{ sort_by|urlencode }}&per_page={{ per_page }}&page={{ page_obj.previous_page_number }}{% else %}#{% endif %}">Prev</a>
+                        <a class="page-link" href="{% if page_obj.has_previous %}?q={{ search_query|urlencode }}&status={{ selected_status|urlencode }}&priority={{ selected_priority|urlencode }}&start_date={{ selected_start_date|urlencode }}&end_date={{ selected_end_date|urlencode }}&sort={{ sort_by|urlencode }}&per_page={{ per_page }}&page={{ page_obj.previous_page_number }}{% else %}#{% endif %}">Prev</a>
                     </li>
                     {% for num in page_obj.paginator.page_range %}
                         {% if num == page_obj.number %}
                             <li class="page-item active"><span class="page-link" style="background:#6366f1;border-color:#6366f1;">{{ num }}</span></li>
                         {% elif num >= page_obj.number|add:"-2" and num <= page_obj.number|add:"2" %}
-                            <li class="page-item"><a class="page-link" href="?q={{ search_query|urlencode }}&status={{ selected_status|urlencode }}&priority={{ selected_priority|urlencode }}&sort={{ sort_by|urlencode }}&per_page={{ per_page }}&page={{ num }}">{{ num }}</a></li>
+                            <li class="page-item"><a class="page-link" href="?q={{ search_query|urlencode }}&status={{ selected_status|urlencode }}&priority={{ selected_priority|urlencode }}&start_date={{ selected_start_date|urlencode }}&end_date={{ selected_end_date|urlencode }}&sort={{ sort_by|urlencode }}&per_page={{ per_page }}&page={{ num }}">{{ num }}</a></li>
                         {% endif %}
                     {% endfor %}
                     <li class="page-item {% if not page_obj.has_next %}disabled{% endif %}">
-                        <a class="page-link" href="{% if page_obj.has_next %}?q={{ search_query|urlencode }}&status={{ selected_status|urlencode }}&priority={{ selected_priority|urlencode }}&sort={{ sort_by|urlencode }}&per_page={{ per_page }}&page={{ page_obj.next_page_number }}{% else %}#{% endif %}">Next</a>
+                        <a class="page-link" href="{% if page_obj.has_next %}?q={{ search_query|urlencode }}&status={{ selected_status|urlencode }}&priority={{ selected_priority|urlencode }}&start_date={{ selected_start_date|urlencode }}&end_date={{ selected_end_date|urlencode }}&sort={{ sort_by|urlencode }}&per_page={{ per_page }}&page={{ page_obj.next_page_number }}{% else %}#{% endif %}">Next</a>
                     </li>
                 </ul>
             </nav>
@@ -1282,7 +1365,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 datasets: [
                     {
                         type: 'bar',
-                        label: 'Quotation Value (â‚¹)',
+                        label: 'Quotation Value (₹)',
                         data: payload.monthlyValues,
                         backgroundColor: 'rgba(147, 197, 253, 0.72)',
                         borderColor: '#60a5fa',
@@ -1321,7 +1404,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         callbacks: {
                             label: function (ctx) {
                                 if (ctx.dataset.yAxisID === 'yValue') {
-                                    return ` Value: â‚¹${Number(ctx.raw).toLocaleString('en-IN')}`;
+                                    return ` Value: ₹${Number(ctx.raw).toLocaleString('en-IN')}`;
                                 }
                                 return ` Quotes: ${ctx.raw}`;
                             }
@@ -1337,7 +1420,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         ticks: {
                             color: '#64748b',
                             font: { size: 11 },
-                            callback: (v) => 'â‚¹' + Number(v).toLocaleString('en-IN')
+                            callback: (v) => '₹' + Number(v).toLocaleString('en-IN')
                         }
                     },
                     yCount: {
@@ -1405,7 +1488,7 @@ document.addEventListener('DOMContentLoaded', function () {
                             callbacks: {
                                 label: function (ctx) {
                                     const val = values[ctx.dataIndex] || 0;
-                                    return ` ${ctx.label}: ${ctx.raw} (â‚¹${Number(val).toLocaleString('en-IN')})`;
+                                    return ` ${ctx.label}: ${ctx.raw} (₹${Number(val).toLocaleString('en-IN')})`;
                                 }
                             }
                         }
@@ -1425,7 +1508,7 @@ document.addEventListener('DOMContentLoaded', function () {
                             <span class="qp-legend-swatch" style="background:${bg};"></span>
                             ${lbl}
                         </span>
-                        <span class="qp-legend-right">${cnt} Â· â‚¹${Math.round(val).toLocaleString('en-IN')}</span>
+                        <span class="qp-legend-right">${cnt} · ₹${Math.round(val).toLocaleString('en-IN')}</span>
                     </div>
                 `;
             }).join('');
@@ -1457,7 +1540,7 @@ document.addEventListener('DOMContentLoaded', function () {
             data: {
                 labels: labels,
                 datasets: [{
-                    label: 'Value (â‚¹)',
+                    label: 'Value (₹)',
                     data: values,
                     backgroundColor: barColors,
                     borderRadius: 8,
@@ -1475,10 +1558,10 @@ document.addEventListener('DOMContentLoaded', function () {
                             label: function (ctx) {
                                 if (usePriority) {
                                     const cnt = payload.secondaryCounts[ctx.dataIndex] || 0;
-                                    return ` â‚¹${Number(ctx.raw).toLocaleString('en-IN')} (${cnt} quotes)`;
+                                    return ` ₹${Number(ctx.raw).toLocaleString('en-IN')} (${cnt} quotes)`;
                                 }
                                 const cust = payload.topQuoteCustomers[ctx.dataIndex] || '';
-                                return ` â‚¹${Number(ctx.raw).toLocaleString('en-IN')} Â· ${cust}`;
+                                return ` ₹${Number(ctx.raw).toLocaleString('en-IN')} · ${cust}`;
                             }
                         }
                     }
@@ -1490,7 +1573,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         ticks: {
                             color: '#64748b',
                             font: { size: 11 },
-                            callback: (v) => 'â‚¹' + Number(v).toLocaleString('en-IN')
+                            callback: (v) => '₹' + Number(v).toLocaleString('en-IN')
                         }
                     },
                     y: {

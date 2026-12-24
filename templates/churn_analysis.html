@@ -847,7 +847,9 @@
         </div>
         <div class="ca-threshold-note">
             <i class="fa-solid fa-circle-info me-1 text-primary"></i>
-            High Risk â‰¥60% Â· Medium 35â€“59% Â· Low &lt;35% Â· {{ training_count }} renewal outcome(s)
+            High Risk &ge;
+            
+            60% &middot; Medium 35&ndash;59% &middot; Low &lt;35% &middot; {{ training_count }} renewal outcome(s)
         </div>
     </div>
 
@@ -906,7 +908,7 @@
                     <span class="ca-kpi-icon" style="color:#4f46e5;"><i class="fa-solid fa-file-shield"></i></span>
                 </div>
                 <div class="ca-kpi-value">{{ active_contracts }}</div>
-                <div class="ca-kpi-sub">â‚¹{{ total_due|floatformat:0 }} payment due</div>
+                <div class="ca-kpi-sub">&#8377;{{ total_due|floatformat:0 }} payment due</div>
             </div>
         </div>
 
@@ -936,7 +938,7 @@
                         <h2 class="ca-card-title"><i class="fa-solid fa-chart-bar" style="color:#e11d48;"></i> Customer Retention Risk Scores</h2>
                         <p class="ca-card-subtitle">Behavioural risk scores (%) ordered from highest to lowest</p>
                     </div>
-                    <span class="badge rounded-pill" style="background:#fff1f2;color:#be123c;border:1px solid #fecdd3;">0â€“100% Scale</span>
+                    <span class="badge rounded-pill" style="background:#fff1f2;color:#be123c;border:1px solid #fecdd3;">0&ndash;100% Scale</span>
                 </div>
                 <div class="ca-chart-body">
                     <div class="ca-canvas-rect">
@@ -971,11 +973,13 @@
                     <option value="insufficient" {% if risk_filter == "insufficient" %}selected{% endif %}>Insufficient data</option>
                 </select>
                 <select name="ret_sort" class="form-select form-select-sm">
-                            <option value="name_asc" {% if ret_sort == "name_asc" %}selected{% endif %}>Customer Name (A-Z)</option>
-                            <option value="name_desc" {% if ret_sort == "name_desc" %}selected{% endif %}>Customer Name (Z-A)</option>
-                            <option value="risk_asc" {% if ret_sort == "risk_asc" %}selected{% endif %}>Risk Score (Low to High)</option>
-                            <option value="risk_desc" {% if ret_sort == "risk_desc" %}selected{% endif %}>Risk Score (High to Low)</option>
-                </select>
+    <option value="name_asc" {% if ret_sort == "name_asc" %}selected{% endif %}>Customer Name (A-Z)</option>
+    <option value="name_desc" {% if ret_sort == "name_desc" %}selected{% endif %}>Customer Name (Z-A)</option>
+    <option value="last_activity_desc" {% if ret_sort == "last_activity_desc" %}selected{% endif %}>Last Activity (Newest First)</option>
+    <option value="last_activity_asc" {% if ret_sort == "last_activity_asc" %}selected{% endif %}>Last Activity (Oldest First)</option>
+    <option value="risk_asc" {% if ret_sort == "risk_asc" %}selected{% endif %}>Risk Score (Low to High)</option>
+    <option value="risk_desc" {% if ret_sort == "risk_desc" %}selected{% endif %}>Risk Score (High to Low)</option>
+</select>
                 <select name="ret_per_page" class="form-select form-select-sm" style="max-width: 130px;">
                     <option value="10" {% if ret_per_page == 10 %}selected{% endif %}>10 / page</option>
                     <option value="25" {% if ret_per_page == 25 %}selected{% endif %}>25 / page</option>
@@ -1036,7 +1040,7 @@
             {% endif %}
         </div>
         <div class="ca-subtext">
-            {{ row.last_activity|date:"d M Y" }} Â· {{ row.recency_days }} days ago
+            {{ row.last_activity|date:"d M Y" }} &middot; {{ row.recency_days }} days ago
         </div>
     {% else %}
         <div class="fw-medium text-muted">No Activity Recorded</div>
@@ -1052,7 +1056,7 @@
                                         </div>
                                     </div>
                                 {% else %}
-                                    <span class="text-muted">â€”</span>
+                                    <span class="text-muted">&mdash;</span>
                                 {% endif %}
                             </td>
                             <td>
@@ -1100,7 +1104,7 @@
                                     <div class="ca-stat-chips">
                                         <span><strong>Services:</strong> {{ row.service_count }}</span>
                                         <span><strong>Invoices:</strong> {{ row.invoice_count }}</span>
-                                        <span><strong>Due:</strong> â‚¹{{ row.payment_due|floatformat:2 }}</span>
+                                        <span><strong>Due:</strong> &#8377;{{ row.payment_due|floatformat:2 }}</span>
                                         <span><strong>Complaints:</strong> {{ row.complaint_count }}</span>
                                     </div>
                                 </div>
@@ -1117,7 +1121,7 @@
             {% if filtered_count > 0 %}
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 border-top small" style="background:#fafcff;">
                 <span class="text-muted">
-                    Showing <strong>{{ ret_page_obj.start_index }}â€“{{ ret_page_obj.end_index }}</strong> of <strong>{{ filtered_count }}</strong> Â· Page {{ ret_page_obj.number }} of {{ ret_page_obj.paginator.num_pages }}
+                    Showing <strong>{{ ret_page_obj.start_index }}&ndash;{{ ret_page_obj.end_index }}</strong> of <strong>{{ filtered_count }}</strong> &middot; Page {{ ret_page_obj.number }} of {{ ret_page_obj.paginator.num_pages }}
                 </span>
                 <nav aria-label="Retention pagination">
                     <ul class="pagination pagination-sm mb-0">
@@ -1177,7 +1181,7 @@
 
         <div class="ca-clv-note">
             <i class="fa-solid fa-calculator text-primary me-1"></i>
-            <strong>Historical gross-profit estimate:</strong> Recorded revenue Ã— {{ clv.margin_pct }}% assumed gross margin. This is a baseline estimate, not a forecast of future customer value.
+            <strong>Historical gross-profit estimate:</strong> Recorded revenue &times; {{ clv.margin_pct }}% assumed gross margin. This is a baseline estimate, not a forecast of future customer value.
         </div>
 
         <!-- CLV Charts Row -->
@@ -1203,10 +1207,12 @@
             <div class="ca-card">
                 <div class="ca-card-head">
                     <div>
-                        <h2 class="ca-card-title"><i class="fa-solid fa-ranking-star" style="color:#4f46e5;"></i> Top Customer Lifetime Value (â‚¹)</h2>
+                        <h2 class="ca-card-title"><i class="fa-solid fa-ranking-star" style="color:#4f46e5;"></i> Top Customer Lifetime Value (&#8377;)</h2>
                         <p class="ca-card-subtitle">Estimated CLV across eligible customers</p>
                     </div>
-                    <span class="badge rounded-pill" style="background:#eef2ff;color:#4338ca;border:1px solid #c7d2fe;">â‚¹{{ clv.total|floatformat:0 }} Total</span>
+                    <span class="badge rounded-pill" style="background:#eef2ff;color:#4338ca;border:1px solid #c7d2fe;">&#8377;
+                        
+                        {{ clv.total|floatformat:0 }} Total</span>
                 </div>
                 <div class="ca-chart-body">
                     <div class="ca-canvas-rect">
@@ -1223,7 +1229,7 @@
                     <h2 class="ca-card-title"><i class="fa-solid fa-table-list" style="color:#6366f1;"></i> Customer Value Bands</h2>
                     <p class="ca-card-subtitle">Search and filter all customers by estimated lifetime value</p>
                 </div>
-                <span class="badge rounded-pill px-3 py-2" style="background:#f1f5f9;color:#334155;border:1px solid #e2e8f0;">{{ clv.filtered_count }} matching Â· {{ clv.eligible }} eligible</span>
+                <span class="badge rounded-pill px-3 py-2" style="background:#f1f5f9;color:#334155;border:1px solid #e2e8f0;">{{ clv.filtered_count }} matching &middot; {{ clv.eligible }} eligible</span>
             </div>
 
 
@@ -1244,6 +1250,8 @@
                 <select name="clv_sort" class="form-select form-select-sm">
     <option value="name_asc" {% if clv.sort_by == "name_asc" %}selected{% endif %}>Customer Name (A-Z)</option>
     <option value="name_desc" {% if clv.sort_by == "name_desc" %}selected{% endif %}>Customer Name (Z-A)</option>
+    <option value="last_activity_desc" {% if clv.sort_by == "last_activity_desc" %}selected{% endif %}>Last Activity (Newest First)</option>
+    <option value="last_activity_asc" {% if clv.sort_by == "last_activity_asc" %}selected{% endif %}>Last Activity (Oldest First)</option>
     <option value="clv_asc" {% if clv.sort_by == "clv_asc" %}selected{% endif %}>CLV Band (Low to High)</option>
     <option value="clv_desc" {% if clv.sort_by == "clv_desc" %}selected{% endif %}>CLV Band (High to Low)</option>
 </select>
@@ -1275,64 +1283,45 @@
                         </tr>
                     </thead>
                     <tbody>
-                    {% for row in clv.rows %}
-                        <tr>
-                            <td>
-    <span class="fw-medium">
-        {{ row.customer.customerid|default:"No ID" }}
-    </span>
-</td>
-                            <td>
-    <div class="ca-cust-cell">
-        <span class="ca-avatar">{{ row.initials }}</span>
-        <div class="fw-semibold">
-            {{ row.customer.fullname|default:"Unnamed customer" }}
+                   {% for row in clv.rows %}
+<tr>
+    <td><span class="fw-medium">{{ row.customer.customerid|default:"No ID" }}</span></td>
+    <td>
+        <div class="ca-cust-cell">
+            <span class="ca-avatar">{{ row.initials }}</span>
+            <div class="fw-semibold">{{ row.customer.fullname|default:"Unnamed customer" }}</div>
         </div>
-    </div>
-</td>
-
-                            <td>{{ row.transaction_count }}</td>
-                            <td class="fw-medium">â‚¹{{ row.average_display|floatformat:2 }}</td>
-                            <td>{{ row.frequency_display|floatformat:2 }}</td>
-                            <td>{{ row.duration_display|floatformat:1 }}</td>
-                            <td><strong style="color:#3730a3;">â‚¹{{ row.clv_display|floatformat:2 }}</strong></td>
-                            <td>
-                                <span class="ca-pill {% if row.band_key == 'high' %}ca-clv-high{% elif row.band_key == 'medium' %}ca-clv-medium{% elif row.band_key == 'low' %}ca-clv-low{% else %}ca-pill-insufficient{% endif %}">
-                                    {{ row.band }}
-                                </span>
-
-
-<td>
-    {% if row.band_key == 'insufficient' %}
-        <button type="button"
-                class="ca-details-btn"
-                onclick="toggleCaDetails('ca-clv-detail-{{ forloop.counter }}', this)">
-            View
-        </button>
-    {% else %}
-        -
-    {% endif %}
-</td>
+    </td>
+    <td>{{ row.transaction_count }}</td>
+    <td class="fw-medium">&#8377;{{ row.average_display|floatformat:2 }}</td>
+    <td>{{ row.frequency_display|floatformat:2 }}</td>
+    <td>{{ row.duration_display|floatformat:1 }}</td>
+    <td><strong style="color:#3730a3;">&#8377;{{ row.clv_display|floatformat:2 }}</strong></td>
+    <td>
+        <span class="ca-pill {% if row.band_key == 'high' %}ca-clv-high{% elif row.band_key == 'medium' %}ca-clv-medium{% elif row.band_key == 'low' %}ca-clv-low{% else %}ca-pill-insufficient{% endif %}">
+            {{ row.band }}
+        </span>
+    </td>
+    <td>
+        {% if row.band_key == 'insufficient' %}
+            <button type="button" class="ca-details-btn"
+                    onclick="toggleCaDetails('ca-clv-detail-{{ forloop.counter }}', this)">View</button>
+        {% else %}
+            -
+        {% endif %}
+    </td>
 </tr>
-
 {% if row.band_key == 'insufficient' %}
-<tr id="ca-clv-detail-{{ forloop.counter }}"
-    class="ca-detail-drawer"
-    style="display:none;">
+<tr id="ca-clv-detail-{{ forloop.counter }}" class="ca-detail-drawer" style="display:none;">
     <td colspan="9">
         <div class="ca-detail-box">
             <div class="d-flex flex-column gap-2">
-                <strong style="font-size:12px;">
-                    Why CLV could not be calculated:
-                </strong>
-
+                <strong style="font-size:12px;">Why CLV could not be calculated:</strong>
                 <div class="d-flex flex-wrap gap-2">
                     {% for reason in row.missing_clv_inputs %}
                         <span class="ca-factor-chip">{{ reason }}</span>
                     {% empty %}
-                        <span class="text-muted small">
-                            No usable transaction amount records are available for CLV calculation.
-                        </span>
+                        <span class="text-muted small">No usable transaction amount records are available for CLV calculation.</span>
                     {% endfor %}
                 </div>
             </div>
@@ -1340,12 +1329,9 @@
     </td>
 </tr>
 {% endif %}
-                        </tr>
-                    {% empty %}
-                        <tr>
-                            <td colspan="9" class="text-center py-5 text-muted">No customers match this search or value band.</td>
-                        </tr>
-                    {% endfor %}
+{% empty %}
+<tr><td colspan="9" class="text-center py-5 text-muted">No customers match this search or value band.</td></tr>
+{% endfor %}
                     </tbody>
                 </table>
             </div>
@@ -1353,7 +1339,7 @@
             {% if clv.filtered_count > 0 %}
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 border-top small" style="background:#fafcff;">
                 <span class="text-muted">
-                    Showing <strong>{{ clv.page_obj.start_index }}â€“{{ clv.page_obj.end_index }}</strong> of <strong>{{ clv.filtered_count }}</strong> Â· Page {{ clv.page_obj.number }} of {{ clv.page_obj.paginator.num_pages }}
+                    Showing <strong>{{ clv.page_obj.start_index }}&ndash;{{ clv.page_obj.end_index }}</strong> of <strong>{{ clv.filtered_count }}</strong> &middot; Page {{ clv.page_obj.number }} of {{ clv.page_obj.paginator.num_pages }}
                 </span>
                 <nav aria-label="CLV pagination">
                     <ul class="pagination pagination-sm mb-0">
@@ -1556,7 +1542,7 @@ document.addEventListener('DOMContentLoaded', function () {
             data: {
                 labels: payload.clvCustomerLabels,
                 datasets: [{
-                    label: 'Estimated CLV (â‚¹)',
+                    label: 'Estimated CLV (&#8377;)',
                     data: payload.clvCustomerValues,
                     backgroundColor: clvBarColors,
                     borderRadius: 8,
@@ -1571,7 +1557,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     legend: { display: false },
                     tooltip: {
                         callbacks: {
-                            label: ctx => ` Estimated CLV: â‚¹${Number(ctx.raw).toLocaleString('en-IN')}`
+                            label: ctx => ` Estimated CLV: &#8377;${Number(ctx.raw).toLocaleString('en-IN')}`
                         }
                     }
                 },
@@ -1581,7 +1567,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         grid: { color: '#f1f5f9' },
                         ticks: {
                             color: '#64748b',
-                            callback: v => 'â‚¹' + Number(v).toLocaleString('en-IN')
+                            callback: v => '&#8377;' + Number(v).toLocaleString('en-IN')
                         }
                     },
                     y: {

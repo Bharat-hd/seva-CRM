@@ -272,23 +272,55 @@ def lead_conversion_prediction_dashboard(request):
         filtered = [item for item in filtered if ((item["lead"].customersegment or "Unknown").strip() or "Unknown") == segment_filter]
 
 
-    if sort_by == "stage_desc":
-        filtered.sort(key=lambda i: (-(i["lead"].stage or 0), -i["followup_count"]))
+        if sort_by == "stage_desc":
+            filtered.sort(
+            key=lambda i: (
+                -(i["lead"].stage or 0),
+                -i["followup_count"]
+            )
+        )
 
     elif sort_by == "prob_desc" and model is not None:
-        filtered.sort(key=lambda i: (-(i["probability"] or 0), -i["lead"].pk))
+        filtered.sort(
+            key=lambda i: (
+                -(i["probability"] or 0),
+                -i["lead"].pk
+            )
+        )
 
     elif sort_by == "name_asc":
         filtered.sort(
-        key=lambda i: (
-            (i["lead"].customername or "").strip().casefold() or "unnamed lead",
-            -(i["lead"].enquirydate.toordinal() if i["lead"].enquirydate else 0),
-            -i["lead"].pk
+            key=lambda i: (
+                (i["lead"].customername or "").strip().casefold() or "unnamed lead",
+                -(i["lead"].enquirydate.toordinal() if i["lead"].enquirydate else 0),
+                -i["lead"].pk
+            )
         )
-    )
+
+    elif sort_by == "date_asc":
+        # Oldest enquiry dates first; undated records last.
+        filtered.sort(
+            key=lambda i: (
+                i["lead"].enquirydate is None,
+                i["lead"].enquirydate or date.max,
+                i["lead"].pk
+            )
+        )
+
+    elif sort_by == "date_desc":
+        # Newest enquiry dates first; undated records last.
+        dated = [i for i in filtered if i["lead"].enquirydate is not None]
+        undated = [i for i in filtered if i["lead"].enquirydate is None]
+
+        dated.sort(
+            key=lambda i: (i["lead"].enquirydate, i["lead"].pk),
+            reverse=True
+        )
+
+        filtered = dated + undated
+
     else:
         sort_by = "recent"
-
 
     if request.GET.get("export") == "csv":
         response = HttpResponse(content_type="text/csv; charset=utf-8")

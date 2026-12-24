@@ -1,8 +1,4 @@
-﻿"""Historical-data quotation conversion modelling for Seva/TEIM CRM.
-
-Only real CRM outcomes are used. Closed examples train the model; unresolved,
-latest quotations are scored. A quotation is not scored against its own label.
-"""
+﻿
 from collections import defaultdict
 import csv
 from datetime import date
@@ -414,7 +410,15 @@ def quotation_prediction_dashboard(request):
     # likelihood (or value when ML is awaiting training data) within each state.
     status_order = {"Overdue": 0, "Due today": 1, "Needs scheduling": 2, "No follow-up": 3, "Scheduled": 4}
     sort_by = request.GET.get("sort", "urgency").strip()
-    if sort_by == "value_desc":
+    if sort_by == "date_asc":
+        results.sort(key=lambda row: (row["quotation_date"] is None, row["quotation_date"] or date.max, row["id"]))
+    elif sort_by == "date_desc":
+        # Keep undated quotations last while sorting dated quotations newest first.
+        dated = [row for row in results if row["quotation_date"] is not None]
+        undated = [row for row in results if row["quotation_date"] is None]
+        dated.sort(key=lambda row: (row["quotation_date"], row["id"]), reverse=True)
+        results = dated + undated
+    elif sort_by == "value_desc":
         results.sort(key=lambda row: (-row["amount"], status_order.get(row["followup_status"], 3)))
     elif sort_by == "value_asc":
         results.sort(key=lambda row: (row["amount"], status_order.get(row["followup_status"], 3)))
@@ -508,6 +512,25 @@ def quotation_prediction_dashboard(request):
     selected_status = request.GET.get("status", "").strip()
     selected_priority = request.GET.get("priority", "").strip()
     search_query = request.GET.get("q", "").strip()
+    selected_start_date = request.GET.get("start_date", "").strip()
+    selected_end_date = request.GET.get("end_date", "").strip()
+
+    try:
+        start_date_value = date.fromisoformat(selected_start_date) if selected_start_date else None
+    except ValueError:
+        selected_start_date = ""
+        start_date_value = None
+
+    try:
+        end_date_value = date.fromisoformat(selected_end_date) if selected_end_date else None
+    except ValueError:
+        selected_end_date = ""
+        end_date_value = None
+
+    # Swap an accidentally reversed range so the filter remains usable.
+    if start_date_value and end_date_value and start_date_value > end_date_value:
+        start_date_value, end_date_value = end_date_value, start_date_value
+        selected_start_date, selected_end_date = selected_end_date, selected_start_date
 
     filtered_results = results
     if selected_status in allowed_statuses:
@@ -519,6 +542,16 @@ def quotation_prediction_dashboard(request):
         filtered_results = [
             row for row in filtered_results
             if row["priority"] == selected_priority
+        ]
+    if start_date_value:
+        filtered_results = [
+            row for row in filtered_results
+            if row["quotation_date"] and row["quotation_date"] >= start_date_value
+        ]
+    if end_date_value:
+        filtered_results = [
+            row for row in filtered_results
+            if row["quotation_date"] and row["quotation_date"] <= end_date_value
         ]
     if search_query:
         needle = search_query.casefold()
@@ -602,6 +635,8 @@ def quotation_prediction_dashboard(request):
         "selected_status": selected_status,
         "selected_priority": selected_priority,
         "search_query": search_query,
+        "selected_start_date": selected_start_date,
+        "selected_end_date": selected_end_date,
         "sort_by": sort_by,
         "filtered_count": len(filtered_results),
         "filtered_value": filtered_value,

@@ -551,6 +551,28 @@ def churn_analysis_dashboard(request):
             reverse=True
         )
 
+    elif ret_sort == "last_activity_desc":
+        # Customers with the most recent recorded activity appear first.
+        rows.sort(
+            key=lambda r: (
+                r["last_activity"] is not None,
+                r["last_activity"] or date.min,
+                (r["customer"].fullname or "").strip().casefold()
+            ),
+            reverse=True
+        )
+
+    elif ret_sort == "last_activity_asc":
+        # Customers with the oldest recorded activity appear first;
+        # customers without an activity date remain at the bottom.
+        rows.sort(
+            key=lambda r: (
+                r["last_activity"] is None,
+                r["last_activity"] or date.max,
+                (r["customer"].fullname or "").strip().casefold()
+            )
+        )
+
     elif ret_sort == "risk_asc":
         scored = sorted(
             [r for r in rows if r["risk"] is not None],
@@ -587,6 +609,16 @@ def churn_analysis_dashboard(request):
     # CLV table sorting
     clv_sort = request.GET.get("clv_sort", "name_asc").strip()
 
+    # Reuse the actual latest activity date from the retention activity builder
+    # so the CLV table can be sorted on the same customer activity timeline.
+    last_activity_by_customer = {
+        row["customer"].pk: row.get("last_activity") for row in rows
+    }
+    for clv_row in clv["rows"]:
+        clv_row["last_activity"] = last_activity_by_customer.get(
+            clv_row["customer"].pk
+        )
+
     band_order_asc = {
         "low": 0,
         "medium": 1,
@@ -607,6 +639,25 @@ def churn_analysis_dashboard(request):
                 (r["customer"].fullname or "Unnamed customer").strip().casefold()
             ),
             reverse=True
+        )
+
+    elif clv_sort == "last_activity_desc":
+        clv["rows"].sort(
+            key=lambda r: (
+                r["last_activity"] is not None,
+                r["last_activity"] or date.min,
+                (r["customer"].fullname or "").strip().casefold()
+            ),
+            reverse=True
+        )
+
+    elif clv_sort == "last_activity_asc":
+        clv["rows"].sort(
+            key=lambda r: (
+                r["last_activity"] is None,
+                r["last_activity"] or date.max,
+                (r["customer"].fullname or "").strip().casefold()
+            )
         )
 
     elif clv_sort == "clv_asc":
