@@ -1,4 +1,4 @@
-{% load static %}
+﻿{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -851,21 +851,18 @@
                     <h1>Quotation Conversion Prediction</h1>
                 </div>
                 <p class="qp-hero-sub">
-                    Conversion analytics, monthly quotation pipeline trends, and follow-up priority queue built directly from live TEIM CRM records.
+                    Shows how likely a quotation is to turn into a confirmed customer order, based on quotation details and customer follow-up activity.
                 </p>
                 <div class="qp-hero-badges">
                     <span class="qp-pastel-pill">
                         <span class="qp-dot {% if model_ready %}qp-dot-ready{% else %}qp-dot-wait{% endif %}"></span>
-                        {% if model_ready %}ML Scoring Active{% else %}Operational Mode · {{ training_count }}/{{ training_target }} Closed Quotes{% endif %}
+                        {% if model_ready %}ML Scoring Active{% else %}Operational Mode Â· {{ training_count }}/{{ training_target }} Closed Quotes{% endif %}
                     </span>
                     <span class="qp-pastel-pill">
                         <i class="fa-solid fa-indian-rupee-sign text-primary"></i>
-                        Open Pipeline: ₹{{ total_pending_value|floatformat:2 }}
+                        Open Pipeline: â‚¹{{ total_pending_value|floatformat:2 }}
                     </span>
-                    <span class="qp-pastel-pill">
-                        <i class="fa-solid fa-link text-success"></i>
-                        {{ mapped_count }} / {{ total_quotations }} Lead Matches
-                    </span>
+
                 </div>
             </div>
             <div class="qp-hero-actions">
@@ -882,33 +879,7 @@
         </div>
     </div>
 
-    <!-- Model Status Banner (only shown when ML model is active) -->
-    {% if model_ready %}
-    <div class="qp-status-banner is-ready">
-        <div>
-            <div class="qp-status-title">
-                <i class="fa-solid fa-circle-check text-success"></i>
-                Historical Logistic Regression Model Active
-            </div>
-            <div class="qp-status-desc">
-                Trained on <strong>{{ training_count }}</strong> closed quotations ({{ training_wins }} wins · {{ training_losses }} losses) ·
-                {% if validation.calibrated %}Calibrated out-of-fold probabilities{% else %}Raw model probabilities{% endif %}
-                {% if validation and validation.accuracy != None %}
-                    · Customer-separated validation: <strong>{{ validation.accuracy }}%</strong> accuracy ({{ validation.balanced_accuracy }}% balanced)
-                {% endif %}
-            </div>
-        </div>
-        <div class="qp-progress-wrap">
-            <div class="qp-progress-meta">
-                <span>Training Readiness</span>
-                <span class="text-success">100% Ready</span>
-            </div>
-            <div class="qp-progress-track">
-                <div class="qp-progress-fill" style="width: 100%; background: linear-gradient(90deg, #86efac, #6366f1);"></div>
-            </div>
-        </div>
-    </div>
-    {% endif %}
+
 
     <!-- Pastel KPI Cards -->
     <div class="qp-kpi-grid">
@@ -926,7 +897,7 @@
                 <span class="qp-kpi-label">Pending Pipeline</span>
                 <span class="qp-kpi-icon qp-ic-sky"><i class="fa-solid fa-indian-rupee-sign"></i></span>
             </div>
-            <div class="qp-kpi-value">₹{{ total_pending_value|floatformat:2 }}</div>
+            <div class="qp-kpi-value">â‚¹{{ total_pending_value|floatformat:2 }}</div>
             <div class="qp-kpi-sub">{{ pending_quotations }} open latest quotations</div>
         </div>
 
@@ -936,7 +907,7 @@
                 <span class="qp-kpi-icon qp-ic-rose"><i class="fa-solid fa-bell"></i></span>
             </div>
             <div class="qp-kpi-value">{{ overdue_count|add:followup_due_count }}</div>
-            <div class="qp-kpi-sub">{{ overdue_count }} overdue · {{ followup_due_count }} due today</div>
+            <div class="qp-kpi-sub">{{ overdue_count }} overdue Â· {{ followup_due_count }} due today</div>
         </div>
 
         <div class="qp-kpi-card qp-kpi-peach">
@@ -954,7 +925,7 @@
                 <span class="qp-kpi-icon qp-ic-mint"><i class="fa-solid fa-database"></i></span>
             </div>
             <div class="qp-kpi-value">{{ training_count }}</div>
-            <div class="qp-kpi-sub">{{ training_wins }} wins · {{ training_losses }} losses</div>
+            <div class="qp-kpi-sub">{{ training_wins }} wins Â· {{ training_losses }} losses</div>
         </div>
 
         <div class="qp-kpi-card qp-kpi-peri">
@@ -982,7 +953,7 @@
             <div class="qp-card-head">
                 <div>
                     <h2 class="qp-card-title"><i class="fa-solid fa-chart-area" style="color:#6366f1;"></i> Monthly Quotation Trend</h2>
-                    <p class="qp-card-subtitle">Quotation count &amp; total value (₹) across active months</p>
+                    <p class="qp-card-subtitle">Quotation count &amp; total value (â‚¹) across active months</p>
                 </div>
                 <span class="badge rounded-pill" style="background:#eef2ff;color:#4338ca;border:1px solid #c7d2fe;">{{ total_quotations }} Total</span>
             </div>
@@ -1021,13 +992,13 @@
                 <div>
                     <h2 class="qp-card-title">
                         <i class="fa-solid fa-ranking-star" style="color:#16a34a;"></i>
-                        {% if model_ready %}Pipeline Value by Priority{% else %}Top Open Quotations (₹){% endif %}
+                        {% if model_ready %}Pipeline Value by Priority{% else %}Top Open Quotations (â‚¹){% endif %}
                     </h2>
                     <p class="qp-card-subtitle">
                         {% if model_ready %}Deal value grouped by predicted conversion priority{% else %}Highest-value pending quotations requiring follow-up{% endif %}
                     </p>
                 </div>
-                <span class="badge rounded-pill" style="background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0;">₹{{ total_pending_value|floatformat:0 }}</span>
+                <span class="badge rounded-pill" style="background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0;">â‚¹{{ total_pending_value|floatformat:0 }}</span>
             </div>
             <div class="qp-chart-body">
                 <div class="qp-canvas-rect">
@@ -1044,39 +1015,10 @@
                 <h2 class="qp-card-title"><i class="fa-solid fa-list-check" style="color:#6366f1;"></i> Quotation Follow-up &amp; Conversion Priorities</h2>
                 <p class="qp-card-subtitle">Latest open quotations prioritized by follow-up urgency, deal value, and conversion likelihood</p>
             </div>
-            <div class="d-flex align-items-center gap-2">
-                <span class="badge rounded-pill px-3 py-2" style="background:#f1f5f9;color:#334155;border:1px solid #e2e8f0;">{{ filtered_count }} result(s)</span>
-                <span class="badge rounded-pill px-3 py-2" style="background:#eef2ff;color:#4338ca;border:1px solid #c7d2fe;">₹{{ filtered_value|floatformat:2 }}</span>
-            </div>
         </div>
 
         <!-- Quick Status Filter Chips -->
-        <div class="qp-chip-bar">
-            <a href="?{% if search_query %}q={{ search_query|urlencode }}&{% endif %}{% if selected_priority %}priority={{ selected_priority|urlencode }}&{% endif %}sort={{ sort_by|urlencode }}"
-               class="qp-chip {% if not selected_status %}active{% endif %}">
-                All Open <span class="qp-chip-count">{{ pending_quotations }}</span>
-            </a>
-            <a href="?status=Overdue{% if search_query %}&q={{ search_query|urlencode }}{% endif %}{% if selected_priority %}&priority={{ selected_priority|urlencode }}{% endif %}&sort={{ sort_by|urlencode }}"
-               class="qp-chip {% if selected_status == 'Overdue' %}active{% endif %}">
-                Overdue <span class="qp-chip-count">{{ overdue_count }}</span>
-            </a>
-            <a href="?status=Due+today{% if search_query %}&q={{ search_query|urlencode }}{% endif %}{% if selected_priority %}&priority={{ selected_priority|urlencode }}{% endif %}&sort={{ sort_by|urlencode }}"
-               class="qp-chip {% if selected_status == 'Due today' %}active{% endif %}">
-                Due Today <span class="qp-chip-count">{{ followup_due_count }}</span>
-            </a>
-            <a href="?status=Needs+scheduling{% if search_query %}&q={{ search_query|urlencode }}{% endif %}{% if selected_priority %}&priority={{ selected_priority|urlencode }}{% endif %}&sort={{ sort_by|urlencode }}"
-               class="qp-chip {% if selected_status == 'Needs scheduling' %}active{% endif %}">
-                Needs Scheduling <span class="qp-chip-count">{{ needs_date_count }}</span>
-            </a>
-            <a href="?status=No+follow-up{% if search_query %}&q={{ search_query|urlencode }}{% endif %}{% if selected_priority %}&priority={{ selected_priority|urlencode }}{% endif %}&sort={{ sort_by|urlencode }}"
-               class="qp-chip {% if selected_status == 'No follow-up' %}active{% endif %}">
-                No Follow-up <span class="qp-chip-count">{{ no_followup_count }}</span>
-            </a>
-            <a href="?status=Scheduled{% if search_query %}&q={{ search_query|urlencode }}{% endif %}{% if selected_priority %}&priority={{ selected_priority|urlencode }}{% endif %}&sort={{ sort_by|urlencode }}"
-               class="qp-chip {% if selected_status == 'Scheduled' %}active{% endif %}">
-                Scheduled <span class="qp-chip-count">{{ scheduled_count }}</span>
-            </a>
-        </div>
+
 
         <!-- Search & Sort Toolbar -->
         <form method="get" class="qp-toolbar">
@@ -1097,13 +1039,16 @@
             {% if model_ready %}
             <select name="priority" class="form-select form-select-sm">
                 <option value="">All priorities</option>
-                <option value="High" {% if selected_priority == 'High' %}selected{% endif %}>High Priority (≥70%)</option>
-                <option value="Medium" {% if selected_priority == 'Medium' %}selected{% endif %}>Medium Priority (40–69%)</option>
+                <option value="High" {% if selected_priority == 'High' %}selected{% endif %}>High Priority (â‰¥70%)</option>
+                <option value="Medium" {% if selected_priority == 'Medium' %}selected{% endif %}>Medium Priority (40â€“69%)</option>
                 <option value="Low" {% if selected_priority == 'Low' %}selected{% endif %}>Low Priority (&lt;40%)</option>
             </select>
             {% endif %}
 
             <select name="sort" class="form-select form-select-sm">
+                <option value="name_asc" {% if sort_by == 'name_asc' %}selected{% endif %}> Sort: Customer Name (A-Z)</option>
+
+                <option value="name_desc" {% if sort_by == 'name_desc' %}selected{% endif %}>Sort: Customer Name (Z-A)</option>
                 <option value="urgency" {% if sort_by == 'urgency' %}selected{% endif %}>Sort: Operational Urgency</option>
                 <option value="value_desc" {% if sort_by == 'value_desc' %}selected{% endif %}>Sort: Highest Value</option>
                 <option value="value_asc" {% if sort_by == 'value_asc' %}selected{% endif %}>Sort: Lowest Value</option>
@@ -1171,7 +1116,7 @@
                             </span>
                         </td>
                         <td>
-                            <div class="fw-medium">{{ row.quotation_date|date:"d M Y"|default:"—" }}</div>
+                            <div class="fw-medium">{{ row.quotation_date|date:"d M Y"|default:"â€”" }}</div>
                             <div class="qp-subtext">{{ row.age_days }}d old</div>
                         </td>
                         <td>
@@ -1192,7 +1137,7 @@
                                 {% else %}No follow-up date{% endif %}
                             </div>
                         </td>
-                        <td class="text-end qp-amount">₹{{ row.amount|floatformat:2 }}</td>
+                        <td class="text-end qp-amount">â‚¹{{ row.amount|floatformat:2 }}</td>
                         <td>
                             {% if row.probability != None %}
                                 <div class="qp-prob-wrap">
@@ -1273,7 +1218,7 @@
         {% if filtered_count > 0 %}
         <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 border-top" style="background:#fafcff;">
             <span class="small text-muted">
-                Showing <strong>{{ page_obj.start_index }}–{{ page_obj.end_index }}</strong> of <strong>{{ filtered_count }}</strong> · Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+                Showing <strong>{{ page_obj.start_index }}â€“{{ page_obj.end_index }}</strong> of <strong>{{ filtered_count }}</strong> Â· Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
             </span>
             <nav aria-label="Quotation pagination">
                 <ul class="pagination pagination-sm mb-0">
@@ -1337,7 +1282,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 datasets: [
                     {
                         type: 'bar',
-                        label: 'Quotation Value (₹)',
+                        label: 'Quotation Value (â‚¹)',
                         data: payload.monthlyValues,
                         backgroundColor: 'rgba(147, 197, 253, 0.72)',
                         borderColor: '#60a5fa',
@@ -1376,7 +1321,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         callbacks: {
                             label: function (ctx) {
                                 if (ctx.dataset.yAxisID === 'yValue') {
-                                    return ` Value: ₹${Number(ctx.raw).toLocaleString('en-IN')}`;
+                                    return ` Value: â‚¹${Number(ctx.raw).toLocaleString('en-IN')}`;
                                 }
                                 return ` Quotes: ${ctx.raw}`;
                             }
@@ -1392,7 +1337,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         ticks: {
                             color: '#64748b',
                             font: { size: 11 },
-                            callback: (v) => '₹' + Number(v).toLocaleString('en-IN')
+                            callback: (v) => 'â‚¹' + Number(v).toLocaleString('en-IN')
                         }
                     },
                     yCount: {
@@ -1460,7 +1405,7 @@ document.addEventListener('DOMContentLoaded', function () {
                             callbacks: {
                                 label: function (ctx) {
                                     const val = values[ctx.dataIndex] || 0;
-                                    return ` ${ctx.label}: ${ctx.raw} (₹${Number(val).toLocaleString('en-IN')})`;
+                                    return ` ${ctx.label}: ${ctx.raw} (â‚¹${Number(val).toLocaleString('en-IN')})`;
                                 }
                             }
                         }
@@ -1480,7 +1425,7 @@ document.addEventListener('DOMContentLoaded', function () {
                             <span class="qp-legend-swatch" style="background:${bg};"></span>
                             ${lbl}
                         </span>
-                        <span class="qp-legend-right">${cnt} · ₹${Math.round(val).toLocaleString('en-IN')}</span>
+                        <span class="qp-legend-right">${cnt} Â· â‚¹${Math.round(val).toLocaleString('en-IN')}</span>
                     </div>
                 `;
             }).join('');
@@ -1512,7 +1457,7 @@ document.addEventListener('DOMContentLoaded', function () {
             data: {
                 labels: labels,
                 datasets: [{
-                    label: 'Value (₹)',
+                    label: 'Value (â‚¹)',
                     data: values,
                     backgroundColor: barColors,
                     borderRadius: 8,
@@ -1530,10 +1475,10 @@ document.addEventListener('DOMContentLoaded', function () {
                             label: function (ctx) {
                                 if (usePriority) {
                                     const cnt = payload.secondaryCounts[ctx.dataIndex] || 0;
-                                    return ` ₹${Number(ctx.raw).toLocaleString('en-IN')} (${cnt} quotes)`;
+                                    return ` â‚¹${Number(ctx.raw).toLocaleString('en-IN')} (${cnt} quotes)`;
                                 }
                                 const cust = payload.topQuoteCustomers[ctx.dataIndex] || '';
-                                return ` ₹${Number(ctx.raw).toLocaleString('en-IN')} · ${cust}`;
+                                return ` â‚¹${Number(ctx.raw).toLocaleString('en-IN')} Â· ${cust}`;
                             }
                         }
                     }
@@ -1545,7 +1490,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         ticks: {
                             color: '#64748b',
                             font: { size: 11 },
-                            callback: (v) => '₹' + Number(v).toLocaleString('en-IN')
+                            callback: (v) => 'â‚¹' + Number(v).toLocaleString('en-IN')
                         }
                     },
                     y: {

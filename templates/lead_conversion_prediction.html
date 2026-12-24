@@ -1,4 +1,4 @@
-{% load static %}
+﻿{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -705,22 +705,19 @@
                     <span class="lc-hero-icon"><i class="fa-solid fa-bullseye"></i></span>
                     <h1>Lead Conversion Prediction</h1>
                 </div>
-                <p class="lc-hero-sub">
-                    Lead pipeline analytics, source &amp; segment distribution, and conversion scoring built from live TEIM CRM enquiries and follow-ups.
-                </p>
+                <div class="ca-hero-sub">
+                    <p class="mb-0"><strong>Lead Conversion Prediction:</strong> Shows how likely each lead is to become a customer, based on CRM information such as lead source, business type, lead stage and follow-up activity.</p>
+                </div>
                 <div class="lc-hero-badges">
                     <span class="lc-pastel-pill">
                         <span class="lc-dot {% if model_ready %}lc-dot-ready{% else %}lc-dot-wait{% endif %}"></span>
-                        {% if model_ready %}{{ model_status }} Active{% else %}Pipeline Analytics · {{ labelled_leads }}/10 Labelled{% endif %}
+                        {% if model_ready %}{{ model_status }} Active{% else %}Pipeline Analytics Â· {{ labelled_leads }}/10 Labelled{% endif %}
                     </span>
                     <span class="lc-pastel-pill">
                         <i class="fa-solid fa-fire text-danger"></i>
                         {{ hot_count }} Hot Leads
                     </span>
-                    <span class="lc-pastel-pill">
-                        <i class="fa-solid fa-check-double text-success"></i>
-                        {{ converted_labels }} Won · {{ not_converted_labels }} Lost
-                    </span>
+
                 </div>
             </div>
             <div class="lc-hero-actions">
@@ -754,7 +751,7 @@
                 <span class="lc-kpi-icon" style="color:#4f46e5;"><i class="fa-solid fa-tags"></i></span>
             </div>
             <div class="lc-kpi-value">{{ labelled_leads }}</div>
-            <div class="lc-kpi-sub">{{ converted_labels }} won · {{ not_converted_labels }} lost</div>
+            <div class="lc-kpi-sub">{{ converted_labels }} won Â· {{ not_converted_labels }} lost</div>
         </div>
 
         <div class="lc-kpi-card lc-kpi-sky">
@@ -772,7 +769,7 @@
                 <span class="lc-kpi-icon" style="color:#16a34a;"><i class="fa-solid fa-circle-check"></i></span>
             </div>
             <div class="lc-kpi-value">{{ likely_count }}</div>
-            <div class="lc-kpi-sub">{% if model_ready %}Score ≥ 50%{% else %}Active at ≥10 outcomes{% endif %}</div>
+            <div class="lc-kpi-sub">{% if model_ready %}Score â‰¥ 50%{% else %}Active at â‰¥10 outcomes{% endif %}</div>
         </div>
 
         <div class="lc-kpi-card lc-kpi-peach">
@@ -865,18 +862,7 @@
         </div>
 
         <!-- Quick Source Filter Chips -->
-        <div class="lc-chip-bar">
-            <a href="?{% if query %}q={{ query|urlencode }}&{% endif %}{% if segment_filter %}segment={{ segment_filter|urlencode }}&{% endif %}sort={{ sort_by|urlencode }}"
-               class="lc-chip {% if not source_filter %}active{% endif %}">
-                All Sources <span class="lc-chip-count">{{ total_leads }}</span>
-            </a>
-            {% for src in available_sources %}
-            <a href="?source={{ src|urlencode }}{% if query %}&q={{ query|urlencode }}{% endif %}{% if segment_filter %}&segment={{ segment_filter|urlencode }}{% endif %}&sort={{ sort_by|urlencode }}"
-               class="lc-chip {% if source_filter == src %}active{% endif %}">
-                {{ src }}
-            </a>
-            {% endfor %}
-        </div>
+
 
         <!-- Toolbar -->
         <form method="get" class="lc-toolbar">
@@ -907,13 +893,27 @@
             </select>
             {% endif %}
 
+
             <select class="form-select form-select-sm" name="sort">
-                <option value="recent" {% if sort_by == 'recent' %}selected{% endif %}>Sort: Most Recent</option>
-                <option value="stage_desc" {% if sort_by == 'stage_desc' %}selected{% endif %}>Sort: Highest Stage</option>
+                <option value="recent" {% if sort_by == 'recent' %}selected{% endif %}>
+                    Sort: Most Recent
+                </option>
+
+                <option value="name_asc" {% if sort_by == 'name_asc' %}selected{% endif %}>
+                    Sort: Lead Name (Aâ€“Z)
+                </option>
+
+                <option value="stage_desc" {% if sort_by == 'stage_desc' %}selected{% endif %}>
+                    Sort: Highest Stage
+                </option>
+
                 {% if model_ready %}
-                <option value="prob_desc" {% if sort_by == 'prob_desc' %}selected{% endif %}>Sort: Highest Probability</option>
+                <option value="prob_desc" {% if sort_by == 'prob_desc' %}selected{% endif %}>
+                    Sort: Highest Probability
+                </option>
                 {% endif %}
             </select>
+
 
             <select class="form-select form-select-sm" name="per_page" style="max-width: 130px;">
                 <option value="10" {% if per_page == 10 %}selected{% endif %}>10 / page</option>
@@ -937,7 +937,7 @@
                         <th>Segment</th>
                         <th>Stage</th>
                         <th>Enquiry Date</th>
-                        <th>Outcome</th>
+                        <th>Lead Status</th>
                         <th>Conversion Probability</th>
                         <th>Classification</th>
                         <th class="text-end">Actions</th>
@@ -951,7 +951,7 @@
                                 <span class="lc-avatar">{{ item.initials }}</span>
                                 <div>
                                     <div class="fw-semibold">{{ item.lead.customername|default:'Unnamed lead' }}</div>
-                                    <div class="lc-subtext">Lead #{{ item.lead.pk }}{% if item.lead.typeoflead %} · {{ item.lead.typeoflead }}{% endif %}</div>
+                                    <div class="lc-subtext">Lead #{{ item.lead.pk }}{% if item.lead.typeoflead %} Â· {{ item.lead.typeoflead }}{% endif %}</div>
                                 </div>
                             </div>
                         </td>
@@ -960,10 +960,10 @@
                                 <i class="fa-solid fa-bullseye"></i> {{ item.lead.sourceoflead|default:'Unknown' }}
                             </span>
                         </td>
-                        <td>{{ item.lead.customersegment|default:'—' }}</td>
+                        <td>{{ item.lead.customersegment|default:'â€”' }}</td>
                         <td><span class="lc-stage-pill">Stage {{ item.lead.stage|default:0 }}</span></td>
                         <td>
-                            <div class="fw-medium">{{ item.lead.enquirydate|date:'d M Y'|default:'—' }}</div>
+                            <div class="fw-medium">{{ item.lead.enquirydate|date:'d M Y'|default:'â€”' }}</div>
                             {% if item.age_days != None %}
                             <div class="lc-subtext">{{ item.age_days }}d old</div>
                             {% endif %}
@@ -1011,11 +1011,37 @@
                     <tr id="lc-detail-{{ forloop.counter }}" class="lc-detail-drawer" style="display: none;">
                         <td colspan="9">
                             <div class="lc-detail-box">
-                                <span><strong>Category:</strong> {{ item.lead.maincategory|default:"—" }} / {{ item.lead.subcategory|default:"—" }}</span>
+                                <span><strong>Category:</strong> {{ item.lead.maincategory|default:"â€”" }} / {{ item.lead.subcategory|default:"â€”" }}</span>
                                 <span><strong>Follow-ups Recorded:</strong> {{ item.followup_count }}</span>
-                                <span><strong>Quotation Given:</strong> {{ item.quotation_given }}</span>
-                                <span><strong>Customer Meeting:</strong> {{ item.customer_meeting }}</span>
-                                <span><strong>Next Follow-up:</strong> {{ item.lead.firstfollowupdate|date:"d M Y"|default:"Not set" }}</span>
+                                <span>
+    <strong>Quotation Given:</strong>
+    {% if item.quotation_given == "Unknown" %}
+        None
+    {% else %}
+        {{ item.quotation_given }}
+    {% endif %}
+</span>
+
+<span>
+    <strong>Customer Meeting:</strong>
+    {% if item.customer_meeting == "Unknown" %}
+        None
+    {% else %}
+        {{ item.customer_meeting }}
+    {% endif %}
+</span>
+
+<span>
+    <strong>Next Follow-up:</strong>
+    {% if item.next_followup_closed %}
+        NA
+    {% elif item.next_followup_date %}
+        {{ item.next_followup_date|date:"d M Y" }}
+    {% else %}
+        Not set
+    {% endif %}
+</span>
+
                             </div>
                         </td>
                     </tr>
@@ -1031,7 +1057,7 @@
         {% if filtered_count > 0 %}
         <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 border-top small" style="background:#fafcff;">
             <span class="text-muted">
-                Showing <strong>{{ page_obj.start_index }}–{{ page_obj.end_index }}</strong> of <strong>{{ filtered_count }}</strong> · Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+                Showing <strong>{{ page_obj.start_index }}â€“{{ page_obj.end_index }}</strong> of <strong>{{ filtered_count }}</strong> Â· Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
             </span>
             <nav aria-label="Lead pagination">
                 <ul class="pagination pagination-sm mb-0">

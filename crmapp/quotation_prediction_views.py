@@ -1,4 +1,4 @@
-"""Historical-data quotation conversion modelling for Seva/TEIM CRM.
+﻿"""Historical-data quotation conversion modelling for Seva/TEIM CRM.
 
 Only real CRM outcomes are used. Closed examples train the model; unresolved,
 latest quotations are scored. A quotation is not scored against its own label.
@@ -422,6 +422,23 @@ def quotation_prediction_dashboard(request):
         results.sort(key=lambda row: (-row["age_days"], -row["amount"]))
     elif sort_by == "prob_desc" and model:
         results.sort(key=lambda row: (-(row["probability"] or 0), status_order.get(row["followup_status"], 3)))
+    elif sort_by == "name_asc":
+        results.sort(
+        key=lambda row: (
+            (row["customer"] or "").strip().casefold(),
+            -(row["quotation_date"].toordinal() if row["quotation_date"] else 0),
+            -row["id"]
+             )
+        )
+    elif sort_by == "name_desc":
+        results.sort(
+            key=lambda row: (
+                (row["customer"] or "").strip().casefold(),
+                -(row["quotation_date"].toordinal() if row["quotation_date"] else 0),
+                -row["id"]
+            ),
+            reverse=True
+        )
     else:
         sort_by = "urgency"
         results.sort(
@@ -437,8 +454,8 @@ def quotation_prediction_dashboard(request):
     status_keys = ["Overdue", "Due today", "Needs scheduling", "No follow-up", "Scheduled"]
     status_counts = {key: 0 for key in status_keys}
     status_values = {key: 0.0 for key in status_keys}
-    age_buckets = {"0–7 days": 0, "8–30 days": 0, "31–90 days": 0, "90+ days": 0}
-    age_bucket_values = {"0–7 days": 0.0, "8–30 days": 0.0, "31–90 days": 0.0, "90+ days": 0.0}
+    age_buckets = {"0â€“7 days": 0, "8â€“30 days": 0, "31â€“90 days": 0, "90+ days": 0}
+    age_bucket_values = {"0â€“7 days": 0.0, "8â€“30 days": 0.0, "31â€“90 days": 0.0, "90+ days": 0.0}
     priority_counts = {"High": 0, "Medium": 0, "Low": 0}
     priority_values = {"High": 0.0, "Medium": 0.0, "Low": 0.0}
     source_counts = defaultdict(int)
@@ -451,11 +468,11 @@ def quotation_prediction_dashboard(request):
             status_values[st] += r["amount"]
         age = r["age_days"]
         if age <= 7:
-            bkey = "0–7 days"
+            bkey = "0â€“7 days"
         elif age <= 30:
-            bkey = "8–30 days"
+            bkey = "8â€“30 days"
         elif age <= 90:
-            bkey = "31–90 days"
+            bkey = "31â€“90 days"
         else:
             bkey = "90+ days"
         age_buckets[bkey] += 1
