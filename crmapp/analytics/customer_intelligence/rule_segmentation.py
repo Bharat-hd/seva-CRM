@@ -88,6 +88,9 @@ def segment_customers(
 
         customer_data["has_transaction"] = int(
             customer_data.get("transaction_count", 0) > 0
+            or customer_data.get("payment_count", 0) > 0
+            or customer_data.get("completed_service_count", 0) > 0
+            or customer_data.get("amc_contract_count", 0) > 0
         )
 
         customer_data["segment"] = assign_customer_segment(

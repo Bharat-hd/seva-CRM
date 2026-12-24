@@ -90,3 +90,6 @@ crmdb_import_ready.sql
 # ──────────────────────────────────────────
 temp_image.png
 *.tmp
+# Local virtual environment and runtime data
+.venv311/
+var/

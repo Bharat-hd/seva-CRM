@@ -1308,3 +1308,20 @@ class ServiceFeedback(models.Model):
 
     def __str__(self):
         return f"{self.crm_source.upper()} | {self.feedback_stage} | #{self.pk}"
+
+
+class CustomerIntelligenceSnapshot(models.Model):
+    """
+    Stores the latest successfully generated Customer Intelligence
+    dashboard results.
+    """
+
+    snapshot_data = models.JSONField()
+    refreshed_at = models.DateTimeField(default=timezone.now, db_index=True)
+
+    class Meta:
+        db_table = "crmapp_customer_intelligence_snapshot"
+        ordering = ["-refreshed_at"]
+
+    def __str__(self):
+        return f"Customer Intelligence Snapshot - {self.refreshed_at}"
