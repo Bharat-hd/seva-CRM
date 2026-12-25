@@ -1,4 +1,4 @@
-
+from decimal import Decimal
 from collections import defaultdict
 
 from crmapp.models import (
@@ -7,6 +7,7 @@ from crmapp.models import (
     main_followup,
     finalfollowup,
     TaxInvoice,
+    quotation_management,
 )
 
 from .recommendations import build_customer_recommendation
@@ -111,6 +112,58 @@ def build_seva_customer_recommendations():
     ):
         transaction_counts[customer_id] += 1
 
+
+    # Calculate cumulative quotation value per customer
+    quotation_values = defaultdict(lambda: Decimal("0.00"))
+    quotation_counts = defaultdict(int)
+    seen_quotations = set()
+
+    customer_ids = [customer.pk for customer in customers]
+
+    quotations = quotation_management.objects.filter(
+        customer_id__in=customer_ids
+    ).values(
+        "id",
+        "customer_id",
+        "quotation_no",
+        "quotation_date",
+        "total_price_with_gst",
+    )
+
+    for quotation in quotations:
+        customer_id = quotation["customer_id"]
+        quotation_no = (quotation["quotation_no"] or "").strip()
+        quotation_date = quotation["quotation_date"]
+        amount = quotation["total_price_with_gst"]
+
+        if amount is None:
+            continue
+
+        amount = Decimal(str(amount))
+
+        if quotation_no:
+            record_key = (
+                customer_id,
+                quotation_no,
+                quotation_date,
+                amount,
+            )
+        else:
+            record_key = (
+                customer_id,
+                "NO_QUOTATION_NUMBER",
+                quotation["id"],
+            )
+
+        if record_key in seen_quotations:
+            continue
+
+        seen_quotations.add(record_key)
+
+        quotation_values[customer_id] += amount
+        quotation_counts[customer_id] += 1
+
+
     # Generate recommendations
     results = []
 
@@ -174,6 +227,9 @@ def build_seva_customer_recommendations():
                 "status": status,
                 "followup_date": followup_date,
                 "remarks": remarks,
+                "is_won": is_won,
+                "is_lost": is_lost,
+                "is_not_interested": is_not_interested,
             })
 
         transaction_count = transaction_counts.get(customer_id, 0)
@@ -181,6 +237,10 @@ def build_seva_customer_recommendations():
         recommendation = build_customer_recommendation(
             recommendation_leads,
             transaction_count=transaction_count,
+            quotation_count=quotation_counts.get(customer_id, 0),
+            quotation_value=float(
+                quotation_values.get(customer_id, Decimal("0.00"))
+            ),
         )
 
         results.append({
@@ -189,6 +249,11 @@ def build_seva_customer_recommendations():
             "lead_count": len(recommendation_leads),
             "transaction_count": transaction_count,
             **recommendation,
+            "quotation_count": quotation_counts.get(customer_id, 0),
+            "quotation_value": round(
+                float(quotation_values.get(customer_id, Decimal("0.00"))),
+                2,
+            ),
         })
 
     return results

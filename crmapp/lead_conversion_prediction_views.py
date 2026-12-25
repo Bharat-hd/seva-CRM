@@ -1,4 +1,4 @@
-"""Lead conversion prediction dashboard for the TEIM CRM.
+﻿"""Lead conversion prediction dashboard for the TEIM CRM.
 
 Uses only existing CRM lead/follow-up models. No database schema changes.
 Training labels are derived only from explicit Close Win / Close Loss outcomes
@@ -186,6 +186,29 @@ def lead_conversion_prediction_dashboard(request):
 
     predictions = []
     for lead in leads:
+
+        # Determine the actual next follow-up date.
+        # Main follow-ups are already sorted by created_at and pk
+        # inside _related_data(), so the last record is the latest.
+        lead_main_followups = related["main"].get(lead.pk, [])
+        latest_main_followup = (
+            lead_main_followups[-1] if lead_main_followups else None
+        )
+
+        next_followup_date = lead.firstfollowupdate
+        next_followup_closed = False
+
+        if latest_main_followup:
+            latest_status = (
+                latest_main_followup.order_status or ""
+            ).strip().lower()
+
+            if latest_status in ("close win", "close loss"):
+                next_followup_closed = True
+                next_followup_date = None
+
+            elif latest_main_followup.next_followup_date:
+                next_followup_date = latest_main_followup.next_followup_date
         feat = feature_rows[lead.pk]
         lbl = labels.get(lead.pk)
         outcome_status = (
@@ -203,6 +226,7 @@ def lead_conversion_prediction_dashboard(request):
             prob_pct = None
             classification = "Pending ML"
 
+
         predictions.append({
             "lead": lead,
             "initials": initials,
@@ -214,7 +238,10 @@ def lead_conversion_prediction_dashboard(request):
             "age_days": feat["lead_age_days"],
             "quotation_given": feat["quotation_given"],
             "customer_meeting": feat["customer_meeting"],
+            "next_followup_date": next_followup_date,
+            "next_followup_closed": next_followup_closed,
         })
+
 
     # Compute chart aggregates across all leads
     source_counter = Counter((item["lead"].sourceoflead or "Unknown").strip() or "Unknown" for item in predictions)
@@ -245,9 +272,52 @@ def lead_conversion_prediction_dashboard(request):
         filtered = [item for item in filtered if ((item["lead"].customersegment or "Unknown").strip() or "Unknown") == segment_filter]
 
     if sort_by == "stage_desc":
-        filtered.sort(key=lambda i: (-(i["lead"].stage or 0), -i["followup_count"]))
+        filtered.sort(
+            key=lambda i: (
+                -(i["lead"].stage or 0),
+                -i["followup_count"]
+            )
+        )
+
     elif sort_by == "prob_desc" and model is not None:
-        filtered.sort(key=lambda i: (-(i["probability"] or 0), -i["lead"].pk))
+        filtered.sort(
+            key=lambda i: (
+                -(i["probability"] or 0),
+                -i["lead"].pk
+            )
+        )
+
+    elif sort_by == "name_asc":
+        filtered.sort(
+            key=lambda i: (
+                (i["lead"].customername or "").strip().casefold() or "unnamed lead",
+                -(i["lead"].enquirydate.toordinal() if i["lead"].enquirydate else 0),
+                -i["lead"].pk
+            )
+        )
+
+    elif sort_by == "date_asc":
+        # Oldest enquiry dates first; undated records last.
+        filtered.sort(
+            key=lambda i: (
+                i["lead"].enquirydate is None,
+                i["lead"].enquirydate or date.max,
+                i["lead"].pk
+            )
+        )
+
+    elif sort_by == "date_desc":
+        # Newest enquiry dates first; undated records last.
+        dated = [i for i in filtered if i["lead"].enquirydate is not None]
+        undated = [i for i in filtered if i["lead"].enquirydate is None]
+
+        dated.sort(
+            key=lambda i: (i["lead"].enquirydate, i["lead"].pk),
+            reverse=True
+        )
+
+        filtered = dated + undated
+
     else:
         sort_by = "recent"
 

@@ -1,4 +1,4 @@
-import csv
+﻿import csv
 from collections import defaultdict
 from datetime import date, datetime
 from decimal import Decimal
@@ -63,14 +63,31 @@ def _build_clv_summary(today):
             legacy_map[item.customer_id].append((amount, dt, "Invoice"))
 
     service_map = defaultdict(list)
+    service_missing = defaultdict(list)
+
     for item in service_management.objects.filter(
         customer_id__in=ids, is_complaint=False
-    ).only("id", "customer_id", "service_date", "lead_date",
-           "total_price_with_gst", "total_price", "total_charges"):
-        amount = _clv_decimal(item.total_price_with_gst or item.total_price or item.total_charges)
+    ).only(
+        "id", "customer_id", "service_date", "lead_date",
+        "total_price_with_gst", "total_price", "total_charges"
+    ):
+        amount = _clv_decimal(
+            item.total_price_with_gst
+            or item.total_price
+            or item.total_charges
+        )
+
         dt = _clv_date(item.service_date) or _clv_date(item.lead_date)
+
         if amount > 0 and (dt is None or dt <= today):
             service_map[item.customer_id].append((amount, dt, "Service"))
+
+        elif amount <= 0 and (dt is None or dt <= today):
+            service_missing[item.customer_id].append(
+                f"Service record #{item.id}: "
+                "no usable amount in total_price_with_gst, "
+                "total_price or total_charges"
+            )
 
     amc_starts = defaultdict(list)
     for contract in AMCContract.objects.filter(customer_id__in=ids).only(
@@ -84,6 +101,9 @@ def _build_clv_summary(today):
         # Prefer tax invoices; use legacy invoices or service charges only as
         # fallbacks so the same commercial activity is not counted twice.
         transactions = tax_map[customer.pk] or legacy_map[customer.pk] or service_map[customer.pk]
+        missing_clv_inputs = []
+        if not tax_map[customer.pk] and not legacy_map[customer.pk]:
+            missing_clv_inputs.extend(service_missing[customer.pk])
         revenue = sum((entry[0] for entry in transactions), Decimal("0"))
         dates = [entry[1] for entry in transactions if entry[1]]
         dates.extend(amc_starts[customer.pk])
@@ -109,6 +129,7 @@ def _build_clv_summary(today):
             "duration": duration_years,
             "clv": clv,
             "has_data": has_data,
+            "missing_clv_inputs": missing_clv_inputs,
         })
 
     values = sorted(row["clv"] for row in rows if row["has_data"])
@@ -166,6 +187,7 @@ def _build_customer_rows():
         return [], today
 
     service_map = defaultdict(list)
+
     for row in service_management.objects.filter(
         customer_id__in=ids, is_complaint=False
     ).only("id", "customer_id", "service_date", "lead_date", "total_price_with_gst",
@@ -181,7 +203,7 @@ def _build_customer_rows():
     contract_map = defaultdict(list)
     for row in AMCContract.objects.filter(customer_id__in=ids).only(
         "id", "customer_id", "start_date", "end_date", "status",
-        "is_active", "renewal_status", "total_amount"
+        "is_active", "renewal_status", "renewal_requested_at", "total_amount"
     ):
         contract_map[row.customer_id].append(row)
 
@@ -199,33 +221,90 @@ def _build_customer_rows():
             due_map[customer_id] += due
 
     visit_map = defaultdict(list)
-    for customer_id, created_at in AMCServiceVisit.objects.filter(
-        amc__customer_id__in=ids, crm_service__isnull=False
-    ).values_list("amc__customer_id", "crm_service_created_at"):
-        if created_at:
-            visit_map[customer_id].append(created_at)
+    for visit in AMCServiceVisit.objects.filter(
+        amc__customer_id__in=ids
+    ).select_related("product", "amc", "crm_service"):
+        # Keep actual visit metadata so the dashboard can explain the event.
+        visit_dt = (
+            visit.crm_service_created_at.date()
+            if visit.crm_service_created_at else visit.service_date
+        )
+        if visit_dt:
+            product_name = getattr(visit.product, "product_name", None) if visit.product_id else None
+            contract_no = getattr(visit.amc, "contract_number", None) if visit.amc_id else None
+            visit_status = getattr(visit, "allocation_status", None)
+            detail_parts = ["AMC visit"]
+            if product_name:
+                detail_parts.append(str(product_name))
+            if contract_no:
+                detail_parts.append(f"Contract {contract_no}")
+            if visit_status:
+                detail_parts.append(f"Status: {str(visit_status).replace('_', ' ').title()}")
+            if getattr(visit, "remarks", None):
+                detail_parts.append(str(visit.remarks).strip())
+            visit_map[visit.amc.customer_id].append((visit_dt, "AMC Service Visit", " · ".join(detail_parts)))
 
     rows = []
     for customer in customers:
         services = service_map[customer.pk]
         invoices = invoice_map[customer.pk]
         contracts = sorted(contract_map[customer.pk], key=lambda x: x.end_date or date.min)
-        activity_dates = []
+        activity_events = []
 
         for service in services:
             d = service.service_date or service.lead_date
             if d and d <= today:
-                activity_dates.append(d)
+                service_name = (
+                    getattr(service, "service_subject", None)
+                    or getattr(service, "service_description", None)
+                    or getattr(service, "contract_type", None)
+                    or "Service record"
+                )
+                service_status = None
+                # WorkAllocation is exposed through the service reverse relation.
+                try:
+                    allocations = list(service.work_allocations.all())
+                    if allocations:
+                        latest_allocation = max(
+                            allocations,
+                            key=lambda item: getattr(item, "allocated_datetime", None) or getattr(item, "created_at", None) or datetime.min,
+                        )
+                        service_status = getattr(latest_allocation, "status", None)
+                        work_description = getattr(latest_allocation, "work_description", None)
+                        if work_description:
+                            service_name = str(work_description).strip()
+                except Exception:
+                    pass
+                status_text = f" · Status: {service_status}" if service_status else ""
+                detail = f"{str(service_name).strip()}{status_text}"
+                activity_type = "Service" if service.service_date else "Service Record"
+                activity_events.append((d, activity_type, detail))
         for invoice in invoices:
             d = invoice.dated or (invoice.created_at.date() if invoice.created_at else None)
             if d and d <= today:
-                activity_dates.append(d)
-        for visit_dt in visit_map[customer.pk]:
-            d = visit_dt.date()
-            if d <= today:
-                activity_dates.append(d)
+                invoice_no = (
+                    getattr(invoice, "invoice_number", None)
+                    or getattr(invoice, "invoice_no", None)
+                    or getattr(invoice, "tax_invoice_number", None)
+                )
+                amount = getattr(invoice, "grand_total", None)
+                detail_parts = [f"Invoice {invoice_no}" if invoice_no else "Tax invoice"]
+                if amount is not None:
+                    detail_parts.append(f"Amount: ₹{amount}")
+                activity_events.append((d, "Invoice", " · ".join(detail_parts)))
+        for visit_dt, activity_type, detail in visit_map[customer.pk]:
+            if visit_dt and visit_dt <= today:
+                activity_events.append((visit_dt, activity_type, detail))
+        for contract in contracts:
+            renewal_dt = contract.renewal_requested_at.date() if contract.renewal_requested_at else None
+            if renewal_dt and renewal_dt <= today:
+                renewal_status = getattr(contract, "renewal_status", None) or "Status not recorded"
+                activity_events.append((renewal_dt, "AMC Renewal Request", f"Contract {contract.contract_number} · Status: {renewal_status}"))
 
-        last_activity = max(activity_dates) if activity_dates else None
+        latest_activity = max(activity_events, key=lambda event: event[0]) if activity_events else None
+        last_activity = latest_activity[0] if latest_activity else None
+        last_activity_type = latest_activity[1] if latest_activity else None
+        last_activity_detail = latest_activity[2] if latest_activity else None
         recency = _days_since(last_activity, today)
         latest_contract = contracts[-1] if contracts else None
         contract_end_age = (
@@ -267,10 +346,25 @@ def _build_customer_rows():
             min(contract_end_age, 3650) if contract_end_age is not None else 0,
             1 if latest_contract else 0,
         ]
+        insufficient_reasons = []
+        if not services:
+            insufficient_reasons.append("No non-complaint service records")
+        if not invoices:
+            insufficient_reasons.append("No tax invoice records")
+        if not contracts:
+            insufficient_reasons.append("No AMC contract records")
+        if complaint_counts[customer.pk] == 0:
+            insufficient_reasons.append("No complaint records")
+        if due_map[customer.pk] <= 0:
+            insufficient_reasons.append("No positive outstanding payment balance recorded")
+
         rows.append({
             "customer": customer, "features": features, "label": label,
             "has_history": has_history, "recency_days": recency,
-            "last_activity": last_activity, "service_count": len(services),
+            "last_activity": last_activity, "last_activity_type": last_activity_type,
+            "last_activity_detail": last_activity_detail,
+            "insufficient_reasons": insufficient_reasons,
+            "service_count": len(services),
             "invoice_count": len(invoices), "revenue": total_revenue,
             "complaint_count": complaint_counts[customer.pk],
             "payment_due": due_map[customer.pk], "latest_contract": latest_contract,
@@ -432,63 +526,270 @@ def churn_analysis_dashboard(request):
             row["risk_level"] = "Low"
             row["action"] = "Maintain engagement"
 
-    rows.sort(key=lambda r: (
-        r["risk"] is not None,
-        r["risk"] if r["risk"] is not None else -1,
-        r["recency_days"] if r["recency_days"] is not None else -1
-    ), reverse=True)
 
+    # Preserve risk-based ordering for the customer risk chart.
+    risk_sorted_rows = sorted(
+        rows,
+        key=lambda r: (
+            r["risk"] is not None,
+            r["risk"] if r["risk"] is not None else -1,
+            r["recency_days"] if r["recency_days"] is not None else -1
+        ),
+        reverse=True
+    )
+
+
+       # Retention table sorting
+    ret_sort = request.GET.get("ret_sort", "name_asc").strip()
+
+    if ret_sort == "name_desc":
+        rows.sort(
+            key=lambda r: (
+                (r["customer"].fullname or "Unnamed customer").strip().casefold(),
+                r["last_activity"] or date.min
+            ),
+            reverse=True
+        )
+
+    elif ret_sort == "last_activity_desc":
+        # Customers with the most recent recorded activity appear first.
+        rows.sort(
+            key=lambda r: (
+                r["last_activity"] is not None,
+                r["last_activity"] or date.min,
+                (r["customer"].fullname or "").strip().casefold()
+            ),
+            reverse=True
+        )
+
+    elif ret_sort == "last_activity_asc":
+        # Customers with the oldest recorded activity appear first;
+        # customers without an activity date remain at the bottom.
+        rows.sort(
+            key=lambda r: (
+                r["last_activity"] is None,
+                r["last_activity"] or date.max,
+                (r["customer"].fullname or "").strip().casefold()
+            )
+        )
+
+    elif ret_sort == "risk_asc":
+        scored = sorted(
+            [r for r in rows if r["risk"] is not None],
+            key=lambda r: (
+                r["risk"],
+                (r["customer"].fullname or "").strip().casefold()
+            )
+        )
+        unscored = [r for r in rows if r["risk"] is None]
+        rows = scored + unscored
+
+    elif ret_sort == "risk_desc":
+        scored = sorted(
+            [r for r in rows if r["risk"] is not None],
+            key=lambda r: (
+                r["risk"],
+                (r["customer"].fullname or "").strip().casefold()
+            ),
+            reverse=True
+        )
+        unscored = [r for r in rows if r["risk"] is None]
+        rows = scored + unscored
+
+    else:
+        ret_sort = "name_asc"
+        rows.sort(
+            key=lambda r: (
+                (r["customer"].fullname or "Unnamed customer").strip().casefold(),
+                r["last_activity"] is None,
+                -r["last_activity"].toordinal() if r["last_activity"] else 0
+            )
+        )
+
+    # CLV table sorting
+    clv_sort = request.GET.get("clv_sort", "name_asc").strip()
+
+    # Reuse the actual latest activity date from the retention activity builder
+    # so the CLV table can be sorted on the same customer activity timeline.
+    last_activity_by_customer = {
+        row["customer"].pk: row.get("last_activity") for row in rows
+    }
+    for clv_row in clv["rows"]:
+        clv_row["last_activity"] = last_activity_by_customer.get(
+            clv_row["customer"].pk
+        )
+
+    band_order_asc = {
+        "low": 0,
+        "medium": 1,
+        "high": 2,
+        "insufficient": 3
+    }
+
+    band_order_desc = {
+        "high": 0,
+        "medium": 1,
+        "low": 2,
+        "insufficient": 3
+    }
+
+    if clv_sort == "name_desc":
+        clv["rows"].sort(
+            key=lambda r: (
+                (r["customer"].fullname or "Unnamed customer").strip().casefold()
+            ),
+            reverse=True
+        )
+
+    elif clv_sort == "last_activity_desc":
+        clv["rows"].sort(
+            key=lambda r: (
+                r["last_activity"] is not None,
+                r["last_activity"] or date.min,
+                (r["customer"].fullname or "").strip().casefold()
+            ),
+            reverse=True
+        )
+
+    elif clv_sort == "last_activity_asc":
+        clv["rows"].sort(
+            key=lambda r: (
+                r["last_activity"] is None,
+                r["last_activity"] or date.max,
+                (r["customer"].fullname or "").strip().casefold()
+            )
+        )
+
+    elif clv_sort == "clv_asc":
+        clv["rows"].sort(
+            key=lambda r: (
+                band_order_asc.get(r["band_key"], 3),
+                r["clv"]
+            )
+        )
+
+    elif clv_sort == "clv_desc":
+        clv["rows"].sort(
+            key=lambda r: (
+                band_order_desc.get(r["band_key"], 3),
+                -r["clv"]
+            )
+        )
+
+    else:
+        clv_sort = "name_asc"
+        clv["rows"].sort(
+            key=lambda r: (
+                (r["customer"].fullname or "Unnamed customer").strip().casefold()
+            )
+        )
+
+    clv["sort_by"] = clv_sort
+
+        # Generate customer initials for retention rows
     for row in rows:
         cname = row["customer"].fullname or "Unnamed customer"
-        row["initials"] = "".join(p[0] for p in str(cname).split()[:2]).upper() or "C"
+        row["initials"] = "".join(
+            p[0] for p in str(cname).split()[:2]
+        ).upper() or "C"
 
+    # Generate customer initials for CLV rows
     for row in clv["rows"]:
         cname = row["customer"].fullname or "Unnamed customer"
-        row["initials"] = "".join(p[0] for p in str(cname).split()[:2]).upper() or "C"
+        row["initials"] = "".join(
+            p[0] for p in str(cname).split()[:2]
+        ).upper() or "C"
 
+    # Retention summary statistics
     high = sum(r["risk_level"] == "High" for r in rows)
     medium = sum(r["risk_level"] == "Medium" for r in rows)
     low = sum(r["risk_level"] == "Low" for r in rows)
-    insufficient = sum(r["risk_level"] == "Insufficient data" for r in rows)
-    inactive_180 = sum(r["recency_days"] is not None and r["recency_days"] > 180 for r in rows)
+    insufficient = sum(
+        r["risk_level"] == "Insufficient data" for r in rows
+    )
+    inactive_180 = sum(
+        r["recency_days"] is not None and r["recency_days"] > 180
+        for r in rows
+    )
     active_contracts = sum(r["active_contract"] for r in rows)
     churned_labels = sum(r["label"] == 1 for r in rows)
-    scored_pcts = [r["risk_pct"] for r in rows if r["risk_pct"] is not None]
-    avg_risk_pct = round(sum(scored_pcts) / len(scored_pcts), 1) if scored_pcts else None
-    total_due = sum((r["payment_due"] for r in rows), Decimal("0"))
 
+    scored_pcts = [
+        r["risk_pct"] for r in rows if r["risk_pct"] is not None
+    ]
+    avg_risk_count = len(scored_pcts)
+    avg_risk_pct = (
+        round(sum(scored_pcts) / avg_risk_count, 1)
+        if avg_risk_count else None
+    )
+    total_due = sum(
+        (r["payment_due"] for r in rows), Decimal("0")
+    )
+
+    # Retention search and filter
     query = (request.GET.get("q") or "").strip().lower()
     risk_filter = request.GET.get("risk", "").strip().lower()
-    filtered = rows
-    if query:
-        filtered = [r for r in filtered if
-            query in (r["customer"].fullname or "").lower()
-            or query in str(r["customer"].customerid or "").lower()
-            or query in str(r["customer"].primarycontact or "")]
-    if risk_filter in ("high", "medium", "low", "insufficient"):
-        target = "Insufficient data" if risk_filter == "insufficient" else risk_filter.title()
-        filtered = [r for r in filtered if r["risk_level"] == target]
 
-    # CLV has its own independent search/filter/pagination controls.
+    filtered = rows
+
+    if query:
+        filtered = [
+            r for r in filtered
+            if query in (r["customer"].fullname or "").lower()
+            or query in str(r["customer"].customerid or "").lower()
+            or query in str(r["customer"].primarycontact or "")
+        ]
+
+    if risk_filter in ("high", "medium", "low", "insufficient"):
+        target = (
+            "Insufficient data"
+            if risk_filter == "insufficient"
+            else risk_filter.title()
+        )
+        filtered = [
+            r for r in filtered if r["risk_level"] == target
+        ]
+
+    # CLV search and filter
     clv_query = (request.GET.get("clv_q") or "").strip().lower()
-    clv_band_filter = (request.GET.get("clv_band") or "").strip().lower()
+    clv_band_filter = (
+        request.GET.get("clv_band") or ""
+    ).strip().lower()
+
     clv_all_rows = clv["rows"]
     clv_rows = clv_all_rows
-    if clv_query:
-        clv_rows = [r for r in clv_rows if
-            clv_query in (r["customer"].fullname or "").lower()
-            or clv_query in str(r["customer"].customerid or "").lower()
-            or clv_query in str(r["customer"].primarycontact or "")]
-    if clv_band_filter in ("high", "medium", "low", "insufficient"):
-        clv_rows = [r for r in clv_rows if r["band_key"] == clv_band_filter]
 
+    if clv_query:
+        clv_rows = [
+            r for r in clv_rows
+            if clv_query in (r["customer"].fullname or "").lower()
+            or clv_query in str(r["customer"].customerid or "").lower()
+            or clv_query in str(r["customer"].primarycontact or "")
+        ]
+
+    if clv_band_filter in ("high", "medium", "low", "insufficient"):
+        clv_rows = [
+            r for r in clv_rows
+            if r["band_key"] == clv_band_filter
+        ]
+
+    # CSV export
     if request.GET.get("export") == "csv":
         response = HttpResponse(content_type="text/csv; charset=utf-8")
         response.write("\ufeff")
         writer = csv.writer(response)
+
         if request.GET.get("section") == "clv":
-            response["Content-Disposition"] = 'attachment; filename="seva_customer_clv.csv"'
-            writer.writerow(["Customer", "Customer ID", "Transactions", "Avg Value", "Purchases/Yr", "Duration (Yrs)", "Estimated CLV", "Value Band"])
+            response["Content-Disposition"] = (
+                'attachment; filename="seva_customer_clv.csv"'
+            )
+            writer.writerow([
+                "Customer", "Customer ID", "Transactions",
+                "Avg Value", "Purchases/Yr", "Duration (Yrs)",
+                "Estimated CLV", "Value Band",
+                "Missing CLV Inputs",
+            ])
+
             for r in clv_rows:
                 writer.writerow([
                     r["customer"].fullname or "Unnamed customer",
@@ -499,84 +800,154 @@ def churn_analysis_dashboard(request):
                     r["duration_display"],
                     r["clv_display"],
                     r["band"],
+                    "; ".join(r.get("missing_clv_inputs", [])),
                 ])
         else:
-            response["Content-Disposition"] = 'attachment; filename="seva_customer_retention.csv"'
-            writer.writerow(["Customer", "Customer ID", "Last Activity", "Risk Score (%)", "Category", "Services", "Invoices", "Payment Due", "Complaints", "Next Action"])
+            response["Content-Disposition"] = (
+                'attachment; filename="seva_customer_retention.csv"'
+            )
+            writer.writerow([
+                "Customer", "Customer ID", "Last Activity Type",
+                "Last Activity Details", "Last Activity Date",
+                "Days Since Activity", "Risk Score (%)", "Category",
+                "Insufficient Data Reasons", "Services", "Invoices",
+                "Payment Due", "Complaints", "Next Action",
+            ])
+
             for r in filtered:
                 writer.writerow([
                     r["customer"].fullname or "Unnamed customer",
                     r["customer"].customerid or "",
+                    r["last_activity_type"] or "No dated activity recorded",
+                    r.get("last_activity_detail") or "",
                     r["last_activity"].isoformat() if r["last_activity"] else "",
+                    r["recency_days"] if r["recency_days"] is not None else "",
                     r["risk_pct"] if r["risk_pct"] is not None else "",
                     r["risk_level"],
+                    "; ".join(r.get("insufficient_reasons", []))
+                    if r["risk_level"] == "Insufficient data" else "",
                     r["service_count"],
                     r["invoice_count"],
                     r["payment_due"],
                     r["complaint_count"],
                     r["action"],
                 ])
+
         return response
 
+    # Retention pagination
     try:
         ret_per_page = int(request.GET.get("ret_per_page", 10))
     except (TypeError, ValueError):
         ret_per_page = 10
+
     if ret_per_page not in (10, 25, 50, 100):
         ret_per_page = 10
+
     ret_paginator = Paginator(filtered, ret_per_page)
     ret_page_obj = ret_paginator.get_page(request.GET.get("ret_page"))
 
+    # CLV pagination
     try:
         clv_per_page = int(request.GET.get("clv_per_page", 10))
     except (TypeError, ValueError):
         clv_per_page = 10
+
     if clv_per_page not in (10, 25, 50, 100):
         clv_per_page = 10
+
     clv_paginator = Paginator(clv_rows, clv_per_page)
     clv_page_obj = clv_paginator.get_page(request.GET.get("clv_page"))
+
     clv["rows"] = clv_page_obj.object_list
     clv["filtered_count"] = len(clv_rows)
     clv["page_obj"] = clv_page_obj
     clv["per_page"] = clv_per_page
     clv["search_query"] = clv_query
     clv["band_filter"] = clv_band_filter
+
     active_section = "clv-section" if (
-        request.GET.get("section") == "clv" or clv_query or clv_band_filter
-        or request.GET.get("clv_page") or request.GET.get("clv_per_page")
+        request.GET.get("section") == "clv"
+        or clv_query
+        or clv_band_filter
+        or request.GET.get("clv_page")
+        or request.GET.get("clv_per_page")
     ) else "retention-section"
 
-    scored_for_chart = [r for r in rows if r["risk_pct"] is not None][:10]
-    clv_for_chart = [r for r in clv_all_rows if r["has_data"]][:10]
+    # Chart data
+    scored_for_chart = [
+        r for r in risk_sorted_rows if r["risk_pct"] is not None
+    ][:10]
+
+    clv_for_chart = [
+        r for r in clv_all_rows if r["has_data"]
+    ][:10]
 
     chart_payload = {
-        "riskLabels": ["High Risk", "Medium Risk", "Low Risk", "Insufficient Data"],
+        "riskLabels": [
+            "High Risk", "Medium Risk", "Low Risk", "Insufficient Data"
+        ],
         "riskCounts": [high, medium, low, insufficient],
-        "customerRiskLabels": [r["customer"].fullname or "Unnamed" for r in scored_for_chart],
-        "customerRiskScores": [r["risk_pct"] for r in scored_for_chart],
-        "customerRiskLevels": [r["risk_level"] for r in scored_for_chart],
-        "customerServices": [r["service_count"] for r in scored_for_chart],
-        "customerInvoices": [r["invoice_count"] for r in scored_for_chart],
-        "clvBandLabels": ["High Value", "Medium Value", "Low Value", "Insufficient Data"],
-        "clvBandCounts": [clv["high"], clv["medium"], clv["low"], clv["insufficient"]],
-        "clvCustomerLabels": [r["customer"].fullname or "Unnamed" for r in clv_for_chart],
-        "clvCustomerValues": [float(r["clv_display"]) for r in clv_for_chart],
+        "customerRiskLabels": [
+            r["customer"].fullname or "Unnamed"
+            for r in scored_for_chart
+        ],
+        "customerRiskScores": [
+            r["risk_pct"] for r in scored_for_chart
+        ],
+        "customerRiskLevels": [
+            r["risk_level"] for r in scored_for_chart
+        ],
+        "customerServices": [
+            r["service_count"] for r in scored_for_chart
+        ],
+        "customerInvoices": [
+            r["invoice_count"] for r in scored_for_chart
+        ],
+        "clvBandLabels": [
+            "High Value", "Medium Value", "Low Value", "Insufficient Data"
+        ],
+        "clvBandCounts": [
+            clv["high"], clv["medium"], clv["low"], clv["insufficient"]
+        ],
+        "clvCustomerLabels": [
+            r["customer"].fullname or "Unnamed"
+            for r in clv_for_chart
+        ],
+        "clvCustomerValues": [
+            float(r["clv_display"]) for r in clv_for_chart
+        ],
     }
 
     context = {
         "active_section": active_section,
-        "today": today, "model_name": model_name, "validation": validation,
-        "training_count": training_count, "churned_count": churned_count,
-        "retained_count": retained_count, "total_customers": len(rows),
-        "high_count": high, "medium_count": medium, "low_count": low,
-        "insufficient_count": insufficient, "inactive_180": inactive_180,
-        "active_contracts": active_contracts, "churned_labels": churned_labels,
-        "avg_risk_pct": avg_risk_pct, "total_due": total_due,
-        "customers": ret_page_obj.object_list, "ret_page_obj": ret_page_obj,
-        "ret_per_page": ret_per_page, "filtered_count": len(filtered),
-        "search_query": query, "risk_filter": risk_filter,
+        "today": today,
+        "model_name": model_name,
+        "validation": validation,
+        "training_count": training_count,
+        "churned_count": churned_count,
+        "retained_count": retained_count,
+        "total_customers": len(rows),
+        "high_count": high,
+        "medium_count": medium,
+        "low_count": low,
+        "insufficient_count": insufficient,
+        "inactive_180": inactive_180,
+        "active_contracts": active_contracts,
+        "churned_labels": churned_labels,
+        "avg_risk_pct": avg_risk_pct,
+        "avg_risk_count": avg_risk_count,
+        "total_due": total_due,
+        "customers": ret_page_obj.object_list,
+        "ret_page_obj": ret_page_obj,
+        "ret_per_page": ret_per_page,
+        "filtered_count": len(filtered),
+        "search_query": query,
+        "risk_filter": risk_filter,
         "is_truncated": False,
         "clv": clv,
         "chart_payload": chart_payload,
+        "ret_sort": ret_sort,
     }
+
     return render(request, "churn_analysis.html", context)

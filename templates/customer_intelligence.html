@@ -15,38 +15,56 @@
 <body>
 {% include 'sidebar.html' %}
 
+
 <style>
     :root {
-        --ci-bg: #f6f8fc;
+        --ci-bg: #f4f7fc;
         --ci-surface: #ffffff;
-        --ci-surface-soft: #f8fafd;
-        --ci-border: #e5eaf4;
-        --ci-text: #1e293b;
-        --ci-text-secondary: #475569;
+        --ci-surface-soft: #f8faff;
+        --ci-border: #e2e8f0;
+        --ci-text: #172554;
+        --ci-text-secondary: #334155;
         --ci-muted: #64748b;
-        --ci-shadow-sm: 0 2px 8px rgba(148, 163, 184, 0.10);
-        --ci-shadow-md: 0 10px 26px rgba(148, 163, 184, 0.16);
+        --ci-primary: #4f46e5;
+        --ci-primary-dark: #4338ca;
+        --ci-shadow-sm: 0 3px 12px rgba(15, 23, 42, 0.05);
+        --ci-shadow-md: 0 10px 28px rgba(15, 23, 42, 0.10);
     }
 
+    /* Base styling */
     body {
         background: var(--ci-bg) !important;
         color: var(--ci-text) !important;
-        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+        font-family: 'Plus Jakarta Sans', -apple-system,
+            BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+        font-size: 14px;
+        line-height: 1.6;
     }
 
     .ci-shell {
         margin-top: 90px;
-        padding: 18px 24px 44px;
+        padding: 22px 26px 48px;
         max-width: 1640px;
         color: var(--ci-text) !important;
     }
 
-    .ci-shell h1, .ci-shell h2, .ci-shell h3, .ci-shell h4, .ci-shell h5, .ci-shell h6,
-    .ci-shell p, .ci-shell span, .ci-shell div, .ci-shell td, .ci-shell th, .ci-shell label {
+    .ci-shell h1,
+    .ci-shell h2,
+    .ci-shell h3,
+    .ci-shell h4,
+    .ci-shell h5,
+    .ci-shell h6,
+    .ci-shell p,
+    .ci-shell span,
+    .ci-shell div,
+    .ci-shell td,
+    .ci-shell th,
+    .ci-shell label {
         -webkit-text-fill-color: currentColor;
     }
 
-    .ci-shell h2, .ci-shell h3 {
+    .ci-shell h2,
+    .ci-shell h3 {
         background: none !important;
         border-bottom: none !important;
         -webkit-background-clip: border-box !important;
@@ -58,27 +76,31 @@
         color: var(--ci-muted) !important;
     }
 
-    /* Light Pastel Hero Banner */
+    /* Hero banner */
     .ci-hero {
         position: relative;
         overflow: hidden;
-        background: linear-gradient(135deg, #eef2ff 0%, #e0f2fe 52%, #ecfdf5 100%);
-        border: 1px solid #dbeafe;
+        background: linear-gradient(120deg, #e9edff 0%, #e5f4ff 55%, #e9fbf3 100%);
+        border: 1px solid #d8e3fb;
         border-radius: 20px;
-        padding: 22px 26px;
-        margin-bottom: 18px;
+        padding: 27px 30px;
+        margin-bottom: 22px;
         box-shadow: var(--ci-shadow-sm);
     }
 
     .ci-hero::before {
         content: "";
         position: absolute;
-        width: 260px;
-        height: 260px;
-        right: -60px;
-        top: -120px;
+        width: 280px;
+        height: 280px;
+        right: -65px;
+        top: -130px;
         border-radius: 50%;
-        background: radial-gradient(circle, rgba(165, 180, 252, 0.35) 0%, rgba(165, 180, 252, 0) 70%);
+        background: radial-gradient(
+            circle,
+            rgba(129, 140, 248, 0.25) 0%,
+            rgba(129, 140, 248, 0) 70%
+        );
         pointer-events: none;
     }
 
@@ -89,95 +111,111 @@
         flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
-        gap: 16px;
+        gap: 20px;
     }
 
     .ci-hero-title {
         display: flex;
         align-items: center;
-        gap: 12px;
-        margin-bottom: 6px;
+        gap: 14px;
+        margin-bottom: 8px;
     }
 
     .ci-hero-icon {
-        width: 46px;
-        height: 46px;
-        border-radius: 14px;
+        width: 52px;
+        height: 52px;
+        border-radius: 15px;
         background: #ffffff;
-        border: 1px solid #e0e7ff;
-        box-shadow: 0 4px 12px rgba(99, 102, 241, 0.14);
+        border: 1px solid #dce4ff;
+        box-shadow: 0 4px 14px rgba(79, 70, 229, 0.13);
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        font-size: 19px;
-        color: #6366f1 !important;
+        font-size: 21px;
+        color: var(--ci-primary) !important;
         flex-shrink: 0;
     }
 
     .ci-hero h1 {
-        font-size: clamp(20px, 2vw, 26px);
-        font-weight: 800;
+        font-size: clamp(23px, 2vw, 29px);
+        font-weight: 850;
         margin: 0;
-        color: #1e293b !important;
-        letter-spacing: -0.02em;
+        color: #172554 !important;
+        letter-spacing: -0.8px;
+        line-height: 1.25;
     }
 
     .ci-hero-sub {
-        margin: 0;
+        margin: 5px 0 0;
         color: #475569 !important;
         font-size: 13.5px;
+        font-weight: 500;
+        line-height: 1.6;
     }
 
     .ci-hero-badges {
         display: flex;
         flex-wrap: wrap;
-        gap: 8px;
-        margin-top: 12px;
+        gap: 9px;
+        margin-top: 14px;
     }
 
     .ci-pastel-pill {
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        padding: 5px 12px;
+        padding: 6px 12px;
         border-radius: 999px;
         font-size: 11.5px;
         font-weight: 700;
-        background: rgba(255, 255, 255, 0.88);
-        border: 1px solid #dbeafe;
+        background: rgba(255, 255, 255, 0.9);
+        border: 1px solid #dbe4f5;
         color: #334155 !important;
     }
 
+    /* Buttons */
     .ci-btn-primary {
-        background: linear-gradient(135deg, #6366f1, #818cf8);
+        min-height: 42px;
+        background: linear-gradient(135deg, #4f46e5, #6366f1);
         color: #ffffff !important;
-        border: 1px solid #6366f1;
-        border-radius: 11px;
-        padding: 8px 16px;
+        border: 1px solid #4f46e5;
+        border-radius: 10px;
+        padding: 10px 19px;
         font-size: 13px;
-        font-weight: 700;
-        text-decoration: none;
+        font-weight: 750;
+        text-decoration: none !important;
         display: inline-flex;
         align-items: center;
-        gap: 7px;
-        box-shadow: 0 6px 16px rgba(99, 102, 241, 0.24);
-        transition: all 0.18s ease;
+        justify-content: center;
+        gap: 8px;
+        white-space: nowrap;
+        box-shadow: 0 5px 14px rgba(79, 70, 229, 0.20);
+        transition: all 0.2s ease;
     }
 
     .ci-btn-primary:hover {
-        background: linear-gradient(135deg, #4f46e5, #6366f1);
+        background: linear-gradient(135deg, #4338ca, #4f46e5);
         color: #ffffff !important;
-        transform: translateY(-1px);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(79, 70, 229, 0.25);
     }
 
-    /* Pastel KPI Cards */
+    .ci-btn-primary:focus-visible {
+        outline: 3px solid #c7d2fe;
+        outline-offset: 3px;
+    }
+
+
+    /* COMPACT KPI CARDS */
+
     .ci-kpi-card {
-        border-radius: 16px;
-        padding: 17px 18px;
-        box-shadow: var(--ci-shadow-sm);
-        transition: transform 0.18s ease, box-shadow 0.18s ease;
+        border-radius: 12px;
+        padding: 10px 13px;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.045);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
         border: 1px solid var(--ci-border);
         height: 100%;
+        min-height: 82px;
     }
 
     .ci-kpi-card:hover {
@@ -185,266 +223,619 @@
         box-shadow: var(--ci-shadow-md);
     }
 
-    .ci-kpi-lavender { background: linear-gradient(160deg, #f5f3ff 0%, #ffffff 72%); border-color: #e9d5ff; }
-    .ci-kpi-sky      { background: linear-gradient(160deg, #f0f9ff 0%, #ffffff 72%); border-color: #bae6fd; }
-    .ci-kpi-mint     { background: linear-gradient(160deg, #f0fdf4 0%, #ffffff 72%); border-color: #bbf7d0; }
-    .ci-kpi-peach    { background: linear-gradient(160deg, #fffbeb 0%, #ffffff 72%); border-color: #fde68a; }
+    /* Individual KPI colors */
+
+    .ci-kpi-lavender {
+        background: linear-gradient(135deg, #f0ebff, #ffffff);
+        border-color: #d8ccff;
+    }
+
+    .ci-kpi-sky {
+        background: linear-gradient(135deg, #e8f5ff, #ffffff);
+        border-color: #b9ddfa;
+    }
+
+    .ci-kpi-mint {
+        background: linear-gradient(135deg, #e8f8ef, #ffffff);
+        border-color: #b6e5c7;
+    }
+
+    .ci-kpi-peach {
+        background: linear-gradient(135deg, #fff3e6, #ffffff);
+        border-color: #f5d2a8;
+    }
 
     .ci-kpi {
         display: flex;
-        align-items: flex-start;
+        align-items: center;
         justify-content: space-between;
-        gap: 12px;
+        gap: 8px;
     }
 
     .ci-kpi-label {
-        color: var(--ci-muted) !important;
-        font-size: 11.5px;
-        font-weight: 700;
+        color: #475569 !important;
+        font-size: 10.5px;
+        font-weight: 850;
         text-transform: uppercase;
-        letter-spacing: 0.05em;
-        margin-bottom: 8px;
+        letter-spacing: 0.035em;
+        margin-bottom: 3px;
+        line-height: 1.35;
     }
 
     .ci-kpi-value {
-        color: var(--ci-text) !important;
-        font-size: 27px;
-        font-weight: 800;
+        color: #172554 !important;
+        font-size: 23px;
+        font-weight: 850;
         line-height: 1.15;
         font-variant-numeric: tabular-nums;
-        overflow-wrap: anywhere;
     }
 
     .ci-kpi-icon {
-        width: 44px;
-        height: 44px;
+        width: 33px;
+        height: 33px;
         flex-shrink: 0;
-        border-radius: 12px;
+        border-radius: 9px;
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 18px;
-        background: #ffffff;
-        box-shadow: 0 2px 6px rgba(148, 163, 184, 0.16);
+        font-size: 14px;
+        background: rgba(255,255,255,0.9);
+        box-shadow: 0 2px 6px rgba(148,163,184,0.12);
     }
 
-    /* Pastel Cards */
+    .ci-kpi-card .ci-stat-note {
+        font-size: 10px;
+        font-weight: 600;
+        margin-top: 3px;
+        line-height: 1.35;
+    }
+
+
+
+    /* General content cards */
     .ci-card {
         background: var(--ci-surface);
         border-radius: 18px;
-        padding: 20px 22px;
+        padding: 23px 24px;
         box-shadow: var(--ci-shadow-sm);
         height: 100%;
         border: 1px solid var(--ci-border);
     }
 
+
+    /* SECTION HEADINGS */
+
     .ci-section-title {
-        color: var(--ci-text) !important;
-        font-weight: 700;
-        font-size: 16px;
-        margin-bottom: 14px;
+        color: #172554 !important;
+        font-weight: 850;
+        font-size: 18px;
+        line-height: 1.4;
+        margin-bottom: 17px;
         display: flex;
         align-items: center;
-        gap: 8px;
+        gap: 11px;
+        letter-spacing: -0.3px;
     }
+
+    .ci-section-title i {
+        font-size: 18px;
+    }
+
+    .ci-hero h1 {
+        font-weight: 850 !important;
+    }
+
+    .ci-note {
+        color: #475569 !important;
+        font-size: 13px;
+        line-height: 1.65;
+        font-weight: 500;
+    }
+
+    .ci-stat-note {
+        color: #64748b !important;
+        font-size: 11.5px;
+        font-weight: 600;
+        margin-top: 5px;
+        line-height: 1.5;
+    }
+
 
     .ci-chart {
         position: relative;
-        height: 270px;
+        height: 250px;
     }
 
+    /* Tables */
     .ci-table {
         font-size: 13px;
         vertical-align: middle;
         margin-bottom: 0;
+        border-collapse: separate;
+        border-spacing: 0;
     }
 
     .ci-table thead th {
-        background: #f8fafd !important;
-        color: var(--ci-muted) !important;
-        font-size: 11px;
-        font-weight: 700;
+        background: #f3f6fc !important;
+        color: #475569 !important;
+        font-size: 11.5px;
+        font-weight: 800;
         text-transform: uppercase;
-        letter-spacing: 0.04em;
-        border-bottom: 1px solid var(--ci-border);
-        padding: 11px 12px;
+        letter-spacing: 0.045em;
+        border-bottom: 1px solid #dfe6f1;
+        padding: 14px 14px;
         white-space: nowrap;
+        vertical-align: middle;
     }
 
     .ci-table tbody td {
-        color: var(--ci-text) !important;
-        padding: 11px 12px;
-        border-color: #f1f5f9;
+        color: #334155 !important;
+        padding: 13px 14px;
+        border-color: #edf1f7;
+        line-height: 1.55;
+        vertical-align: middle;
+    }
+
+    .ci-table tbody tr {
+        transition: background 0.15s ease;
     }
 
     .ci-table tbody tr:hover {
-        background: #f8faff;
+        background: #f5f7ff;
     }
 
+    .ci-table tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    /* Value badges */
     .ci-badge {
         display: inline-flex;
         align-items: center;
-        padding: 4px 10px;
+        justify-content: center;
+        padding: 5px 11px;
         border-radius: 999px;
         font-size: 11px;
-        font-weight: 700;
+        font-weight: 800;
         white-space: nowrap;
+        letter-spacing: 0.01em;
     }
 
-    .ci-high         { background: #ffe4e6; color: #be123c !important; }
-    .ci-medium       { background: #fef3c7; color: #b45309 !important; }
-    .ci-low          { background: #dcfce7; color: #15803d !important; }
-    .ci-unclassified { background: #f1f5f9; color: #475569 !important; }
+    .ci-high {
+        background: #ffe4e6;
+        color: #be123c !important;
+    }
+
+    .ci-medium {
+        background: #fef3c7;
+        color: #a16207 !important;
+    }
+
+    .ci-low {
+        background: #dcfce7;
+        color: #15803d !important;
+    }
+
+    .ci-unclassified {
+        background: #f1f5f9;
+        color: #475569 !important;
+    }
 
     .ci-note {
         color: var(--ci-muted) !important;
         font-size: 12.5px;
+        line-height: 1.6;
     }
 
     .ci-stat-note {
         color: var(--ci-muted) !important;
-        font-size: 11.5px;
-        margin-top: 5px;
+        font-size: 12px;
+        margin-top: 6px;
+        line-height: 1.5;
     }
 
     .ci-empty {
         text-align: center;
         color: var(--ci-muted) !important;
-        padding: 25px !important;
+        padding: 28px !important;
     }
 
-    /* Segmentation & Value Cards */
+    /* ==========================================
+    RULE-BASED SEGMENTATION - MODERN UI
+    ========================================== */
+
     .ci-segment-card {
-        background: linear-gradient(180deg, #fafcff 0%, #ffffff 100%);
-        border: 1px solid var(--ci-border);
-        border-radius: 14px;
-        padding: 16px 18px;
+        position: relative;
         height: 100%;
-        transition: transform .18s ease, box-shadow .18s ease;
+        padding: 21px 20px;
+        border: 1px solid var(--segment-border, #e2e8f0);
+        border-left: 5px solid var(--segment-color, #6366f1);
+        border-radius: 15px;
+        background: var(--segment-bg, #ffffff);
+        box-shadow: 0 3px 12px rgba(15, 23, 42, 0.045);
+        transition: all 0.25s ease;
     }
 
     .ci-segment-card:hover {
-        transform: translateY(-2px);
-        box-shadow: var(--ci-shadow-md);
-    }
-
-    .ci-segment-count {
-        background: #eef2ff;
-        color: #4338ca !important;
-        border: 1px solid #c7d2fe;
-        border-radius: 999px;
-        padding: 4px 10px;
-        font-size: 11.5px;
-        font-weight: 700;
-        white-space: nowrap;
+        transform: translateY(-4px);
+        box-shadow: 0 12px 25px rgba(15, 23, 42, 0.10);
     }
 
     .ci-segment-name {
-        color: var(--ci-text) !important;
-        font-weight: 700;
-        font-size: 15px;
+        color: var(--segment-color, #172554) !important;
+        font-size: 16px;
+        font-weight: 850;
+        line-height: 1.4;
+        letter-spacing: -0.3px;
         margin: 0;
     }
 
-    .ci-value-card {
-        border: 1px solid var(--ci-border);
-        border-radius: 14px;
-        padding: 16px 18px;
-        background: linear-gradient(180deg, #fafcff 0%, #ffffff 100%);
-        height: 100%;
+    .ci-segment-count {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 6px 11px;
+        border-radius: 999px;
+        background: var(--segment-count-bg, #eef2ff);
+        color: var(--segment-color, #4338ca) !important;
+        border: 1px solid var(--segment-border, #c7d2fe);
+        font-size: 11.5px;
+        font-weight: 850;
+        white-space: nowrap;
     }
 
-    .ci-value-count {
-        color: var(--ci-text) !important;
-        font-size: 26px;
+    .ci-segment-card .ci-note {
+        color: #475569 !important;
+        font-size: 12.5px;
+        font-weight: 500;
+        line-height: 1.65;
+    }
+
+    .ci-segment-card .border-top {
+        border-color: var(--segment-border, #e2e8f0) !important;
+    }
+
+    .ci-segment-card .small.fw-semibold {
+        color: var(--segment-color, #334155) !important;
+        font-size: 11px;
+        font-weight: 850 !important;
+        letter-spacing: 0.045em;
+        text-transform: uppercase;
+    }
+
+    .ci-clickable-segment {
+        cursor: pointer;
+    }
+
+    .ci-clickable-segment:hover,
+    .ci-clickable-segment:focus-visible {
+        border-color: var(--segment-color, #6366f1);
+        outline: none;
+    }
+
+    .ci-clickable-segment:focus-visible {
+        box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+    }
+
+    .ci-clickable-segment .text-end {
+        color: var(--segment-color, #6366f1) !important;
+        font-size: 11px !important;
         font-weight: 800;
-        margin: 8px 0 3px;
     }
 
-    .ci-progress {
-        height: 8px;
-        background: #e2e8f0;
-        border-radius: 999px;
-        overflow: hidden;
-        margin-top: 12px;
+    /* Individual Rule-Based Segment Themes */
+
+    .segment-active {
+        --segment-color: #047857;
+        --segment-bg: #f0fdf8;
+        --segment-count-bg: #d1fae5;
+        --segment-border: #a7f3d0;
     }
 
-    .ci-progress-bar {
-        height: 100%;
-        background: linear-gradient(90deg, #818cf8, #7dd3fc);
-        border-radius: 999px;
+    .segment-unengaged {
+        --segment-color: #64748b;
+        --segment-bg: #f8fafc;
+        --segment-count-bg: #e2e8f0;
+        --segment-border: #cbd5e1;
     }
 
-    /* Cluster Profiles */
+    .segment-prospect {
+        --segment-color: #2563eb;
+        --segment-bg: #eff6ff;
+        --segment-count-bg: #dbeafe;
+        --segment-border: #bfdbfe;
+    }
+
+    .segment-high-value {
+        --segment-color: #b45309;
+        --segment-bg: #fffbeb;
+        --segment-count-bg: #fef3c7;
+        --segment-border: #fde68a;
+    }
+
+    .segment-low-value {
+        --segment-color: #7c3aed;
+        --segment-bg: #f5f3ff;
+        --segment-count-bg: #ede9fe;
+        --segment-border: #ddd6fe;
+    }
+
+    .segment-at-risk {
+        --segment-color: #dc2626;
+        --segment-bg: #fef2f2;
+        --segment-count-bg: #fee2e2;
+        --segment-border: #fecaca;
+    }
+
+/* RFM CUSTOMER VALUE CARDS */
+
+.ci-value-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    padding: 15px 17px;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ci-value-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--ci-shadow-md);
+}
+
+/* High Value - Purple */
+
+.ci-value-high {
+    background: linear-gradient(145deg, #f3eaff, #ffffff);
+    border-color: #d8bdfc;
+}
+
+.ci-value-high .ci-value-count {
+    color: #7e22ce !important;
+}
+
+/* Medium Value - Amber */
+
+.ci-value-medium {
+    background: linear-gradient(145deg, #fff5df, #ffffff);
+    border-color: #f5d68c;
+}
+
+.ci-value-medium .ci-value-count {
+    color: #b45309 !important;
+}
+
+/* Low Value - Blue */
+
+.ci-value-low {
+    background: linear-gradient(145deg, #e8f4ff, #ffffff);
+    border-color: #b9dcfa;
+}
+
+.ci-value-low .ci-value-count {
+    color: #0369a1 !important;
+}
+
+.ci-value-count {
+    font-size: 27px;
+    font-weight: 850;
+    margin: 10px 0 3px;
+    line-height: 1.2;
+}
+
+.ci-value-card strong {
+    font-size: 14px;
+    font-weight: 850;
+    color: #1e293b !important;
+}
+
+.ci-progress {
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.ci-value-high .ci-progress-bar {
+    background: linear-gradient(90deg, #9333ea, #c084fc);
+}
+
+.ci-value-medium .ci-progress-bar {
+    background: linear-gradient(90deg, #d97706, #fbbf24);
+}
+
+.ci-value-low .ci-progress-bar {
+    background: linear-gradient(90deg, #0284c7, #38bdf8);
+}
+
+    /* K-Means cluster cards */
     .ci-cluster-card {
         border: 1px solid var(--ci-border);
-        border-radius: 14px;
-        padding: 16px 18px;
+        border-radius: 15px;
+        padding: 19px 20px;
         height: 100%;
-        background: linear-gradient(180deg, #fafcff 0%, #ffffff 100%);
+        background: linear-gradient(180deg, #f8faff 0%, #ffffff 100%);
     }
+
     .ci-clickable-cluster {
-    	cursor: pointer;
-    	transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
-}
+        cursor: pointer;
+        transition: transform 0.2s ease,
+            box-shadow 0.2s ease,
+            border-color 0.2s ease;
+    }
 
     .ci-clickable-cluster:hover,
     .ci-clickable-cluster:focus {
-    	transform: translateY(-2px);
-    	box-shadow: var(--ci-shadow-md);
-    	border-color: #a5b4fc;
-    	outline: 2px solid #c7d2fe;
-    	outline-offset: 2px;
-}
+        transform: translateY(-3px);
+        box-shadow: var(--ci-shadow-md);
+        border-color: #a5b4fc;
+        outline: 2px solid #c7d2fe;
+        outline-offset: 2px;
+    }
 
     .ci-cluster-number {
         color: #4f46e5 !important;
-        font-size: 20px;
-        font-weight: 800;
+        font-size: 22px;
+        font-weight: 850;
     }
 
     .ci-cluster-metric {
-        padding: 8px 0;
-        border-bottom: 1px solid #f1f5f9;
+        padding: 10px 0;
+        border-bottom: 1px solid #edf1f7;
         display: flex;
         justify-content: space-between;
-        gap: 10px;
+        align-items: flex-start;
+        gap: 12px;
         font-size: 13px;
+        line-height: 1.5;
     }
 
-    .ci-cluster-metric:last-child { border-bottom: none; }
-    .ci-cluster-metric span:first-child { color: var(--ci-muted) !important; }
-    .ci-cluster-metric strong { color: var(--ci-text) !important; text-align: right; }
+    .ci-cluster-metric:last-child {
+        border-bottom: none;
+    }
 
+    .ci-cluster-metric span:first-child {
+        color: var(--ci-muted) !important;
+    }
+
+    .ci-cluster-metric strong {
+        color: var(--ci-text) !important;
+        text-align: right;
+        font-weight: 750;
+    }
+
+    /* Directory filter labels */
     .ci-filter-label {
         font-size: 12px;
-        color: var(--ci-muted) !important;
-        font-weight: 700;
-        margin-bottom: 5px;
+        color: #475569 !important;
+        font-weight: 750;
+        margin-bottom: 7px;
+        display: block;
     }
 
     .ci-directory-count {
         color: var(--ci-muted) !important;
         font-size: 13px;
+        font-weight: 600;
     }
 
     .ci-action-cell {
         min-width: 230px;
         max-width: 350px;
         white-space: normal;
+        line-height: 1.55;
     }
 
-    @media (max-width: 768px) {
-        .ci-shell { padding: 12px 12px 32px; margin-top: 82px; }
-        .ci-kpi-value { font-size: 23px; }
-        .ci-chart { height: 235px; }
+    /* Filter inputs */
+    .ci-shell input,
+    .ci-shell select {
+        min-height: 40px;
+        border: 1px solid #dbe3ef;
+        border-radius: 9px;
+        color: #334155;
+        font-size: 13px;
+        font-weight: 500;
+        background-color: #ffffff;
+        box-shadow: none;
+        transition: border-color 0.18s ease, box-shadow 0.18s ease;
     }
 
-    /* Individual RFM table formatting */
+    .ci-shell input:focus,
+    .ci-shell select:focus {
+        border-color: #818cf8;
+        box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+        outline: none;
+    }
+
+    .ci-shell input::placeholder {
+        color: #94a3b8;
+    }
+
+/* ALGORITHM NAVIGATION - OVAL BUTTONS */
+
+.ci-algorithm-nav {
+    display: flex !important;
+    flex-direction: row;
+    justify-content: flex-start !important;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    width: 100%;
+    margin: 0 0 24px;
+    padding: 8px 0;
+    background: transparent;
+    border: none;
+}
+
+.ci-algorithm-tab {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 155px;
+    min-height: 48px;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 10px 22px;
+    text-align: center;
+    border: 1px solid #dedcf0;
+    border-radius: 50px;
+    background: #ffffff;
+    color: #475569;
+    box-shadow: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ci-algorithm-tab:hover {
+    background: #f3f1ff;
+    border-color: #aaa5df;
+    transform: translateY(-2px);
+}
+
+.ci-algorithm-tab.active {
+    background: #eae8ff;
+    border: 1.5px solid #7772b5;
+    color: #373b70;
+    box-shadow: 0 3px 10px rgba(80, 75, 150, 0.10);
+}
+
+.ci-algorithm-tab .ci-tab-icon {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    background: #f1f0fb;
+}
+
+.ci-algorithm-tab strong {
+    font-size: 12px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.ci-algorithm-tab small {
+    display: none;
+}
+
+.ci-algorithm-tab.active .ci-tab-icon {
+    background: rgba(255,255,255,0.8);
+}
+
+.ci-algorithm-panel[hidden] {
+    display: none !important;
+}
+
+    /* RFM insights table */
     .rfm-table-wrapper {
         width: 100%;
         overflow-x: auto;
-        border-radius: 8px;
+        border-radius: 10px;
     }
 
     .rfm-insights-table {
@@ -456,11 +847,12 @@
     }
 
     .rfm-insights-table th {
-        padding: 14px 16px !important;
+        padding: 15px 16px !important;
         vertical-align: middle;
         white-space: normal;
         line-height: 1.5;
-        font-size: 13px;
+        font-size: 12px;
+        font-weight: 800;
     }
 
     .rfm-insights-table td {
@@ -510,8 +902,8 @@
     }
 
     .rfm-insights-table .rfm-score {
-        font-weight: 700;
-        color: #6d28d9;
+        font-weight: 800;
+        color: #6d28d9 !important;
         white-space: nowrap;
     }
 
@@ -520,8 +912,1214 @@
         overflow-wrap: anywhere;
     }
 
-    
+
+    /* RFM INSIGHTS TABLE IMPROVEMENTS */
+
+    .rfm-insights-table thead th {
+        background: #e9eaff !important;
+        color: #312e81 !important;
+        font-size: 12px;
+        font-weight: 850 !important;
+        border-bottom: 2px solid #c7d2fe;
+        padding: 13px 15px !important;
+    }
+
+    .rfm-insights-table tbody td {
+        color: #334155 !important;
+        font-size: 13px;
+        font-weight: 500;
+        padding: 14px 15px !important;
+    }
+
+    .rfm-insights-table tbody tr:hover {
+        background: #f5f3ff !important;
+    }
+
+    .rfm-insights-table tbody td strong {
+        color: #172554 !important;
+        font-weight: 800;
+    }
+
+    .rfm-insights-table .rfm-score {
+        color: #7e22ce !important;
+        font-size: 13.5px;
+        font-weight: 850 !important;
+    }
+
+    .rfm-insights-table .ci-badge {
+        font-size: 11px;
+        font-weight: 850;
+        padding: 6px 11px;
+    }
+
+    .rfm-insights-table select,
+    .rfm-insights-table input {
+        margin-top: 7px;
+        font-size: 11px !important;
+        font-weight: 600 !important;
+    }
+
+    .ci-algorithm-tab:first-child .ci-tab-icon {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.ci-algorithm-tab:nth-child(2) .ci-tab-icon {
+    background: #e0f2fe;
+    color: #0284c7;
+}
+
+.ci-algorithm-tab:nth-child(3) .ci-tab-icon {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+    /* Responsive layout */
+    @media (max-width: 992px) {
+        .ci-shell {
+            padding-left: 18px;
+            padding-right: 18px;
+        }
+
+        .ci-algorithm-nav {
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+.ci-algorithm-tab {
+    width: auto !important;
+    min-width: 145px;
+    min-height: 46px;
+    padding: 9px 18px;
+}
+
+.ci-algorithm-tab .ci-tab-icon {
+    width: 26px;
+    height: 26px;
+    flex-basis: 26px;
+}
+
+        .ci-kpi-card {
+            padding: 10px 12px;
+            min-height: 82px;
+        }
+
+        .ci-kpi-value {
+            font-size: 22px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .ci-shell {
+            padding: 13px 12px 32px;
+            margin-top: 82px;
+        }
+
+        .ci-hero {
+            padding: 21px 18px;
+        }
+
+        .ci-hero h1 {
+            font-size: 23px;
+        }
+
+        .ci-kpi-card {
+            padding: 9px 11px;
+            min-height: 78px;
+        }
+
+        .ci-kpi-value {
+            font-size: 21px;
+        }
+
+        .ci-kpi-icon {
+            width: 31px;
+            height: 31px;
+            font-size: 13px;
+        }
+
+        .ci-card {
+            padding: 18px 16px;
+        }
+
+        .ci-chart {
+            height: 235px;
+        }
+
+        .ci-algorithm-nav {
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            gap: 10px;
+        }
+
+.ci-algorithm-tab {
+    width: auto !important;
+    min-width: 0;
+    min-height: 44px;
+    padding: 9px 15px;
+}
+
+.ci-algorithm-tab .ci-tab-icon {
+    width: 24px;
+    height: 24px;
+    flex-basis: 24px;
+}
+
+.ci-algorithm-tab strong {
+    font-size: 11px;
+}
+    }
+
+@media (max-width: 480px) {
+    .ci-hero-content {
+        align-items: flex-start;
+    }
+
+    .ci-hero-title {
+        align-items: flex-start;
+    }
+
+    .ci-btn-primary {
+        width: 100%;
+    }
+
+    .ci-kpi-card {
+        padding: 9px 10px;
+        min-height: 75px;
+    }
+
+    .ci-kpi-value {
+        font-size: 20px;
+    }
+
+    .ci-kpi-label {
+        font-size: 10px;
+    }
+
+    .ci-algorithm-tab strong {
+        font-size: 10px;
+    }
+}
+
+/* COMPACT RFM VALUE KPI CARDS */
+
+.ci-value-card {
+    padding: 9px 12px !important;
+    min-height: 82px !important;
+    height: 100%;
+    border-radius: 12px !important;
+    border: 1px solid rgba(100, 100, 150, 0.12) !important;
+    box-shadow: 0 2px 8px rgba(40, 45, 80, 0.045) !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ci-value-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(40, 45, 80, 0.08) !important;
+}
+
+/* Value heading */
+.ci-value-card strong {
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    color: #1e293b !important;
+}
+
+/* Customer count */
+.ci-value-count {
+    font-size: 21px !important;
+    font-weight: 850 !important;
+    line-height: 1.15 !important;
+    margin: 3px 0 0 !important;
+}
+
+/* Customers label */
+.ci-value-card .ci-note {
+    font-size: 10px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+}
+
+/* Progress bar background */
+.ci-progress {
+    width: 100%;
+    height: 6px !important;
+    background: #e2e8f0 !important;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 6px !important;
+    flex-shrink: 0;
+}
+
+/* Actual progress bar */
+.ci-progress-bar {
+    display: block;
+    height: 100% !important;
+    border-radius: 999px;
+    transition: width 0.5s ease;
+}
+
+/* High Value - Purple */
+.ci-value-high .ci-progress-bar {
+    background: linear-gradient(90deg, #9333ea, #c084fc);
+}
+
+/* Medium Value - Amber */
+.ci-value-medium .ci-progress-bar {
+    background: linear-gradient(90deg, #d97706, #fbbf24);
+}
+
+/* Low Value - Blue */
+.ci-value-low .ci-progress-bar {
+    background: linear-gradient(90deg, #0284c7, #38bdf8);
+}
+
+/* Percentage note */
+.ci-value-card .ci-stat-note {
+    font-size: 9px !important;
+    font-weight: 600 !important;
+    margin-top: 3px !important;
+    line-height: 1.2 !important;
+}
+
+@media (max-width: 768px) {
+    .ci-value-card {
+        min-height: 78px !important;
+        padding: 8px 10px !important;
+    }
+
+    .ci-value-count {
+        font-size: 19px !important;
+    }
+}
+
+/* =====================================
+   RFM INSIGHTS TABLE - CLEAN GRID
+===================================== */
+
+.rfm-insights-table {
+    width: 100%;
+    border: 1px solid #dfe4f0 !important;
+    border-collapse: separate !important;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header cells */
+.rfm-insights-table thead th {
+    background: #eef0ff !important;
+    color: #312e81 !important;
+    border-right: 1px solid #d9def0 !important;
+    border-bottom: 2px solid #c7d2fe !important;
+    padding: 13px 12px;
+    white-space: nowrap;
+}
+
+/* Body cells */
+.rfm-insights-table tbody td {
+    border-right: 1px solid #e2e8f0 !important;
+    border-bottom: 1px solid #e8edf5 !important;
+    padding: 12px;
+    vertical-align: middle;
+}
+
+/* Remove right border from last column */
+.rfm-insights-table th:last-child,
+.rfm-insights-table td:last-child {
+    border-right: none !important;
+}
+
+/* Remove bottom border from last row */
+.rfm-insights-table tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+/* Alternate row background */
+.rfm-insights-table tbody tr:nth-child(even) {
+    background-color: #fafbff;
+}
+
+/* Hover effect */
+.rfm-insights-table tbody tr:hover {
+    background-color: #f0f3ff !important;
+}
+
+
+/* ==========================================
+   CUSTOMER INTELLIGENCE DIRECTORY
+========================================== */
+
+.ci-directory-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #dfe4f0;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.ci-directory-table {
+    width: 100%;
+    min-width: 1650px;
+    margin-bottom: 0 !important;
+    border-collapse: separate !important;
+    border-spacing: 0;
+    font-size: 12.5px;
+}
+
+/* Header styling */
+.ci-directory-table thead th {
+    background: #eef0ff !important;
+    color: #312e81 !important;
+    font-size: 11.5px;
+    font-weight: 850 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+    vertical-align: top;
+    white-space: normal;
+    line-height: 1.5;
+    padding: 13px 11px !important;
+    border-right: 1px solid #d9def0 !important;
+    border-bottom: 2px solid #c7d2fe !important;
+    min-width: 135px;
+}
+
+/* Individual column widths */
+.ci-directory-table th:nth-child(1) {
+    min-width: 130px;
+}
+
+.ci-directory-table th:nth-child(2) {
+    min-width: 190px;
+}
+
+.ci-directory-table th:nth-child(6) {
+    min-width: 175px;
+}
+
+.ci-directory-table th:nth-child(7),
+.ci-directory-table th:nth-child(8) {
+    min-width: 155px;
+}
+
+.ci-directory-table th:nth-child(9) {
+    min-width: 180px;
+}
+
+.ci-directory-table th:nth-child(10) {
+    min-width: 290px;
+}
+
+/* Header filter controls */
+.ci-directory-table thead select,
+.ci-directory-table thead input {
+    display: block;
+    width: 100%;
+    min-width: 105px;
+    min-height: 32px !important;
+    margin-top: 8px;
+    padding: 5px 7px;
+    border: 1px solid #d5dbea !important;
+    border-radius: 7px !important;
+    background-color: #ffffff;
+    color: #475569;
+    font-size: 10.5px !important;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+/* Body cells */
+.ci-directory-table tbody td {
+    color: #334155 !important;
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.55;
+    padding: 13px 12px !important;
+    vertical-align: middle;
+    border-right: 1px solid #e2e8f0 !important;
+    border-bottom: 1px solid #e8edf5 !important;
+}
+
+/* Remove right border from final column */
+.ci-directory-table th:last-child,
+.ci-directory-table td:last-child {
+    border-right: none !important;
+}
+
+/* Customer ID */
+.ci-directory-table .dir-customer-id {
+    color: #4338ca !important;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+/* Customer name */
+.ci-directory-table .dir-customer-name {
+    color: #172554 !important;
+    font-weight: 750;
+    min-width: 190px;
+}
+
+/* Monetary value */
+.ci-directory-table .dir-monetary-value {
+    color: #166534 !important;
+    font-weight: 750;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Recommended next step */
+.ci-directory-table .ci-action-cell {
+    min-width: 290px;
+    max-width: 360px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+.ci-directory-table .dir-recommended-action {
+    color: #334155 !important;
+    font-weight: 600;
+}
+
+/* Alternating rows */
+.ci-directory-table tbody tr:nth-child(even) {
+    background-color: #fafbff;
+}
+
+/* Hover */
+.ci-directory-table tbody tr:hover {
+    background-color: #f0f3ff !important;
+}
+
+/* Slightly stronger badges in directory */
+.ci-directory-table .ci-badge {
+    font-size: 10.5px;
+    font-weight: 800;
+    padding: 6px 10px;
+}
+
+/* Better focus for column filters */
+.ci-directory-table thead input:focus,
+.ci-directory-table thead select:focus {
+    border-color: #818cf8 !important;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.12) !important;
+    outline: none;
+}
+
+/* Keep the table's last row clean */
+.ci-directory-table tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+
+/* ==========================================
+   CUSTOMER INTELLIGENCE DIRECTORY - UNIQUE THEME
+========================================== */
+
+#customerDirectoryTable {
+    border: 1px solid #c7c9e8;
+    border-radius: 12px;
+    overflow: hidden;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #f8f8ff;
+}
+
+/* Header */
+#customerDirectoryTable thead th {
+    background-color: #373b70 !important;
+    color: #ffffff !important;
+    border-bottom: 2px solid #292d5b;
+    border-right: 1px solid rgba(255,255,255,0.15);
+    padding: 14px 12px;
+    vertical-align: middle;
+}
+
+/* Filter dropdowns */
+#customerDirectoryTable thead select {
+    background-color: #ffffff;
+    color: #373b70;
+    border: 1px solid #c7c9e8;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+/* Search inputs, if present */
+#customerDirectoryTable thead input {
+    background-color: #ffffff;
+    color: #373b70;
+    border: 1px solid #c7c9e8;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+/* Body */
+#customerDirectoryTable tbody td {
+    background-color: #f8f8ff;
+    color: #343653;
+    border-bottom: 1px solid #e1e2f2;
+    padding: 12px;
+    vertical-align: middle;
+}
+
+/* Alternating rows */
+#customerDirectoryTable tbody tr:nth-child(even) td {
+    background-color: #eeeeFA;
+}
+
+/* Hover effect */
+#customerDirectoryTable tbody tr:hover td {
+    background-color: #dedff7 !important;
+    transition: background-color 0.2s ease;
+}
+
+/* Directory table borders */
+#customerDirectoryTable th,
+#customerDirectoryTable td {
+    border-right: 1px solid #e0e1f0;
+}
+
+/* Customer name emphasis */
+#customerDirectoryTable tbody td:nth-child(2) {
+    font-weight: 600;
+    color: #373b70;
+}
+
+/* Recommended Next Step */
+#customerDirectoryTable tbody td:last-child {
+    color: #44466d;
+    min-width: 290px;
+}
+
+/* Directory pagination */
+.ci-pager[data-table="customerDirectoryTable"] {
+    background-color: #f1f1fc;
+    border: 1px solid #d9daf0;
+    border-radius: 8px;
+    padding: 12px !important;
+    margin-top: 12px;
+}
+
+.ci-directory-section .ci-directory-heading {
+    font-size: 28px;
+    font-weight: 800;
+    color: #34315f;
+    margin-bottom: 18px;
+}
+
+.ci-directory-section .ci-directory-heading i {
+    color: #7772b5 !important;
+    margin-right: 10px;
+}
+
+
+/* RFM explanation inside chart card */
+
+.rfm-quick-explanation {
+    background: #f7f6ff;
+    border: 1px solid #e2def5;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.rfm-explanation-title {
+    color: #373b70;
+    font-size: 17px;
+    font-weight: 750;
+    margin-bottom: 10px;
+}
+
+.rfm-explanation-title i {
+    color: #d97706;
+    margin-right: 7px;
+}
+
+.rfm-explanation-intro {
+    color: #73748a;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.rfm-factor {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 13px;
+}
+
+.rfm-factor-letter {
+    min-width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8e7fa;
+    color: #49457e;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.rfm-factor strong {
+    display: block;
+    color: #373b70;
+    font-size: 13px;
+}
+
+.rfm-factor small {
+    display: block;
+    color: #77758a;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 3px;
+}
+
+.rfm-quick-note {
+    background: #eeedfa;
+    border-radius: 8px;
+    padding: 11px;
+    color: #49466f;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* Rule-Based Segmentation Explanation */
+
+.rule-quick-explanation {
+    background: #f7f6ff;
+    border: 1px solid #e2def5;
+    border-radius: 12px;
+    padding: 12px 15px;
+    display: inline-block;
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.rule-explanation-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 10px;
+    border: 1px solid #dedcf0;
+    border-radius: 6px;
+    color: #373b70;
+    font-size: 15px;
+    font-weight: 750;
+    margin-bottom: 9px;
+}
+
+.rule-explanation-title i {
+    color: #6366f1;
+}
+
+.rule-explanation-text {
+    color: #49466f;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+@media (max-width: 991px) {
+    .rfm-quick-explanation {
+        margin-top: 5px;
+    }
+}
+
+.rfm-insights-heading {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+/* COMPACT RFM EXPLANATION */
+
+.rfm-quick-explanation {
+    padding: 12px 15px;
+}
+
+.rfm-explanation-title {
+    font-size: 15px;
+    margin-bottom: 7px;
+    gap: 7px;
+}
+
+.rfm-explanation-intro {
+    font-size: 11px;
+    line-height: 1.45;
+    margin-bottom: 9px;
+}
+
+.rfm-factor {
+    gap: 9px;
+    margin-bottom: 7px;
+}
+
+.rfm-factor-letter {
+    width: 27px;
+    height: 27px;
+    min-width: 27px;
+    font-size: 13px;
+}
+
+.rfm-factor strong {
+    font-size: 11px;
+}
+
+.rfm-factor p {
+    font-size: 10px;
+    line-height: 1.4;
+    margin-bottom: 0;
+}
+
+.rfm-quick-note {
+    font-size: 10px;
+    line-height: 1.4;
+    padding: 7px 9px;
+    margin-top: 7px;
+}
+.rfm-explanation-title {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 10px;
+    border: 1px solid #dedcf0;
+    border-radius: 6px;
+}
+
+.rfm-quick-explanation {
+    display: inline-block !important;
+    width: fit-content !important;
+    max-width: 100%;
+    padding: 12px 15px;
+    box-sizing: border-box;
+}
+
+/* Compact RFM table - match Customer Invoice Directory */
+.rfm-insights-table thead th {
+    font-size: 12px !important;
+    padding: 9px 10px !important;
+    line-height: 1.3 !important;
+}
+
+.rfm-insights-table tbody td {
+    font-size: 12px !important;
+    padding: 9px 10px !important;
+    line-height: 1.4 !important;
+}
+
+.rfm-insights-table .rfm-score {
+    font-size: 12px !important;
+}
+
+.rfm-insights-table .ci-badge {
+    font-size: 11px !important;
+    padding: 4px 7px !important;
+}
+
+.rfm-insights-table select,
+.rfm-insights-table input {
+    font-size: 11px !important;
+}
+
+/* ==========================================
+   RULE-BASED SEGMENTATION - MODERN UI
+========================================== */
+
+.ci-segment-card {
+    position: relative;
+    height: 100%;
+    padding: 21px 20px;
+    border: 1px solid var(--segment-border, #e2e8f0);
+    border-left: 5px solid var(--segment-color, #6366f1);
+    border-radius: 15px;
+    background: var(--segment-bg, #ffffff);
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.045);
+    transition: all 0.25s ease;
+}
+
+.ci-segment-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(15, 23, 42, 0.10);
+}
+
+.ci-segment-name {
+    color: var(--segment-color, #172554) !important;
+    font-size: 16px;
+    font-weight: 850;
+    line-height: 1.4;
+    letter-spacing: -0.3px;
+    margin: 0;
+}
+
+.ci-segment-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 11px;
+    border-radius: 999px;
+    background: var(--segment-count-bg, #eef2ff);
+    color: var(--segment-color, #4338ca) !important;
+    border: 1px solid var(--segment-border, #c7d2fe);
+    font-size: 11.5px;
+    font-weight: 850;
+    white-space: nowrap;
+}
+
+.ci-segment-card .ci-note {
+    color: #475569 !important;
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.65;
+}
+
+.ci-segment-card .border-top {
+    border-color: var(--segment-border, #e2e8f0) !important;
+}
+
+.ci-segment-card .small.fw-semibold {
+    color: var(--segment-color, #334155) !important;
+    font-size: 11px;
+    font-weight: 850 !important;
+    letter-spacing: 0.045em;
+    text-transform: uppercase;
+}
+
+.ci-clickable-segment {
+    cursor: pointer;
+}
+
+.ci-clickable-segment:hover,
+.ci-clickable-segment:focus-visible {
+    border-color: var(--segment-color, #6366f1);
+    outline: none;
+}
+
+.ci-clickable-segment:focus-visible {
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+}
+
+.ci-clickable-segment .text-end {
+    color: var(--segment-color, #6366f1) !important;
+    font-size: 11px !important;
+    font-weight: 800;
+}
+
+/* Individual Segment Colours */
+
+.segment-active {
+    --segment-color: #047857;
+    --segment-bg: #f0fdf8;
+    --segment-count-bg: #d1fae5;
+    --segment-border: #a7f3d0;
+}
+
+.segment-unengaged {
+    --segment-color: #64748b;
+    --segment-bg: #f8fafc;
+    --segment-count-bg: #e2e8f0;
+    --segment-border: #cbd5e1;
+}
+
+.segment-prospect {
+    --segment-color: #2563eb;
+    --segment-bg: #eff6ff;
+    --segment-count-bg: #dbeafe;
+    --segment-border: #bfdbfe;
+}
+
+.segment-high-value {
+    --segment-color: #b45309;
+    --segment-bg: #fffbeb;
+    --segment-count-bg: #fef3c7;
+    --segment-border: #fde68a;
+}
+
+.segment-low-value {
+    --segment-color: #7c3aed;
+    --segment-bg: #f5f3ff;
+    --segment-count-bg: #ede9fe;
+    --segment-border: #ddd6fe;
+}
+
+.segment-at-risk {
+    --segment-color: #dc2626;
+    --segment-bg: #fef2f2;
+    --segment-count-bg: #fee2e2;
+    --segment-border: #fecaca;
+}
+
+/* ==========================================
+   K-MEANS CLUSTERING - IMPROVED UI
+========================================== */
+
+/* Summary cards */
+
+.kmeans-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    height: 100%;
+    min-height: 88px;
+    padding: 15px 17px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.045);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kmeans-summary-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--ci-shadow-md);
+}
+
+.kmeans-summary-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    font-size: 17px;
+}
+
+.kmeans-summary-card:nth-child(1) .kmeans-summary-icon {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.kmeans-summary-card:nth-child(2) .kmeans-summary-icon {
+    background: #e0f2fe;
+    color: #0284c7;
+}
+
+.kmeans-summary-card:nth-child(3) .kmeans-summary-icon {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.kmeans-summary-label {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 750;
+    text-transform: uppercase;
+    letter-spacing: 0.035em;
+    margin-bottom: 3px;
+}
+
+.kmeans-summary-value {
+    color: #172554;
+    font-size: 20px;
+    font-weight: 850;
+    line-height: 1.3;
+}
+
+/* Chart and explanation layout */
+
+.kmeans-chart-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.kmeans-chart-box {
+    flex: 1 1 60%;
+    min-width: 0;
+    padding: 18px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.kmeans-chart-box .ci-chart {
+    height: 260px;
+}
+
+.kmeans-explanation {
+    padding: 19px;
+    background: linear-gradient(145deg, #f3f1ff, #f8fbff);
+    border: 1px solid #dedcf0;
+    border-radius: 14px;
+    height: 100%;
+}
+
+.kmeans-explanation-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #373b70;
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.kmeans-explanation-title i {
+    color: #6366f1;
+}
+
+.kmeans-explanation p {
+    color: #49466f;
+    font-size: 12.5px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* Features used */
+
+.kmeans-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 12px;
+}
+
+.kmeans-feature-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 11px;
+    background: #f1f5ff;
+    border: 1px solid #dce3f5;
+    border-radius: 8px;
+    color: #373b70;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Business cluster profile cards */
+
+.kmeans-profile-card {
+    height: 100%;
+    padding: 19px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #818cf8;
+    border-radius: 13px;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kmeans-profile-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--ci-shadow-md);
+}
+
+.kmeans-profile-card[data-cluster-filter="0"] {
+    border-left-color: #6366f1;
+}
+
+.kmeans-profile-card[data-cluster-filter="1"] {
+    border-left-color: #94a3b8;
+}
+
+.kmeans-profile-card[data-cluster-filter="2"] {
+    border-left-color: #0d9488;
+}
+
+.kmeans-profile-card[data-cluster-filter="3"] {
+    border-left-color: #2563eb;
+}
+
+.kmeans-profile-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 13px;
+}
+
+.kmeans-profile-name {
+    color: #172554;
+    font-size: 14px;
+    font-weight: 850;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.kmeans-profile-id {
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 700;
+    margin-top: 3px;
+}
+
+.kmeans-profile-count {
+    flex-shrink: 0;
+    padding: 6px 10px;
+    background: #eef2ff;
+    border: 1px solid #dce3ff;
+    border-radius: 8px;
+    color: #4338ca;
+    font-size: 12px;
+    font-weight: 850;
+}
+
+.kmeans-profile-description {
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.65;
+    margin-bottom: 14px;
+}
+
+.kmeans-profile-action {
+    padding: 11px 12px;
+    background: #f8faff;
+    border: 1px solid #e5eaf5;
+    border-radius: 9px;
+    color: #334155;
+    font-size: 11.5px;
+    line-height: 1.6;
+}
+
+.kmeans-profile-action strong {
+    display: block;
+    color: #373b70;
+    font-size: 10px;
+    font-weight: 850;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+}
+
+.kmeans-profile-hint {
+    margin-top: 12px;
+    color: #6366f1;
+    font-size: 10.5px;
+    font-weight: 750;
+}
+
+/* Responsive layout */
+
+@media (max-width: 767px) {
+    .kmeans-chart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .kmeans-chart-box .ci-chart {
+        height: 230px;
+    }
+
+    .kmeans-summary-card {
+        min-height: 78px;
+    }
+}
+
+
+
 </style>
+
 
 <div class="container-fluid ci-shell">
     <!-- Light Pastel Hero Header -->
@@ -535,20 +2133,6 @@
                 <p class="ci-hero-sub">
                     Customer analytics, RFM &amp; rule-based segmentation, K-Means clustering, and actionable CRM insights.
                 </p>
-                <div class="ci-hero-badges">
-                    <span class="ci-pastel-pill">
-                        <i class="fa-solid fa-users text-primary"></i>
-                        {{ total_customers|default:"0" }} Customers
-                    </span>
-                    <span class="ci-pastel-pill">
-                        <i class="fa-solid fa-star text-warning"></i>
-                        RFM Evaluated: {{ rfm_customer_count|default:"0" }}
-                    </span>
-                    <span class="ci-pastel-pill">
-                        <i class="fa-solid fa-diagram-project text-success"></i>
-                        Clusters (K): {{ best_k|default:"—" }}
-                    </span>
-                </div>
             </div>
             <div>
                 <a href="{% url 'customer_intelligence' %}" class="ci-btn-primary">
@@ -562,7 +2146,7 @@
 <div class="row g-3 mb-4">
 
     <!-- Total Customers -->
-    <div class="col-xl-3 col-md-6">
+    <div class="col-xl-4 col-md-6">
         <div class="ci-kpi-card ci-kpi-lavender">
             <div class="ci-kpi">
                 <div>
@@ -576,46 +2160,13 @@
         </div>
     </div>
 
-    <!-- Customers with Leads -->
-    <div class="col-xl-3 col-md-6">
-        <div class="ci-kpi-card ci-kpi-sky">
-            <div class="ci-kpi">
-                <div>
-                    <div class="ci-kpi-label">Customers with Leads</div>
-                    <div class="ci-kpi-value">{{ customers_with_leads|default:"—" }}</div>
-                </div>
-                <div class="ci-kpi-icon" style="color:#0284c7;">
-                    <i class="fas fa-user-tie"></i>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Customers with Recorded Business Activity -->
-    <div class="col-xl-3 col-md-6">
-        <div class="ci-kpi-card ci-kpi-mint">
-            <div class="ci-kpi">
-                <div>
-                    <div class="ci-kpi-label">Customers with Recorded Business Activity</div>
-                    <div class="ci-kpi-value">{{ customers_with_business_activity|default:"—" }}</div>
-                    <div class="ci-stat-note">
-                        Invoices, payments, completed services or AMC contracts
-                    </div>
-                </div>
-                <div class="ci-kpi-icon" style="color:#16a34a;">
-                    <i class="fas fa-chart-line"></i>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- RFM Evaluated -->
-    <div class="col-xl-3 col-md-6">
+    <div class="col-xl-4 col-md-6">
         <div class="ci-kpi-card ci-kpi-peach">
             <div class="ci-kpi">
                 <div>
                     <div class="ci-kpi-label">RFM Evaluated</div>
-                    <div class="ci-kpi-value">{{ rfm_customer_count|default:"0" }}</div>
+                    <div class="ci-kpi-value">{{ rfm_evaluated|default:"0" }}</div>
                     <div class="ci-stat-note">
                         Customers included in RFM analysis
                     </div>
@@ -627,74 +2178,122 @@
         </div>
     </div>
 
-</div>
-    <!-- RFM AND RULE SEGMENTATION CHARTS -->
-    <div class="row g-3 mb-4">
-        <div class="col-lg-6">
-            <div class="ci-card">
-                <div class="ci-section-title">
-                    <i class="fas fa-star" style="color:#d97706;"></i> RFM Customer Value Analysis
+    <!-- RFM Not Evaluated -->
+    <div class="col-xl-4 col-md-6">
+        <div class="ci-kpi-card ci-kpi-lavender">
+            <div class="ci-kpi">
+                <div>
+                    <div class="ci-kpi-label">RFM Not Evaluated</div>
+                    <div class="ci-kpi-value">{{ rfm_not_evaluated|default:"0" }}</div>
+                    <div class="ci-stat-note">
+                        Customers not included in RFM analysis
+                    </div>
                 </div>
-                <div class="ci-chart">
-                    <canvas id="rfmChart"></canvas>
-                </div>
-                <div class="ci-note mt-2">
-                    Classification based on Recency, Frequency and Monetary value.
-                </div>
-                <div class="ci-stat-note">
-                    RFM evaluated customers: {{ rfm_customer_count|default:"0" }}
-                </div>
-            </div>
-        </div>
-
-        <div class="col-lg-6">
-            <div class="ci-card">
-                <div class="ci-section-title">
-                    <i class="fas fa-layer-group" style="color:#6366f1;"></i> Rule-Based Segmentation
-                </div>
-                <div class="ci-chart">
-                    <canvas id="ruleSegmentChart"></canvas>
-                </div>
-                <div class="ci-note mt-2">
-                    Business-rule-based customer classification using customer activity and transaction history.
+                <div class="ci-kpi-icon" style="color:#7c3aed;">
+                    <i class="fas fa-user-clock"></i>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- CUSTOMER SEGMENTATION -->
-    <div class="ci-card mb-4">
-        <div class="ci-section-title">
-            <i class="fas fa-users-cog" style="color:#0284c7;"></i> Customer Segmentation
-        </div>
-        <div class="ci-note mb-3">
-            Business-oriented customer groups based on engagement, lead activity and transaction history, with suggested actions.
-        </div>
-        <div class="row g-3">
-            {% for item in segmentation_cards %}
-            <div class="col-xl-4 col-md-6">
-                <div class="ci-segment-card">
-                    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
-                        <h6 class="ci-segment-name">{{ item.segment }}</h6>
-                        <span class="ci-segment-count">{{ item.customer_count }} customers</span>
-                    </div>
-                    <p class="ci-note mb-0">{{ item.description }}</p>
+</div>
+    <!-- ALGORITHM NAVIGATION -->
+    <div class="ci-algorithm-nav" role="tablist" aria-label="Customer intelligence algorithms">
+        <button type="button" class="ci-algorithm-tab active" id="tab-rfm" role="tab"
+                aria-controls="rfmPanel" aria-selected="true" data-panel="rfmPanel">
+            <span class="ci-tab-icon"><i class="fas fa-chart-pie"></i></span>
+            <span><strong>RFM Analysis</strong><small>Customer value and activity</small></span>
+        </button>
+        <button type="button" class="ci-algorithm-tab" id="tab-rule" role="tab"
+                aria-controls="rulePanel" aria-selected="false" data-panel="rulePanel" tabindex="-1">
+            <span class="ci-tab-icon"><i class="fas fa-layer-group"></i></span>
+            <span><strong>Rule-Based Segmentation</strong><small>Business-defined customer groups</small></span>
+        </button>
+        <button type="button" class="ci-algorithm-tab" id="tab-kmeans" role="tab"
+                aria-controls="kmeansPanel" aria-selected="false" data-panel="kmeansPanel" tabindex="-1">
+            <span class="ci-tab-icon"><i class="fas fa-diagram-project"></i></span>
+            <span><strong>K-Means Clustering</strong><small>Data-driven customer groups</small></span>
+        </button>
+    </div>
 
-                    <div class="mt-3 pt-2 border-top">
-                        <div class="small fw-semibold mb-1" style="color:#334155;">
-                            <i class="fas fa-lightbulb me-1" style="color:#0284c7;"></i>
-                            Recommended Action
-                        </div>
-                        <p class="ci-note mb-0">{{ item.action }}</p>
-                    </div>
+
+<!-- RFM ALGORITHM VIEW -->
+<section class="ci-algorithm-panel" id="rfmPanel" role="tabpanel" aria-labelledby="tab-rfm">
+
+    <!-- RFM CUSTOMER VALUE ANALYSIS -->
+    <div class="ci-card mb-4">
+
+        <div class="ci-section-title">
+            <i class="fas fa-star" style="color:#d97706;"></i>
+            RFM Customer Value Analysis
+        </div>
+
+        <div class="row align-items-center g-4">
+
+            <!-- LEFT: PIE CHART -->
+            <div class="col-lg-6">
+                <div class="ci-chart">
+                    <canvas id="rfmChart"></canvas>
                 </div>
             </div>
-            {% empty %}
-            <div class="col-12">
-                <div class="ci-empty">Segmentation details will appear here.</div>
+
+            <!-- RIGHT: RFM EXPLANATION -->
+            <div class="col-lg-6">
+                <div class="rfm-quick-explanation">
+
+                    <div class="rfm-explanation-title">
+                        <i class="fas fa-lightbulb"></i>
+                        What is RFM Analysis?
+                    </div>
+
+                    <p class="rfm-explanation-intro">
+                        RFM helps us understand customer behaviour
+                        and identify valuable customers using three factors:
+                    </p>
+
+                    <div class="rfm-factor">
+                        <span class="rfm-factor-letter">R</span>
+                        <div>
+                            <strong>Recency</strong>
+                            <small>How recently did the customer have recorded business activity?</small>
+                        </div>
+                    </div>
+
+                    <div class="rfm-factor">
+                        <span class="rfm-factor-letter">F</span>
+                        <div>
+                            <strong>Frequency</strong>
+                            <small>How often does the customer make purchases or engage in business activity?</small>
+                        </div>
+                    </div>
+
+                    <div class="rfm-factor">
+                        <span class="rfm-factor-letter">M</span>
+                        <div>
+                            <strong>Monetary</strong>
+                            <small>How much business value has the customer generated?</small>
+                        </div>
+                    </div>
+
+                    <div class="rfm-quick-note">
+                        <strong>In simple words:</strong>
+                        RFM tells us how recently, how often and how much
+                        a customer contributes to the business.
+                    </div>
+
+                </div>
             </div>
-            {% endfor %}
+
         </div>
+
+        <div class="ci-note mt-3">
+            Classification based on Recency, Frequency and Monetary value.
+        </div>
+
+        <div class="ci-stat-note">
+            RFM evaluated customers: {{ rfm_customer_count|default:"0" }}
+        </div>
+
     </div>
 
     <!-- RFM CUSTOMER VALUE DISTRIBUTION -->
@@ -702,13 +2301,17 @@
         <div class="ci-section-title">
             <i class="fas fa-chart-pie" style="color:#16a34a;"></i> RFM Customer Value Distribution
         </div>
-        <div class="ci-note mb-3">
-            Distribution of customers evaluated using Recency, Frequency and Monetary scores. Analysis uses available invoice, payment, completed-service and active AMC activity. Monetary value uses the best available recorded source for each customer.
-        </div>
         <div class="row g-3">
             {% for item in rfm_value_cards %}
             <div class="col-lg-4 col-md-6">
-                <div class="ci-value-card">
+                <div class="ci-value-card
+                    {% if item.value == 'High Value' %}
+                        ci-value-high
+                    {% elif item.value == 'Medium Value' %}
+                        ci-value-medium
+                    {% else %}
+                        ci-value-low
+                    {% endif %}">
                     <div class="d-flex justify-content-between align-items-center">
                         <strong style="color:#1e293b;">{{ item.value }}</strong>
                         {% if item.value == "High Value" %}
@@ -722,7 +2325,7 @@
                     <div class="ci-value-count">{{ item.customer_count }}</div>
                     <div class="ci-note">Customers</div>
                     <div class="ci-progress">
-                        <div class="ci-progress-bar" style="width:{{ item.percentage }}%;"></div>
+                        <div class="ci-progress-bar" style="width: {{ item.percentage|default:0 }}%;"></div>
                     </div>
                     <div class="ci-stat-note">{{ item.percentage }}% of RFM-evaluated customers</div>
                 </div>
@@ -738,116 +2341,148 @@
 
 <!-- INDIVIDUAL RFM INSIGHTS -->
 <div class="ci-card mb-4">
-    <div class="ci-section-title">
+    <div class="ci-section-title rfm-insights-heading">
         <i class="fas fa-user-chart" style="color:#7c3aed;"></i>
         Individual RFM Insights &amp; Recommended Actions
     </div>
 
-    <div class="ci-note mb-3">
-        Customer-level analysis of recorded activity, recency, frequency and monetary contribution, with business insights and recommended actions.
+    <div class="d-flex justify-content-end mb-3">
+        <button type="button" id="resetRfmColumnFilters"
+                class="btn btn-outline-secondary btn-sm">
+            <i class="fas fa-rotate-left me-1"></i>
+            Reset Filters
+        </button>
     </div>
 
-    <!-- RFM SEARCH AND FILTERS -->
-    <div class="row g-3 align-items-end mb-3">
-
-        <div class="col-lg-6 col-md-12">
-            <label for="rfmCustomerSearch" class="ci-filter-label">
-                Search Customer
-            </label>
-            <input
-                type="text"
-                id="rfmCustomerSearch"
-                class="form-control"
-                placeholder="Search by customer name or ID..."
-            >
-        </div>
-
-        <div class="col-lg-4 col-md-6">
-            <label for="rfmValueFilter" class="ci-filter-label">
-                RFM Classification
-            </label>
-            <select id="rfmValueFilter" class="form-select">
-                <option value="all">All Classifications</option>
-                <option value="high value">High Value</option>
-                <option value="medium value">Medium Value</option>
-                <option value="low value">Low Value</option>
-            </select>
-        </div>
-
-        <div class="col-lg-2 col-md-6">
-            <button
-                type="button"
-                id="resetRfmFilters"
-                class="btn btn-outline-secondary w-100"
-            >
-                <i class="fas fa-rotate-left me-1"></i>
-                Reset
-            </button>
-        </div>
-
-    </div>
 
     <div class="table-responsive rfm-table-wrapper">
         <table class="table table-hover ci-table rfm-insights-table" id="rfmInsightsTable">
+
             <thead>
                 <tr>
-                    <th>Customer</th>
-                    <th>RFM Score (R-F-M)</th>
-                    <th>Days Since Last Activity</th>
-                    <th>Activity Count</th>
-                    <th>Monetary Value</th>
-                    <th>RFM Classification</th>
+                    <th>
+                        Customer ID
+                        <select class="form-select form-select-sm rfm-sort-filter" data-column="0">
+                            <option value="">Default Order</option>
+                            <option value="asc">A–Z</option>
+                            <option value="desc">Z–A</option>
+                        </select>
+                        <input type="text" class="form-control form-control-sm rfm-column-filter"
+                            data-column="0" placeholder="Search ID">
+                    </th>
+
+                    <th>
+                        Customer
+                        <select class="form-select form-select-sm rfm-sort-filter" data-column="1">
+                            <option value="">Default Order</option>
+                            <option value="asc">A–Z</option>
+                            <option value="desc">Z–A</option>
+                        </select>
+                        <input type="text" class="form-control form-control-sm rfm-column-filter"
+                            data-column="1" placeholder="Search customer">
+                    </th>
+
+                    <th>
+                        RFM Score
+                        <select class="form-select form-select-sm rfm-sort-filter" data-column="2">
+                            <option value="">All Scores</option>
+                            <option value="asc">Low to High</option>
+                            <option value="desc">High to Low</option>
+                        </select>
+                    </th>
+
+                    <th>
+                        Days Since Last Activity (R)
+                        <select class="form-select form-select-sm rfm-sort-filter" data-column="3">
+                            <option value="">All</option>
+                            <option value="asc">Low to High</option>
+                            <option value="desc">High to Low</option>
+                        </select>
+                    </th>
+
+                    <th>
+                        Activity Count (F)
+                        <select class="form-select form-select-sm rfm-sort-filter" data-column="4">
+                            <option value="">All</option>
+                            <option value="asc">Low to High</option>
+                            <option value="desc">High to Low</option>
+                        </select>
+                    </th>
+
+                    <th>
+                        Monetary Value (₹) (M)
+                        <select class="form-select form-select-sm rfm-sort-filter" data-column="3">
+                            <option value="">All</option>
+                            <option value="asc">Low to High</option>
+                            <option value="desc">High to Low</option>
+                        </select>
+                    </th>
+
+                    <th>
+                        RFM Classification
+                        <select class="form-select form-select-sm rfm-column-filter"
+                                data-column="6">
+                            <option value="">All Classifications</option>
+                            <option value="high value">High Value</option>
+                            <option value="medium value">Medium Value</option>
+                            <option value="low value">Low Value</option>
+                        </select>
+                    </th>
+
                     <th>Customer Insight</th>
                     <th>Recommended Action</th>
                 </tr>
             </thead>
 
+
             <tbody>
-                {% for item in rfm_insights %}
-                <tr
-                    data-name="{{ item.customer|lower }}"
-                    data-id="{{ item.customer_id|default:'' }}"
-                >
-                    <td><strong>{{ item.customer }}</strong></td>
+            {% for item in rfm_insights %}
+            <tr
+                data-name="{{ item.customer|lower }}"
+                data-id="{{ item.customer_id|default:'' }}"
+            >
+                <td>{{ item.customer_id|default:"—" }}</td>
 
-                    <td class="rfm-score">
-                        {{ item.R }}-{{ item.F }}-{{ item.M }}
-                    </td>
+                <td><strong>{{ item.customer }}</strong></td>
 
-                    <td>{{ item.recency }}</td>
+                <td class="rfm-score">
+                    {{ item.R }}-{{ item.F }}-{{ item.M }}
+                </td>
 
-                    <td>{{ item.frequency }}</td>
+                <td>{{ item.recency }}</td>
 
-                    <td>₹{{ item.monetary|floatformat:2 }}</td>
+                <td>{{ item.frequency }}</td>
 
-                    <td>
-                        {% if item.customer_value == "High Value" %}
-                            <span class="ci-badge ci-high">{{ item.customer_value }}</span>
-                        {% elif item.customer_value == "Medium Value" %}
-                            <span class="ci-badge ci-medium">{{ item.customer_value }}</span>
-                        {% else %}
-                            <span class="ci-badge ci-low">{{ item.customer_value }}</span>
-                        {% endif %}
-                    </td>
+                <td>₹{{ item.monetary|floatformat:2 }}</td>
 
-                    <td class="rfm-description">{{ item.insight }}</td>
+                <td>
+                    {% if item.customer_value == "High Value" %}
+                        <span class="ci-badge ci-high">{{ item.customer_value }}</span>
+                    {% elif item.customer_value == "Medium Value" %}
+                        <span class="ci-badge ci-medium">{{ item.customer_value }}</span>
+                    {% else %}
+                        <span class="ci-badge ci-low">{{ item.customer_value }}</span>
+                    {% endif %}
+                </td>
 
-                    <td class="rfm-description">{{ item.action }}</td>
-                </tr>
+                <td class="rfm-description">{{ item.insight }}</td>
 
-                {% empty %}
-                <tr>
-                    <td colspan="8" class="ci-empty">
-                        No customers currently have sufficient recorded activity and monetary data for RFM analysis.
-                    </td>
-                </tr>
-                {% endfor %}
+                <td class="rfm-description">{{ item.action }}</td>
+            </tr>
 
-                <tr id="rfmNoResults" style="display:none;">
-                    <td colspan="8" class="ci-empty">
-                        No customers match the selected search and classification.
-                    </td>
-                </tr>
+            {% empty %}
+            <tr>
+                <td colspan="9" class="ci-empty">
+                    No customers currently have sufficient recorded activity and monetary data for RFM analysis.
+                </td>
+            </tr>
+            {% endfor %}
+
+            <tr id="rfmNoResults" style="display:none;">
+                <td colspan="9" class="ci-empty">
+                    No customers match the selected search and classification.
+                </td>
+            </tr>
             </tbody>
         </table>
     </div>
@@ -862,238 +2497,368 @@
 </div>
 
 
-<!-- INDEPENDENT K-MEANS CUSTOMER CLUSTERS -->
-<div class="ci-card mb-4">
+    </section> <!-- End RFM Analysis view -->
 
-    <div class="ci-section-title">
-        <i class="fas fa-project-diagram" style="color:#6366f1;"></i>
-        Customer Intelligence - K-Means Clusters
-    </div>
+    <!-- RULE-BASED SEGMENTATION VIEW -->
+    <section class="ci-algorithm-panel" id="rulePanel"
+            role="tabpanel" aria-labelledby="tab-rule" hidden>
 
-    <div class="ci-note mb-3">
-        Customers are grouped into similar categories based on their recorded
-        leads, follow-ups, payments, completed services and AMC activity.
-    </div>
+        <div class="ci-card mb-4">
 
-    <!-- CLUSTER SUMMARY -->
-    <div class="row g-3 mb-3">
-
-        <div class="col-md-4">
-            <div class="ci-cluster-card">
-                <div class="ci-note">Optimal Number of Clusters</div>
-                <div class="ci-cluster-number">
-                    {{ best_k|default:"—" }}
-                </div>
+            <div class="ci-section-title">
+                <i class="fas fa-layer-group" style="color:#6366f1;"></i>
+                Rule-Based Segmentation Overview
             </div>
-        </div>
 
-        <div class="col-md-4">
-            <div class="ci-cluster-card">
-                <div class="ci-note">Customers Grouped</div>
-                <div class="ci-cluster-number">
-                    {{ total_customers|default:"0" }}
+            <div class="row align-items-center">
+
+                <!-- Pie Chart -->
+                <div class="col-md-6">
+                    <div class="ci-chart">
+                        <canvas id="ruleSegmentChart"></canvas>
+                    </div>
                 </div>
-            </div>
-        </div>
 
-        <div class="col-md-4">
-            <div class="ci-cluster-card">
-                <div class="ci-note">Cluster Selection Method</div>
-                <div class="ci-cluster-number" style="font-size:18px;">
-                    {% if cluster_selection_status == "validated" %}
-                        Silhouette Score
-                    {% elif cluster_selection_status == "fallback" %}
-                        Fallback
-                    {% else %}
-                        Unavailable
-                    {% endif %}
-                </div>
-            </div>
-        </div>
+                <!-- Explanation Rectangle -->
+                <div class="col-md-6">
+                    <div class="rule-quick-explanation">
 
-    </div>
-
-    <div class="ci-note mb-3">
-        The number of clusters is selected using the Silhouette Score,
-        which helps evaluate how well customers are grouped.
-    </div>
-
-    {% if cluster_selection_status == "fallback" %}
-    <div class="alert alert-warning">
-        A validated number of clusters could not be selected.
-        The displayed grouping uses a fallback cluster count and should be reviewed.
-    </div>
-    {% endif %}
-
-    <!-- K-MEANS CLUSTER CHART -->
-    <div class="ci-chart mb-4">
-        <canvas id="clusterChart"></canvas>
-    </div>
-
-    <!-- FEATURES USED -->
-    <div class="ci-note mb-3">
-        **Features used for clustering:**
-        {% for feature in cluster_feature_names %}
-            <span class="badge bg-light text-dark border">
-                {{ feature }}
-            </span>
-        {% empty %}
-            Not available
-        {% endfor %}
-    </div>
-
-    <!-- BUSINESS CLUSTER PROFILES -->
-    <div class="ci-section-title mt-4 mb-2">
-        <i class="fas fa-chart-bar" style="color:#16a34a;"></i>
-        Business Cluster Profiles
-    </div>
-
-    <div class="ci-note mb-3">
-        Each cluster represents a group of customers with similar CRM activity.
-        Select a cluster to view its customers in the directory below.
-    </div>
-
-    <div class="row g-2">
-
-        {% for item in cluster_profiles %}
-
-        <div class="col-xl-6 col-md-6">
-
-            <div class="ci-cluster-card h-100 ci-clickable-cluster p-3"
-                 role="button"
-                 tabindex="0"
-                 data-cluster-filter="{{ item.cluster }}"
-                 title="Click to view customers in this cluster">
-
-                <!-- CLUSTER NAME AND CUSTOMER COUNT -->
-                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
-
-                    <div class="flex-grow-1">
-                        <div class="fw-semibold"
-                             style="font-size:14px; color:#1e293b;">
-                            {{ item.cluster_name }}
+                        <div class="rule-explanation-title">
+                            <i class="fas fa-layer-group"></i>
+                            What is Rule-Based Segmentation?
                         </div>
 
-                        <div class="ci-note" style="font-size:11px;">
-                            Cluster {{ item.cluster }}
-                        </div>
+                        <p class="rule-explanation-text">
+                            Rule-Based Segmentation categorizes customers into
+                            different groups using predefined business conditions
+                            and customer activity patterns.
+                        </p>
+
                     </div>
-
-                    <span class="ci-segment-count"
-                          style="font-size:11px; white-space:nowrap;">
-                        {{ item.customer_count }} customers
-                    </span>
-
-                </div>
-
-                <!-- CLUSTER DESCRIPTION -->
-                <div class="ci-note mb-2"
-                     style="font-size:12px; line-height:1.5;">
-                    {{ item.description }}
-                </div>
-
-                <!-- RECOMMENDED ACTION -->
-                <div class="pt-2 border-top">
-
-                    <div class="fw-semibold"
-                         style="font-size:11px; color:#334155;">
-                        <i class="fas fa-lightbulb me-1"
-                           style="color:#d97706;"></i>
-                        Recommended Action
-                    </div>
-
-                    <div class="ci-note mt-1"
-                         style="font-size:12px; line-height:1.5;">
-                        {{ item.recommended_action }}
-                    </div>
-
-                </div>
-
-                <!-- CLICKABLE HINT -->
-                <div class="text-end mt-2"
-                     style="font-size:10px; color:#6366f1;">
-                    <i class="fas fa-arrow-right me-1"></i>
-                    View customers
                 </div>
 
             </div>
 
-        </div>
-
-        {% empty %}
-
-        <div class="col-12">
-            <div class="ci-empty">
-                Cluster profiles are not available.
+            <div class="ci-note mt-2">
+                Business-rule-based customer classification using customer activity and transaction history.
             </div>
+
         </div>
 
-        {% endfor %}
 
-    </div>
-
-</div>  <!-- End of K-Means Clusters card -->
-
-
-<!-- CUSTOMER INTELLIGENCE DIRECTORY -->
-<div class="ci-card mb-4">
+    <!-- CUSTOMER SEGMENTATION -->
+    <div class="ci-card mb-4">
         <div class="ci-section-title">
-            <i class="fas fa-address-book" style="color:#0284c7;"></i> Customer Intelligence Directory
+            <i class="fas fa-users-cog" style="color:#0284c7;"></i>
+            Customer Segmentation
         </div>
+
         <div class="ci-note mb-3">
-            Search customers by name or ID, and filter by RFM value, business-rule segment or independent K-Means cluster. Select a cluster profile above to view its customers.
+            Business-oriented customer groups based on engagement, lead activity and transaction history, with suggested actions.
         </div>
-        <div class="row g-3 align-items-end mb-3">
-    <div class="col-lg-4 col-md-12">
-        <div class="ci-filter-label">Search Customer</div>
-        <input type="text" id="customerSearch" class="form-control"
-               placeholder="Search by customer name or ID...">
-    </div>
 
-    <div class="col-lg-2 col-md-6">
-        <div class="ci-filter-label">Customer Value</div>
-        <select id="valueFilter" class="form-select">
-            <option value="all">All Values</option>
-            <option value="high value">High Value</option>
-            <option value="medium value">Medium Value</option>
-            <option value="low value">Low Value</option>
-            <option value="unclassified">Unclassified</option>
-        </select>
-    </div>
+        <div class="row g-3">
+            {% for item in segmentation_cards %}
+            <div class="col-xl-4 col-md-6">
 
-    <div class="col-lg-2 col-md-6">
-        <div class="ci-filter-label">Behavioral Segment</div>
-        <select id="segmentFilter" class="form-select">
-            <option value="all">All Segments</option>
-            <option value="active">Active</option>
-            <option value="at risk">At Risk</option>
-            <option value="prospect/new">Prospect/New</option>
-            <option value="unengaged">Unengaged</option>
-            <option value="high value">High Value</option>
-            <option value="low value">Low Value</option>
-            <option value="unclassified">Unclassified</option>
-        </select>
-    </div>
+                <div class="ci-segment-card ci-clickable-segment
+                    {% if item.segment == 'Active' %}segment-active
+                    {% elif item.segment == 'Unengaged' %}segment-unengaged
+                    {% elif item.segment == 'Prospect/New' %}segment-prospect
+                    {% elif item.segment == 'High Value' %}segment-high-value
+                    {% elif item.segment == 'Low Value' %}segment-low-value
+                    {% elif item.segment == 'At Risk' %}segment-at-risk
+                    {% endif %}"
+                    role="button"
+                    tabindex="0"
+                    data-segment-filter="{{ item.segment|lower }}"
+                    title="Click to view customers in this segment">
 
-    <div class="col-lg-3 col-md-6">
-        <div class="ci-filter-label">K-Means Cluster</div>
-        <select id="clusterFilter" class="form-select">
-            <option value="all">All Clusters</option>
-            {% for item in cluster_profiles %}
-            <option value="{{ item.cluster }}">
-                {{ item.cluster_name }}
-            </option>
+                    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                        <h6 class="ci-segment-name">{{ item.segment }}</h6>
+                        <span class="ci-segment-count">
+                            {{ item.customer_count }} customers
+                        </span>
+                    </div>
+
+                    <p class="ci-note mb-0">{{ item.description }}</p>
+
+                    <div class="mt-3 pt-2 border-top">
+                        <div class="small fw-semibold mb-1">
+                            <i class="fas fa-lightbulb me-1"></i>
+                            Recommended Action
+                        </div>
+
+                        <p class="ci-note mb-0">{{ item.action }}</p>
+                    </div>
+
+                    <div class="text-end mt-2">
+                        <i class="fas fa-arrow-right me-1"></i>
+                        View customers
+                    </div>
+
+                </div>
+            </div>
+
+            {% empty %}
+            <div class="col-12">
+                <div class="ci-empty">
+                    Segmentation details will appear here.
+                </div>
+            </div>
             {% endfor %}
-        </select>
+        </div>
     </div>
 
-    <div class="col-lg-1 col-md-6">
-        <button type="button" id="resetFilters"
-                class="btn btn-outline-secondary w-100"
-                title="Reset filters">
-            <i class="fas fa-rotate-left"></i>
-        </button>
-    </div>
+    </section> <!-- End Rule-Based Segmentation view -->
+
+
+
+    <!-- K-MEANS CLUSTERING VIEW -->
+    <section class="ci-algorithm-panel"
+            id="kmeansPanel"
+            role="tabpanel"
+            aria-labelledby="tab-kmeans"
+            hidden>
+
+        <!-- INDEPENDENT K-MEANS CUSTOMER CLUSTERS -->
+        <div class="ci-card mb-4">
+
+            <div class="ci-section-title">
+                <i class="fas fa-project-diagram" style="color:#6366f1;"></i>
+                Customer Intelligence - K-Means Clusters
+            </div>
+
+            <div class="ci-note mb-4">
+                K-Means is an unsupervised Machine Learning algorithm that groups customers with similar activity patterns
+            </div>
+
+            <!-- CLUSTER SUMMARY -->
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-4">
+                    <div class="kmeans-summary-card">
+                        <div class="kmeans-summary-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div>
+                            <div class="kmeans-summary-label">
+                                Optimal Number of Clusters
+                            </div>
+                            <div class="kmeans-summary-value">
+                                {{ best_k|default:"—" }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="kmeans-summary-card">
+                        <div class="kmeans-summary-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <div class="kmeans-summary-label">
+                                Customers Grouped
+                            </div>
+                            <div class="kmeans-summary-value">
+                                {{ total_customers|default:"0" }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="ci-note mb-3">
+                The number of clusters is selected using the Silhouette Score,
+                which helps evaluate how well customers are grouped.
+            </div>
+
+            {% if cluster_selection_status == "fallback" %}
+            <div class="alert alert-warning">
+                A validated number of clusters could not be selected.
+                The displayed grouping uses a fallback cluster count and should be reviewed.
+            </div>
+            {% endif %}
+
+            <!-- CLUSTER CHART AND EXPLANATION -->
+            <div class="kmeans-chart-layout">
+
+                <!-- CLUSTER DISTRIBUTION CHART -->
+                <div class="kmeans-chart-box">
+
+                    <div class="ci-section-title mb-3" style="font-size:15px;">
+                        <i class="fas fa-chart-bar" style="color:#6366f1;"></i>
+                        Customer Cluster Distribution
+                    </div>
+
+                    <div class="ci-chart">
+                        <canvas id="clusterChart"></canvas>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+            <!-- FEATURES USED -->
+            <div class="mb-4">
+
+                <div class="ci-section-title mb-2" style="font-size:15px;">
+                    <i class="fas fa-sliders-h" style="color:#6366f1;"></i>
+                    Customer Activity Features Used
+                </div>
+
+                <div class="ci-note mb-2">
+                    The algorithm uses the following customer activity indicators
+                    to identify similar behaviour patterns:
+                </div>
+
+                <div class="kmeans-features">
+
+                    {% for feature in cluster_feature_names %}
+
+                        <span class="kmeans-feature-badge">
+
+                            {% if feature == "lead_count" %}
+                                Total Leads
+                            {% elif feature == "active_leads" %}
+                                Active Leads
+                            {% elif feature == "followup_count" %}
+                                Follow-up Activities
+                            {% elif feature == "payment_count" %}
+                                Payments
+                            {% elif feature == "completed_service_count" %}
+                                Completed Services
+                            {% elif feature == "amc_contract_count" %}
+                                AMC Contracts
+                            {% elif feature == "days_since_last_activity" %}
+                                Days Since Last Activity
+                            {% else %}
+                                {{ feature }}
+                            {% endif %}
+
+                        </span>
+
+                    {% empty %}
+
+                        <span class="ci-note">Features not available.</span>
+
+                    {% endfor %}
+
+                </div>
+
+            </div>
+
+            <!-- BUSINESS CLUSTER PROFILES -->
+            <div class="ci-section-title mt-4 mb-2">
+                <i class="fas fa-chart-bar" style="color:#16a34a;"></i>
+                Business Cluster Profiles
+            </div>
+
+            <div class="ci-note mb-3">
+                Each cluster represents a group of customers with similar CRM activity.
+                Select a cluster to view its customers in the directory below.
+            </div>
+
+            <div class="row g-3">
+
+                {% for item in cluster_profiles %}
+
+                <div class="col-xl-6 col-md-6">
+
+                    <div class="kmeans-profile-card ci-clickable-cluster"
+                        role="button"
+                        tabindex="0"
+                        data-cluster-filter="{{ item.cluster }}"
+                        title="Click to view customers in this cluster">
+
+                        <!-- CLUSTER NAME AND COUNT -->
+                        <div class="kmeans-profile-heading">
+
+                            <div>
+                                <h5 class="kmeans-profile-name">
+                                    {{ item.cluster_name }}
+                                </h5>
+
+                                <div class="kmeans-profile-id">
+                                    Cluster {{ item.cluster }}
+                                </div>
+                            </div>
+
+                            <span class="kmeans-profile-count">
+                                {{ item.customer_count }} customers
+                            </span>
+
+                        </div>
+
+                        <!-- CLUSTER DESCRIPTION -->
+                        <div class="kmeans-profile-description">
+                            {{ item.description }}
+                        </div>
+
+                        <!-- RECOMMENDED ACTION -->
+                        <div class="kmeans-profile-action">
+
+                            <strong>
+                                <i class="fas fa-lightbulb me-1"
+                                style="color:#d97706;"></i>
+                                Recommended Action
+                            </strong>
+
+                            {{ item.recommended_action }}
+
+                        </div>
+
+                        <!-- CLICKABLE HINT -->
+                        <div class="kmeans-profile-hint text-end">
+                            <i class="fas fa-arrow-right me-1"></i>
+                            View customers in directory
+                        </div>
+
+                    </div>
+
+                </div>
+
+                {% empty %}
+
+                <div class="col-12">
+                    <div class="ci-empty">
+                        Cluster profiles are not available.
+                    </div>
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+        <!-- End of K-Means Clusters card -->
+
+    </section>
+    <!-- End K-Means Clustering view -->
+
+
+    <!-- CUSTOMER INTELLIGENCE DIRECTORY -->
+    <div class="ci-card ci-directory-section mb-4">
+
+        <div class="ci-section-title ci-directory-heading">
+            <i class="fas fa-address-book"></i>
+            Customer Intelligence Directory
+        </div>
+
+        <div class="ci-note mb-3">
+            Search customers by name or ID, and filter by RFM value,
+            business-rule segment or independent K-Means cluster.
+            Select a cluster profile above to view its customers.
+        </div>
+<div class="d-flex justify-content-end mb-3">
+    <button type="button" id="resetFilters"
+            class="btn btn-outline-secondary"
+            title="Reset filters">
+        <i class="fas fa-rotate-left"></i> Reset Filters
+    </button>
 </div>
 
         <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
@@ -1102,90 +2867,199 @@
             </span>
         </div>
 
-        <div class="table-responsive">
-            <table class="table table-hover ci-table" id="customerDirectoryTable">
-                <thead>
-                    <tr>
-                        <th>Customer</th>
-                        <th>Total Leads</th>
-                        <th>Active Opportunities</th>
-                        <th>Follow-up Activities</th>
-                        <th>Customer Monetary Value</th>
-                        <th>RFM Value</th>
-                        <th>Relationship Segment</th>
-			<th>K-Means Cluster</th>
-                        <th>Recommended Next Step</th>
-                    </tr>
-                </thead>
-                <tbody id="customerDirectoryBody">
-                    {% for customer in customer_directory %}
-                    <tr class="customer-directory-row"
-                        data-name="{{ customer.customer|lower }}"
-			data-id="{{ customer.customer_id }}"
-                        data-value="{{ customer.customer_value|lower }}"
-                        data-segment="{{ customer.segment|lower }}"
-			data-cluster="{{ customer.cluster|default_if_none:'' }}">
-                        <td><strong>{{ customer.customer }}</strong></td>
-                        <td>{{ customer.lead_count }}</td>
-                        <td>{{ customer.active_leads }}</td>
-                        <td>{{ customer.followup_count }}</td>
-                        <td>₹{{ customer.revenue|floatformat:2 }}</td>
-                        <td>
-                            {% if customer.customer_value == "High Value" %}
-                                <span class="ci-badge ci-high">High Value</span>
-                            {% elif customer.customer_value == "Medium Value" %}
-                                <span class="ci-badge ci-medium">Medium Value</span>
-                            {% elif customer.customer_value == "Low Value" %}
-                                <span class="ci-badge ci-low">Low Value</span>
-                            {% else %}
-                                <span class="ci-badge ci-unclassified">Unclassified</span>
-                            {% endif %}
-                        </td>
-                        <td>
-                            {% if customer.segment == "High Value" %}
-                                <span class="ci-badge ci-high">{{ customer.segment }}</span>
-                            {% elif customer.segment == "At Risk" %}
-                                <span class="ci-badge ci-medium">{{ customer.segment }}</span>
-                            {% elif customer.segment == "Active" %}
-                                <span class="ci-badge" style="background:#e0f2fe;color:#0369a1;">{{ customer.segment }}</span>
-                            {% elif customer.segment == "Prospect/New" %}
-                                <span class="ci-badge" style="background:#f3e8ff;color:#6d28d9;">{{ customer.segment }}</span>
-                            {% elif customer.segment == "Unengaged" %}
-                                <span class="ci-badge ci-low">{{ customer.segment }}</span>
-                            {% else %}
-                                <span class="ci-badge ci-unclassified">{{ customer.segment }}</span>
-                            {% endif %}
-                        </td>
 
-                        <!-- K-Means Cluster -->
-                        <td>
-                            <span class="ci-badge"
-                                  style="background:#ede9fe;color:#5b21b6;">
-                                {{ customer.cluster_name }}
-                            </span>
-                        </td>
+<div class="table-responsive ci-directory-wrapper">
+    <table class="table table-hover ci-table ci-directory-table"
+           id="customerDirectoryTable">
 
-                        <td class="ci-action-cell">
-                            <div>{{ customer.recommended_action }}</div>
-                            <div class="mt-2">
-                                <span class="ci-badge {% if customer.priority == 'High' %}ci-high{% elif customer.priority == 'Medium' %}ci-medium{% else %}ci-low{% endif %}">
-                                    {{ customer.priority }} Priority
-                                </span>
-                            </div>
-                            <div class="ci-stat-note">{{ customer.recommendation_reason }}</div>
-                        </td>
-                    </tr>
-                    {% empty %}
-                    <tr>
-                        <td colspan="9" class="ci-empty">Customer directory data will appear here.</td>
-                    </tr>
-                    {% endfor %}
-                    <tr id="noCustomerResults" style="display:none;">
-                        <td colspan="9" class="ci-empty">No customers match the selected search and filters.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+        <thead>
+            <tr>
+                <!-- Customer ID: Search + Sort -->
+                <th>
+                    Customer ID
+                    <select class="form-select form-select-sm dir-sort-filter" data-column="0">
+                        <option value="">Default</option>
+                        <option value="asc">A–Z</option>
+                        <option value="desc">Z–A</option>
+                    </select>
+                    <input type="text" class="form-control form-control-sm dir-column-filter"
+                        data-column="0" placeholder="Search ID">
+                </th>
+
+                <!-- Customer: Search + Sort -->
+                <th>
+                    Customer
+                    <select class="form-select form-select-sm dir-sort-filter" data-column="1">
+                        <option value="">Default</option>
+                        <option value="asc">A–Z</option>
+                        <option value="desc">Z–A</option>
+                    </select>
+                    <input type="text" class="form-control form-control-sm dir-column-filter"
+                        data-column="1" placeholder="Search name">
+                </th>
+
+                <!-- Follow-up Activities: Sort only -->
+                <th>
+                    Follow-up Activities
+                    <select class="form-select form-select-sm dir-sort-filter" data-column="2">
+                        <option value="">Default</option>
+                        <option value="asc">Low to High</option>
+                        <option value="desc">High to Low</option>
+                    </select>
+                </th>
+
+                <!-- Customer Monetary Value: Sort only -->
+                <th>
+                    Customer Monetary Value
+                    <select class="form-select form-select-sm dir-sort-filter" data-column="3">
+                        <option value="">Default</option>
+                        <option value="asc">Low to High</option>
+                        <option value="desc">High to Low</option>
+                    </select>
+                </th>
+
+                <!-- RFM VALUE FILTER -->
+                <th>
+                    RFM Value
+                    <select class="form-select form-select-sm dir-category-filter"
+                            data-filter="value">
+                        <option value="">Default</option>
+                        <option value="high value">High</option>
+                        <option value="medium value">Medium</option>
+                        <option value="low value">Low</option>
+                        <option value="unclassified">Unclassified</option>
+                    </select>
+                </th>
+
+                <!-- Relationship Segment: Sort only -->
+                <th>
+                    Relationship Segment
+                    <select class="form-select form-select-sm dir-category-filter"
+                            data-filter="segment">
+                        <option value="">Default</option>
+                        <option value="active">Active</option>
+                        <option value="unengaged">Unengaged</option>
+                        <option value="prospect/new">Prospect/New</option>
+                        <option value="high value">High Value</option>
+                        <option value="low value">Low Value</option>
+                        <option value="at risk">At Risk</option>
+                    </select>
+                </th>
+
+                <!-- K-Means Cluster: Sort only -->
+                <th>
+                    K-Means Cluster
+                    <select class="form-select form-select-sm dir-category-filter"
+                            data-filter="cluster">
+                        <option value="">Default</option>
+                        <option value="1">No Recorded Engagement</option>
+                        <option value="0">Lead Follow-up Customers</option>
+                        <option value="2">Service-Oriented Customers</option>
+                        <option value="3">Active Lead Prospects</option>
+                    </select>
+                </th>
+
+                <!-- Recommended Next Step: No filter -->
+                <th>
+                    Recommended Next Step
+                </th>
+            </tr>
+        </thead>
+
+
+        <tbody id="customerDirectoryBody">
+            {% for customer in customer_directory %}
+            <tr class="customer-directory-row"
+                data-name="{{ customer.customer|lower }}"
+                data-id="{{ customer.customer_id|default:'' }}"
+                data-value="{{ customer.customer_value|default:'Unclassified'|lower }}"
+                data-segment="{{ customer.segment|default:'Unclassified'|lower }}"
+                data-cluster="{{ customer.cluster|default_if_none:'' }}"
+                data-cluster-name="{{ customer.cluster_name|default:''|lower }}">
+
+                <td class="dir-customer-id">
+                    <strong>{{ customer.customer_id|default:"—" }}</strong>
+                </td>
+
+                <td class="dir-customer-name">
+                    <strong>{{ customer.customer }}</strong>
+                </td>
+
+                <td>{{ customer.followup_count|default:0 }}</td>
+
+                <td class="dir-monetary-value">
+                    ₹{{ customer.revenue|floatformat:2 }}
+                </td>
+
+                <td>
+                    {% if customer.customer_value == "High Value" %}
+                        <span class="ci-badge ci-high">High Value</span>
+                    {% elif customer.customer_value == "Medium Value" %}
+                        <span class="ci-badge ci-medium">Medium Value</span>
+                    {% elif customer.customer_value == "Low Value" %}
+                        <span class="ci-badge ci-low">Low Value</span>
+                    {% else %}
+                        <span class="ci-badge ci-unclassified">Unclassified</span>
+                    {% endif %}
+                </td>
+
+                <td>
+                    {% if customer.segment == "High Value" %}
+                        <span class="ci-badge ci-high">{{ customer.segment }}</span>
+                    {% elif customer.segment == "At Risk" %}
+                        <span class="ci-badge ci-medium">{{ customer.segment }}</span>
+                    {% elif customer.segment == "Active" %}
+                        <span class="ci-badge" style="background:#e0f2fe;color:#0369a1;">{{ customer.segment }}</span>
+                    {% elif customer.segment == "Prospect/New" %}
+                        <span class="ci-badge" style="background:#f3e8ff;color:#6d28d9;">{{ customer.segment }}</span>
+                    {% elif customer.segment == "Unengaged" %}
+                        <span class="ci-badge ci-low">{{ customer.segment }}</span>
+                    {% else %}
+                        <span class="ci-badge ci-unclassified">{{ customer.segment|default:"Unclassified" }}</span>
+                    {% endif %}
+                </td>
+
+                <td>
+                    <span class="ci-badge"
+                          style="background:#ede9fe;color:#5b21b6;">
+                        {{ customer.cluster_name|default:"Unassigned" }}
+                    </span>
+                </td>
+
+                <td class="ci-action-cell">
+                    <div class="dir-recommended-action">
+                        {{ customer.recommended_action }}
+                    </div>
+
+                    <div class="mt-2">
+                        <span class="ci-badge {% if customer.priority == 'High' %}ci-high{% elif customer.priority == 'Medium' %}ci-medium{% else %}ci-low{% endif %}">
+                            {{ customer.priority }} Priority
+                        </span>
+                    </div>
+
+                    <div class="ci-stat-note">
+                        {{ customer.recommendation_reason }}
+                    </div>
+                </td>
+            </tr>
+
+            {% empty %}
+            <tr>
+                <td colspan="8" class="ci-empty">
+                    Customer directory data will appear here.
+                </td>
+            </tr>
+            {% endfor %}
+
+            <tr id="noCustomerResults" style="display:none;">
+                <td colspan="8" class="ci-empty">
+                    No customers match the selected search and filters.
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
         <div class="ci-pager d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 mt-2 border-top small" data-table="customerDirectoryTable" data-default-size="10"></div>
     </div>
 </div>
@@ -1208,10 +3082,12 @@ const pastelColors = [
     '#c4b5fd'
 ];
 
+const ciCharts = {};
+
 function createDoughnutChart(elementId, labels, values) {
     const element = document.getElementById(elementId);
     if (!element || !labels.length || !values.length) return;
-    new Chart(element, {
+    ciCharts[elementId] = new Chart(element, {
         type: 'doughnut',
         data: {
             labels: labels,
@@ -1247,7 +3123,7 @@ createDoughnutChart('ruleSegmentChart', ruleLabels, ruleValues);
 
 const clusterElement = document.getElementById('clusterChart');
 if (clusterElement && clusterLabels.length && clusterValues.length) {
-    new Chart(clusterElement, {
+    ciCharts['clusterChart'] = new Chart(clusterElement, {
         type: 'bar',
         data: {
             labels: clusterLabels,
@@ -1279,6 +3155,42 @@ if (clusterElement && clusterLabels.length && clusterValues.length) {
 }
 
 document.addEventListener('DOMContentLoaded', function () {
+    // Switch algorithm content on this page without reloading or changing calculations.
+    const algorithmTabs = Array.from(document.querySelectorAll('.ci-algorithm-tab'));
+    const algorithmPanels = Array.from(document.querySelectorAll('.ci-algorithm-panel'));
+
+    function activateAlgorithmTab(tab) {
+        const targetId = tab.dataset.panel;
+        algorithmTabs.forEach(function (item) {
+            const selected = item === tab;
+            item.classList.toggle('active', selected);
+            item.setAttribute('aria-selected', selected ? 'true' : 'false');
+            item.tabIndex = selected ? 0 : -1;
+        });
+        algorithmPanels.forEach(function (panel) {
+            panel.hidden = panel.id !== targetId;
+        });
+        // Resize charts after their panel becomes visible so Chart.js measures correctly.
+        requestAnimationFrame(function () {
+            if (targetId === 'rfmPanel' && ciCharts.rfmChart) ciCharts.rfmChart.resize();
+            if (targetId === 'rulePanel' && ciCharts.ruleSegmentChart) ciCharts.ruleSegmentChart.resize();
+            if (targetId === 'kmeansPanel' && ciCharts.clusterChart) ciCharts.clusterChart.resize();
+        });
+    }
+
+    algorithmTabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () { activateAlgorithmTab(tab); });
+        tab.addEventListener('keydown', function (event) {
+            if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+                event.preventDefault();
+                const direction = event.key === 'ArrowRight' ? 1 : -1;
+                const next = algorithmTabs[(index + direction + algorithmTabs.length) % algorithmTabs.length];
+                next.focus();
+                activateAlgorithmTab(next);
+            }
+        });
+    });
+
     const pagerControllers = {};
 
     function initTablePagination(pagerEl) {
@@ -1399,161 +3311,642 @@ function getEligibleRows() {
         pagerControllers[el.dataset.table] = initTablePagination(el);
     });
 
-    // INDIVIDUAL RFM INSIGHTS SEARCH AND FILTERS
-    const rfmSearchInput = document.getElementById('rfmCustomerSearch');
-    const rfmValueFilter = document.getElementById('rfmValueFilter');
-    const resetRfmButton = document.getElementById('resetRfmFilters');
 
-    const rfmTable = document.getElementById('rfmInsightsTable');
+// RFM INDIVIDUAL COLUMN FILTERS AND SORTING
+const rfmTable = document.getElementById('rfmInsightsTable');
 
-    if (rfmSearchInput && rfmValueFilter && resetRfmButton && rfmTable) {
+if (rfmTable && rfmTable.tBodies.length) {
 
-        const rfmRows = Array.from(
-            rfmTable.tBodies[0].querySelectorAll('tr')
-        ).filter(function (row) {
-            return row.id !== 'rfmNoResults' &&
-                !row.querySelector('.ci-empty');
-        });
+    const rfmTbody = rfmTable.tBodies[0];
 
-        function filterRfmCustomers() {
+    const rfmColumnFilters = Array.from(
+        rfmTable.querySelectorAll('.rfm-column-filter')
+    );
 
-            const searchTerm = rfmSearchInput.value.trim().toLowerCase();
-            const selectedValue = rfmValueFilter.value.toLowerCase();
+    const rfmSortFilters = Array.from(
+        rfmTable.querySelectorAll('.rfm-sort-filter')
+    );
 
-            rfmRows.forEach(function (row) {
+    const rfmResetButton = document.getElementById(
+        'resetRfmColumnFilters'
+    );
 
-                const customerName = row.dataset.name || '';
-                const customerId = (row.dataset.id || '').toLowerCase();
+    const rfmRows = Array.from(
+        rfmTbody.querySelectorAll('tr')
+    ).filter(function (row) {
+        return row.id !== 'rfmNoResults' &&
+            !row.querySelector('.ci-empty');
+    });
 
-                const classification = row.cells[5]
-                    ? row.cells[5].textContent.trim().toLowerCase()
+    // Store original row order for Reset functionality
+    rfmRows.forEach(function (row, index) {
+        row.dataset.originalOrder = index;
+    });
+
+    function getRfmNumericValue(row, column) {
+        const cell = row.cells[column];
+        if (!cell) return 0;
+
+        const value = cell.textContent.trim();
+
+        // RFM score: add R + F + M, e.g. 5-4-5 = 14
+        if (column === 2) {
+            return value.split('-').reduce(function (total, score) {
+                return total + (parseInt(score, 10) || 0);
+            }, 0);
+        }
+
+        // Recency, frequency and monetary values
+        return parseFloat(value.replace(/[₹,\s]/g, '')) || 0;
+    }
+
+    function applyRfmColumnFilters() {
+
+        // Apply text and classification filters
+        rfmRows.forEach(function (row) {
+
+            let showRow = true;
+
+            rfmColumnFilters.forEach(function (filter) {
+
+                const column = parseInt(filter.dataset.column, 10);
+                const filterValue = filter.value.trim().toLowerCase();
+
+                if (!filterValue) return;
+
+                const cellText = row.cells[column]
+                    ? row.cells[column].textContent.trim().toLowerCase()
                     : '';
 
-                const matchesSearch =
-                    customerName.includes(searchTerm) ||
-                    customerId.includes(searchTerm);
-
-                const matchesClassification =
-                    selectedValue === 'all' ||
-                    classification.includes(selectedValue);
-
-                const showRow = matchesSearch && matchesClassification;
-
-                row.dataset.filteredOut = showRow ? '0' : '1';
+                if (!cellText.includes(filterValue)) {
+                    showRow = false;
+                }
             });
 
+            row.dataset.filteredOut = showRow ? '0' : '1';
+        });
+
+        // ==========================================
+        // SEARCH PRIORITY + SORTING
+        // ==========================================
+
+        let activeSort = rfmSortFilters.find(function (filter) {
+            return filter.value !== '';
+        });
+
+        const idSearch = (
+            rfmColumnFilters.find(f => f.dataset.column === '0')?.value || ''
+        ).trim().toLowerCase();
+
+        const nameSearch = (
+            rfmColumnFilters.find(f => f.dataset.column === '1')?.value || ''
+        ).trim().toLowerCase();
+
+        const hasSearchTerm = idSearch || nameSearch;
+
+        function getRfmMatchPriority(text, term) {
+            if (!term) return 0;
+            if (text === term) return 0;
+            if (text.startsWith(term)) return 1;
+            if (text.includes(term)) return 2;
+            return 3;
+        }
+
+        if (activeSort || hasSearchTerm) {
+
+            const column = activeSort
+                ? parseInt(activeSort.dataset.column, 10)
+                : -1;
+
+            const direction = activeSort ? activeSort.value : 'asc';
+
+            const sortedRows = [...rfmRows].sort(function (a, b) {
+
+                // Customer ID search priority
+                const idA = a.cells[0]?.textContent.trim().toLowerCase() || '';
+                const idB = b.cells[0]?.textContent.trim().toLowerCase() || '';
+
+                const idPriorityA = getRfmMatchPriority(idA, idSearch);
+                const idPriorityB = getRfmMatchPriority(idB, idSearch);
+
+                if (idPriorityA !== idPriorityB) {
+                    return idPriorityA - idPriorityB;
+                }
+
+                // Customer name search priority
+                const nameA = a.cells[1]?.textContent.trim().toLowerCase() || '';
+                const nameB = b.cells[1]?.textContent.trim().toLowerCase() || '';
+
+                const namePriorityA = getRfmMatchPriority(nameA, nameSearch);
+                const namePriorityB = getRfmMatchPriority(nameB, nameSearch);
+
+                if (namePriorityA !== namePriorityB) {
+                    return namePriorityA - namePriorityB;
+                }
+
+                // Preserve original order if no sorting is selected
+                if (column === -1) {
+                    return Number(a.dataset.originalOrder) -
+                        Number(b.dataset.originalOrder);
+                }
+
+                // Text sorting: Customer ID and Customer name
+                if (column === 0 || column === 1) {
+
+                    const valueA = a.cells[column]?.textContent.trim() || '';
+                    const valueB = b.cells[column]?.textContent.trim() || '';
+
+                    const comparison = valueA.localeCompare(
+                        valueB,
+                        undefined,
+                        { numeric: true, sensitivity: 'base' }
+                    );
+
+                    return direction === 'asc' ? comparison : -comparison;
+                }
+
+                // Numeric sorting
+                const valueA = getRfmNumericValue(a, column);
+                const valueB = getRfmNumericValue(b, column);
+
+                return direction === 'asc'
+                    ? valueA - valueB
+                    : valueB - valueA;
+            });
+
+            sortedRows.forEach(function (row) {
+                rfmTbody.appendChild(row);
+            });
+        }
+
+        // Refresh existing pagination
+        if (pagerControllers['rfmInsightsTable']) {
+            pagerControllers['rfmInsightsTable'].render(true);
+        }
+    }
+
+    // Search and classification filter events
+    rfmColumnFilters.forEach(function (filter) {
+        filter.addEventListener('input', applyRfmColumnFilters);
+        filter.addEventListener('change', applyRfmColumnFilters);
+    });
+
+    // Sorting events
+    rfmSortFilters.forEach(function (filter) {
+
+        filter.addEventListener('change', function () {
+
+            // Clear other sorting selections
+            rfmSortFilters.forEach(function (otherFilter) {
+                if (otherFilter !== filter) {
+                    otherFilter.value = '';
+                }
+            });
+
+            applyRfmColumnFilters();
+        });
+    });
+
+    // Reset all RFM filters and sorting
+    // RFM RESET BUTTON
+    if (rfmResetButton) {
+        rfmResetButton.addEventListener('click', function () {
+
+            // Clear all column filters
+            rfmColumnFilters.forEach(function (filter) {
+                filter.value = '';
+            });
+
+            // Clear all sorting selections
+            rfmSortFilters.forEach(function (filter) {
+                filter.value = '';
+            });
+
+            // Restore original row order
+            rfmRows.sort(function (a, b) {
+                return Number(a.dataset.originalOrder) -
+                    Number(b.dataset.originalOrder);
+            });
+
+            rfmRows.forEach(function (row) {
+                rfmTbody.appendChild(row);
+            });
+
+            // Show all rows
+            rfmRows.forEach(function (row) {
+                row.dataset.filteredOut = '0';
+            });
+
+            // Refresh pagination and return to first page
             if (pagerControllers['rfmInsightsTable']) {
                 pagerControllers['rfmInsightsTable'].render(true);
             }
-        }
-
-        rfmSearchInput.addEventListener('input', filterRfmCustomers);
-
-        rfmValueFilter.addEventListener('change', filterRfmCustomers);
-
-        resetRfmButton.addEventListener('click', function () {
-            rfmSearchInput.value = '';
-            rfmValueFilter.value = 'all';
-
-            filterRfmCustomers();
         });
+    }
+    applyRfmColumnFilters();
+}
 
-        filterRfmCustomers();
+// ==========================================
+// CUSTOMER INTELLIGENCE DIRECTORY
+// SEARCH, SORTING AND RESET
+// ==========================================
+
+const resetButton = document.getElementById('resetFilters');
+
+const directoryTable = document.getElementById('customerDirectoryTable');
+const directoryBody = document.getElementById('customerDirectoryBody');
+
+const visibleCount = document.getElementById('visibleCustomerCount');
+const noResults = document.getElementById('noCustomerResults');
+
+if (directoryTable && directoryBody) {
+
+    const directoryRows = Array.from(
+        directoryBody.querySelectorAll('.customer-directory-row')
+    );
+
+    const directoryColumnFilters = Array.from(
+        directoryTable.querySelectorAll('.dir-column-filter')
+    );
+
+    const directorySortFilters = Array.from(
+        directoryTable.querySelectorAll('.dir-sort-filter')
+    );
+
+    const directoryCategoryFilters = Array.from(
+        directoryTable.querySelectorAll('.dir-category-filter')
+    );
+
+    // Active K-Means cluster selection
+    let activeClusterFilter = 'all';
+
+    // Save original row order
+    directoryRows.forEach(function (row, index) {
+        row.dataset.originalOrder = index;
+    });
+
+    // Get numeric values for sorting
+    function getDirectoryNumericValue(row, column) {
+
+        const cell = row.cells[column];
+
+        if (!cell) return 0;
+
+        const value = cell.textContent.trim();
+
+        return parseFloat(
+            value.replace(/[₹,\s]/g, '')
+        ) || 0;
     }
 
-
-    const searchInput = document.getElementById('customerSearch');
-    const valueFilter = document.getElementById('valueFilter');
-    const segmentFilter = document.getElementById('segmentFilter');
-    const clusterFilter = document.getElementById('clusterFilter');
-    const resetButton = document.getElementById('resetFilters');
-
-    const rows = document.querySelectorAll('.customer-directory-row');
-    const visibleCount = document.getElementById('visibleCustomerCount');
-    const noResults = document.getElementById('noCustomerResults');
+    // ==========================================
+    // FILTER AND SORT CUSTOMERS
+    // ==========================================
 
     function filterCustomers() {
-        const searchTerm = searchInput.value.trim().toLowerCase();
-        const selectedValue = valueFilter.value.toLowerCase();
-        const selectedSegment = segmentFilter.value.toLowerCase();
-        const selectedCluster = clusterFilter.value;
 
         let visible = 0;
 
-        rows.forEach(function (row) {
-            const name = row.dataset.name || '';
-            const customerId = row.dataset.id || '';
-            const value = row.dataset.value || '';
-            const segment = row.dataset.segment || '';
-            const cluster = row.dataset.cluster || '';
+        // Customer ID and Customer search
+        directoryRows.forEach(function (row) {
 
-            const matchesSearch =
-                name.includes(searchTerm) ||
-                customerId.includes(searchTerm);
+            let showRow = true;
 
-            const matchesValue =
-                selectedValue === 'all' || value === selectedValue;
+            directoryColumnFilters.forEach(function (filter) {
 
-            const matchesSegment =
-                selectedSegment === 'all' || segment === selectedSegment;
+                const column = Number(filter.dataset.column);
+                const searchTerm = filter.value.trim().toLowerCase();
 
-            const matchesCluster =
-                selectedCluster === 'all' || cluster === selectedCluster;
+                if (!searchTerm) return;
 
-            const showRow =
-                matchesSearch &&
-                matchesValue &&
-                matchesSegment &&
-                matchesCluster;
+                let cellText = '';
+
+                if (column === 0) {
+                    cellText = (row.dataset.id || '').toLowerCase();
+                }
+
+                if (column === 1) {
+                    cellText = (row.dataset.name || '').toLowerCase();
+                }
+
+                if (!cellText.includes(searchTerm)) {
+                    showRow = false;
+                }
+            });
+
+            // ==========================================
+            // RFM VALUE FILTER
+            // ==========================================
+
+            const selectedValue = directoryCategoryFilters.find(
+                filter => filter.dataset.filter === 'value'
+            )?.value || '';
+
+            if (
+                selectedValue &&
+                (row.dataset.value || '').trim().toLowerCase() !== selectedValue
+            ) {
+                showRow = false;
+            }
+
+            // ==========================================
+            // RELATIONSHIP SEGMENT FILTER
+            // ==========================================
+
+            const selectedSegment = directoryCategoryFilters.find(
+                filter => filter.dataset.filter === 'segment'
+            )?.value || '';
+
+            if (
+                selectedSegment &&
+                (row.dataset.segment || '').trim().toLowerCase() !== selectedSegment
+            ) {
+                showRow = false;
+            }
+
+            // ==========================================
+            // K-MEANS CLUSTER DROPDOWN FILTER
+            // ==========================================
+
+            const selectedCluster = directoryCategoryFilters.find(
+                filter => filter.dataset.filter === 'cluster'
+            )?.value || '';
+
+            if (
+                selectedCluster &&
+                (row.dataset.cluster || '').trim() !== selectedCluster
+            ) {
+                showRow = false;
+            }
+
+            // ==========================================
+            // K-MEANS CLUSTER CARD FILTER
+            // ==========================================
+
+            if (
+                activeClusterFilter !== 'all' &&
+                (row.dataset.cluster || '').trim() !== activeClusterFilter
+            ) {
+                showRow = false;
+            }
 
             row.dataset.filteredOut = showRow ? '0' : '1';
 
-            if (showRow) visible++;
+            if (showRow) {
+                visible++;
+            }
         });
 
-        visibleCount.textContent = visible;
+        // Update visible customer count
+        if (visibleCount) {
+            visibleCount.textContent = visible;
+        }
 
+        // ==========================================
+        // SEARCH PRIORITY + SORTING
+        // ==========================================
+
+        const activeSort = directorySortFilters.find(function (filter) {
+            return filter.value !== '';
+        });
+
+        const idSearch = (
+            directoryColumnFilters.find(f => f.dataset.column === '0')?.value || ''
+        ).trim().toLowerCase();
+
+        const nameSearch = (
+            directoryColumnFilters.find(f => f.dataset.column === '1')?.value || ''
+        ).trim().toLowerCase();
+
+        const hasSearchTerm = idSearch || nameSearch;
+
+        function getMatchPriority(text, term) {
+            if (!term) return 0;
+            if (text === term) return 0;
+            if (text.startsWith(term)) return 1;
+            if (text.includes(term)) return 2;
+            return 3;
+        }
+
+        if (activeSort || hasSearchTerm) {
+
+            const column = activeSort ? Number(activeSort.dataset.column) : -1;
+            const direction = activeSort ? activeSort.value : 'asc';
+
+            const sortedRows = [...directoryRows].sort(function (a, b) {
+
+                // Customer ID search priority
+                const idPriorityA = getMatchPriority(
+                    (a.dataset.id || '').trim().toLowerCase(),
+                    idSearch
+                );
+
+                const idPriorityB = getMatchPriority(
+                    (b.dataset.id || '').trim().toLowerCase(),
+                    idSearch
+                );
+
+                if (idPriorityA !== idPriorityB) {
+                    return idPriorityA - idPriorityB;
+                }
+
+                // Customer name search priority
+                const namePriorityA = getMatchPriority(
+                    (a.dataset.name || '').trim().toLowerCase(),
+                    nameSearch
+                );
+
+                const namePriorityB = getMatchPriority(
+                    (b.dataset.name || '').trim().toLowerCase(),
+                    nameSearch
+                );
+
+                if (namePriorityA !== namePriorityB) {
+                    return namePriorityA - namePriorityB;
+                }
+
+                // Preserve original order when no sorting is selected
+                if (!activeSort) {
+                    return Number(a.dataset.originalOrder) -
+                        Number(b.dataset.originalOrder);
+                }
+
+                // Numeric columns
+                if ([2, 3].includes(column)) {
+                    const valueA = getDirectoryNumericValue(a, column);
+                    const valueB = getDirectoryNumericValue(b, column);
+
+                    return direction === 'asc'
+                        ? valueA - valueB
+                        : valueB - valueA;
+                }
+
+                // Text columns
+                const valueA = a.cells[column]
+                    ? a.cells[column].textContent.trim()
+                    : '';
+
+                const valueB = b.cells[column]
+                    ? b.cells[column].textContent.trim()
+                    : '';
+
+                const comparison = valueA.localeCompare(
+                    valueB,
+                    undefined,
+                    { numeric: true, sensitivity: 'base' }
+                );
+
+                return direction === 'asc' ? comparison : -comparison;
+            });
+
+            sortedRows.forEach(function (row) {
+                directoryBody.appendChild(row);
+            });
+
+        } else {
+
+            const originalRows = [...directoryRows].sort(function (a, b) {
+                return Number(a.dataset.originalOrder) -
+                    Number(b.dataset.originalOrder);
+            });
+
+            originalRows.forEach(function (row) {
+                directoryBody.appendChild(row);
+            });
+        }
+
+        // No-results message
         if (noResults) {
             noResults.style.display = visible === 0 ? '' : 'none';
         }
 
+        // Refresh pagination
         if (pagerControllers['customerDirectoryTable']) {
             pagerControllers['customerDirectoryTable'].render(true);
         }
     }
 
-    searchInput.addEventListener('input', filterCustomers);
-    valueFilter.addEventListener('change', filterCustomers);
-    segmentFilter.addEventListener('change', filterCustomers);
-    clusterFilter.addEventListener('change', filterCustomers);
+    // ==========================================
+    // SEARCH EVENTS
+    // ==========================================
 
-    resetButton.addEventListener('click', function () {
-        searchInput.value = '';
-        valueFilter.value = 'all';
-        segmentFilter.value = 'all';
-        clusterFilter.value = 'all';
-        filterCustomers();
+    directoryColumnFilters.forEach(function (filter) {
+        filter.addEventListener('input', filterCustomers);
     });
 
-    // Make each K-Means profile card clickable.
+    // ==========================================
+    // CATEGORY FILTER EVENTS
+    // ==========================================
+
+    directoryCategoryFilters.forEach(function (filter) {
+        filter.addEventListener('change', filterCustomers);
+    });
+
+    // ==========================================
+    // SORTING EVENTS
+    // ==========================================
+
+    directorySortFilters.forEach(function (filter) {
+
+        filter.addEventListener('change', function () {
+
+            // Allow only one active sort at a time
+            directorySortFilters.forEach(function (otherFilter) {
+                if (otherFilter !== filter) {
+                    otherFilter.value = '';
+                }
+            });
+
+            filterCustomers();
+        });
+    });
+
+    // ==========================================
+    // DEFAULT SORT: CUSTOMER ID ASCENDING
+    // ==========================================
+
+    directorySortFilters.forEach(function (filter) {
+        filter.value = '';
+    });
+
+    const customerIdSort = directorySortFilters.find(function (filter) {
+        return filter.dataset.column === '0';
+    });
+
+    if (customerIdSort) {
+        customerIdSort.value = 'asc';
+    }
+
+    // ==========================================
+    // RESET BUTTON
+    // ==========================================
+
+    if (resetButton) {
+
+        resetButton.addEventListener('click', function () {
+
+            // Clear both search fields
+            directoryColumnFilters.forEach(function (filter) {
+                filter.value = '';
+            });
+
+            // Clear all sorting selections
+            directorySortFilters.forEach(function (filter) {
+                filter.value = '';
+            });
+
+            // Clear RFM, Relationship Segment and K-Means filters
+            directoryCategoryFilters.forEach(function (filter) {
+                filter.value = '';
+            });
+
+            // Restore Customer ID ascending
+            if (customerIdSort) {
+                customerIdSort.value = 'asc';
+            }
+
+            // Clear cluster selection
+            activeClusterFilter = 'all';
+
+            // Reapply default view
+            filterCustomers();
+        });
+    }
+
+    // ==========================================
+    // K-MEANS CLUSTER CARD FILTER INTEGRATION
+    // ==========================================
+
     document.querySelectorAll('.ci-clickable-cluster').forEach(function (card) {
 
         function selectCluster() {
+
             const clusterId = card.dataset.clusterFilter;
 
-            clusterFilter.value = clusterId;
+            if (clusterId === undefined || clusterId === '') {
+                return;
+            }
+
+            activeClusterFilter = clusterId;
+
             filterCustomers();
 
-            document.getElementById('customerDirectoryTable')
-                .scrollIntoView({
+            const directory = document.getElementById(
+                'customerDirectoryTable'
+            );
+
+            if (directory) {
+                directory.scrollIntoView({
                     behavior: 'smooth',
                     block: 'start'
                 });
+            }
         }
 
         card.addEventListener('click', selectCluster);
 
         card.addEventListener('keydown', function (event) {
+
             if (event.key === 'Enter' || event.key === ' ') {
                 event.preventDefault();
                 selectCluster();
@@ -1561,7 +3954,71 @@ function getEligibleRows() {
         });
     });
 
+    // ==========================================
+    // RULE-BASED SEGMENT CARD FILTER
+    // ==========================================
+
+    const relationshipSegmentFilter = directoryCategoryFilters.find(
+        filter => filter.dataset.filter === 'segment'
+    );
+
+    document.querySelectorAll('.ci-clickable-segment').forEach(function (card) {
+
+        function selectSegment() {
+
+            const segment = (card.dataset.segmentFilter || '')
+                .trim()
+                .toLowerCase();
+
+            if (!segment || !relationshipSegmentFilter) {
+                return;
+            }
+
+            // Select the matching Relationship Segment dropdown value.
+            relationshipSegmentFilter.value = segment;
+
+            // Clear any previously selected K-Means filter.
+            activeClusterFilter = 'all';
+
+            const clusterFilter = directoryCategoryFilters.find(
+                filter => filter.dataset.filter === 'cluster'
+            );
+
+            if (clusterFilter) {
+                clusterFilter.value = '';
+            }
+
+            // Apply the directory filters.
+            filterCustomers();
+
+            // Scroll to Customer Intelligence Directory.
+            const directory = document.getElementById('customerDirectoryTable');
+
+            if (directory) {
+                directory.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Mouse click
+        card.addEventListener('click', selectSegment);
+
+        // Keyboard support
+        card.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                selectSegment();
+            }
+        });
+
+    });
+
+    // Initial display
     filterCustomers();
+
+}
 });
 </script>
 </body>

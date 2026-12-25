@@ -51,6 +51,7 @@ from .models import (
     customer_details,
     service_management,
     quotation,
+    quotation_management,
     invoice,
     Product,
     Inventory_summary,
@@ -10968,12 +10969,83 @@ from .analytics.customer_intelligence.recommendation_adapter import (
 
 
 
-@login_required
-@role_required(['admin', 'branch_manager', 'sales'])
-def customer_intelligence(request):
+def _build_customer_intelligence_context():
 
     # 1. Build customer-level features
     customer_features = build_customer_features()
+
+    # Calculate cumulative quotation value for each customer.
+    # Duplicate records are identified by:
+    # Customer + Quotation Number + Date + Amount.
+
+    quotation_amounts_by_customer = {}
+    quotation_count_by_customer = {}
+    latest_quotation_date_by_customer = {}
+
+    seen_quotation_records = set()
+
+    customer_ids = [
+        customer["customer_id"]
+        for customer in customer_features
+    ]
+
+    quotations = quotation_management.objects.filter(
+        customer_id__in=customer_ids
+    ).values(
+        "id",
+        "customer_id",
+        "quotation_no",
+        "quotation_date",
+        "total_price_with_gst",
+    )
+
+    for quotation in quotations:
+        customer_id = quotation["customer_id"]
+        quotation_no = (quotation["quotation_no"] or "").strip()
+        quotation_date = quotation["quotation_date"]
+        amount = quotation["total_price_with_gst"]
+
+        if amount is None:
+            continue
+
+        amount = Decimal(str(amount))
+
+        # If quotation number exists, deduplicate using the agreed rule.
+        # If it is blank, keep each separate database record.
+        if quotation_no:
+            record_key = (
+                customer_id,
+                quotation_no,
+                quotation_date,
+                amount,
+            )
+        else:
+            record_key = (
+                customer_id,
+                "NO_QUOTATION_NUMBER",
+                quotation["id"],
+            )
+
+        if record_key in seen_quotation_records:
+            continue
+
+        seen_quotation_records.add(record_key)
+
+        quotation_count_by_customer[customer_id] = (
+            quotation_count_by_customer.get(customer_id, 0) + 1
+        )
+
+        if quotation_date:
+            previous_date = latest_quotation_date_by_customer.get(customer_id)
+
+            if previous_date is None or quotation_date > previous_date:
+                latest_quotation_date_by_customer[customer_id] = quotation_date
+
+        quotation_amounts_by_customer[customer_id] = (
+            quotation_amounts_by_customer.get(
+                customer_id, Decimal("0.00")
+            ) + amount
+        )
 
     # 2. Prepare transaction data for RFM
     transaction_features = {}
@@ -10992,7 +11064,9 @@ def customer_intelligence(request):
             frequency = invoice_count
 
         if frequency == 0:
-            continue
+            frequency = quotation_count_by_customer.get(
+                customer["customer_id"], 0
+            )
 
         # Recency: latest verified payment, completed service, or invoice date.
         activity_dates = [
@@ -11000,6 +11074,7 @@ def customer_intelligence(request):
             customer.get("latest_service_date"),
             customer.get("latest_invoice"),
             customer.get("latest_amc_date"),
+            latest_quotation_date_by_customer.get(customer["customer_id"]),
         ]
 
         activity_dates = [
@@ -11013,18 +11088,15 @@ def customer_intelligence(request):
 
         latest_activity = max(activity_dates)
 
-        # Monetary: prefer invoice billed value.
-        # Otherwise use completed service value.
-        # Keep the two sources separate to avoid possible double-counting.
-        invoice_value = float(customer.get("revenue", 0) or 0)
-        service_amount = float(customer.get("service_value", 0) or 0)
+        # Monetary: cumulative quotation value from CRM.
+        monetary = float(
+            quotation_amounts_by_customer.get(
+                customer["customer_id"],
+                Decimal("0.00"),
+            )
+        )
 
-        if invoice_value > 0:
-            monetary = invoice_value
-        elif service_amount > 0:
-            monetary = service_amount
-        else:
-            # Do not invent a monetary value when none is recorded.
+        if monetary <= 0:
             continue
 
         transaction_features[customer["customer_id"]] = {
@@ -11032,6 +11104,17 @@ def customer_intelligence(request):
             "latest_invoice": latest_activity,
             "monetary": monetary,
         }
+
+    # DEBUG: Check RFM input data
+    print("DEBUG - Customer features:", len(customer_features))
+    print("DEBUG - Transaction features:", len(transaction_features))
+
+    print(
+        "DEBUG - Transaction sample:",
+        list(transaction_features.items())[:3]
+        if isinstance(transaction_features, dict)
+        else transaction_features[:3]
+    )
 
     # 3. Calculate RFM and apply rule-based segmentation
     rfm_results = calculate_rfm(
@@ -11181,10 +11264,10 @@ def customer_intelligence(request):
             "transaction_count": customer.get("transaction_count", 0),
             "revenue": round(
                 float(
-                    (rfm or {}).get("monetary")
-                    or customer.get("revenue", 0)
-                    or customer.get("service_value", 0)
-                    or customer.get("amc_contract_value", 0)
+                    quotation_amounts_by_customer.get(
+                        customer_id,
+                        Decimal("0.00"),
+                    )
                 ),
                 2,
             ),
@@ -11220,30 +11303,28 @@ def customer_intelligence(request):
     # 9. Dashboard KPIs
     total_customers = len(customer_features)
 
-    customers_with_leads = sum(
-        1 for item in customer_features
-        if item.get("lead_count", 0) > 0
-    )
-
-    customers_with_business_activity = sum(
-        1 for item in customer_features
-        if (
-            item.get("transaction_count", 0) > 0
-            or item.get("payment_count", 0) > 0
-            or item.get("completed_service_count", 0) > 0
-            or item.get("amc_contract_count", 0) > 0
-        )
-    )
-
-    total_revenue = sum(
-        float(item.get("revenue", 0) or 0)
-        for item in customer_features
-    )
     # 10. Chart data
     rfm_counts = Counter(
         item.get("customer_value", "Unclassified")
         for item in rfm_results.values()
     )
+
+    # RFM KPI calculations
+    rfm_evaluated = (
+        rfm_counts.get("High Value", 0)
+        + rfm_counts.get("Medium Value", 0)
+        + rfm_counts.get("Low Value", 0)
+    )
+
+    rfm_not_evaluated = total_customers - rfm_evaluated
+
+    print("\n========== RFM KPI DEBUG ==========")
+    print("RFM results length:", len(rfm_results))
+    print("RFM counts:", dict(rfm_counts))
+    print("Total Customers:", total_customers)
+    print("RFM Evaluated:", rfm_evaluated)
+    print("RFM Not Evaluated:", rfm_not_evaluated)
+    print("==================================\n")
 
     rule_counts = Counter(
         item.get("segment", "Unclassified")
@@ -11266,7 +11347,7 @@ def customer_intelligence(request):
         for item in cluster_profiles
     ]
 
-        # 12. Customer segmentation descriptions
+    # 12. Customer segmentation descriptions
     segment_descriptions = {
         "High Value": {
             "description": (
@@ -11408,112 +11489,183 @@ def customer_intelligence(request):
         )
 
 
-        # Generate insights and actions using all three RFM dimensions.
 
-        if r_score <= 2 and f_score <= 2:
-            if m_score >= 4:
+        # Generate customer-specific insights and actions
+        # using individual R, F and M scores.
+
+        monetary_text = f"₹{float(monetary):,.2f}"
+
+        # ---------------- HIGH VALUE CUSTOMERS ----------------
+        if customer_value == "High Value":
+
+            if r_score >= 4 and f_score >= 4 and m_score >= 4:
+                insight = (
+                    "Customer demonstrates strong recent activity, "
+                    "frequent business interactions and high recorded "
+                    f"monetary value of {monetary_text}."
+                )
+                action = (
+                    "Prioritize customer retention and explore "
+                    "long-term business partnerships and additional offerings."
+                )
+
+            elif r_score <= 2 and m_score >= 4:
                 insight = (
                     f"Customer activity was last recorded {recency} days ago. "
-                    "Low recency and frequency scores indicate an inactive "
-                    "relationship, although the monetary contribution is "
-                    "relatively strong."
+                    "Despite strong monetary contribution, recent engagement "
+                    "is limited."
                 )
                 action = (
-                    "Prioritize customer re-engagement and explore opportunities "
-                    "to retain the customer's business."
+                    "Prioritize re-engagement and understand whether the "
+                    "customer has any upcoming business requirements."
                 )
+
+            elif r_score >= 4 and f_score <= 2:
+                insight = (
+                    "Customer has recent activity and strong monetary value, "
+                    "but relatively few recorded business interactions."
+                )
+                action = (
+                    "Encourage repeat business through personalised follow-ups "
+                    "and relevant service offerings."
+                )
+
+            elif r_score >= 4 and f_score >= 4 and m_score <= 3:
+                insight = (
+                    "Customer interacts frequently and has recent activity, "
+                    "but recorded monetary contribution has scope to increase."
+                )
+                action = (
+                    "Explore complementary services, suitable upgrades "
+                    "and opportunities to increase business value."
+                )
+
             else:
                 insight = (
-                    f"Customer activity was last recorded {recency} days ago. "
-                    "Low recency and frequency scores indicate limited recent "
-                    "engagement and repeat activity."
+                    f"Customer has a strong overall RFM classification with "
+                    f"a recorded monetary value of {monetary_text}. "
+                    "Some aspects of recent activity or transaction frequency "
+                    "could be strengthened."
                 )
                 action = (
-                    "Contact the customer, understand current requirements "
-                    "and explore opportunities to reactivate the relationship."
+                    "Maintain regular communication and identify opportunities "
+                    "to strengthen repeat business."
                 )
 
-        elif r_score >= 4 and f_score <= 2:
-            if m_score >= 4:
-                insight = (
-                    "Customer has relatively recent activity and strong "
-                    "monetary contribution, but limited recorded activity "
-                    "frequency."
-                )
-                action = (
-                    "Maintain contact and explore opportunities to encourage "
-                    "repeat business and additional services."
-                )
-            else:
-                insight = (
-                    "Customer has relatively recent activity but limited "
-                    "recorded frequency and monetary contribution."
-                )
-                action = (
-                    "Follow up to understand customer requirements and "
-                    "identify opportunities for further engagement."
-                )
-
-        elif r_score >= 4 and f_score >= 4:
-            if m_score >= 4:
-                insight = (
-                    "Customer demonstrates strong recency, frequency and "
-                    "monetary scores, indicating a highly engaged and "
-                    "valuable relationship."
-                )
-                action = (
-                    "Maintain the relationship, prioritize customer retention "
-                    "and explore cross-selling or upselling opportunities."
-                )
-            else:
-                insight = (
-                    "Customer demonstrates recent and frequent activity, "
-                    "although monetary contribution has scope to improve."
-                )
-                action = (
-                    "Strengthen the relationship and identify suitable "
-                    "additional products or services."
-                )
-
-        elif r_score <= 2 and m_score >= 4:
-            insight = (
-                f"Customer activity was last recorded {recency} days ago. "
-                "Despite a strong monetary score, recent engagement has "
-                "declined."
-            )
-            action = (
-                "Re-engage the customer and explore retention opportunities."
-            )
-
-        elif customer_value == "High Value":
-            insight = (
-                "Customer has a strong overall RFM classification, "
-                "with opportunities to maintain and strengthen engagement."
-            )
-            action = (
-                "Maintain regular engagement and explore additional "
-                "business opportunities."
-            )
-
+        # ---------------- MEDIUM VALUE CUSTOMERS ----------------
         elif customer_value == "Medium Value":
-            insight = (
-                "Customer has a moderate overall RFM profile, with scope "
-                "to improve recency, frequency or monetary contribution."
-            )
-            action = (
-                "Encourage repeat engagement and identify relevant "
-                "service or business opportunities."
-            )
 
+            if r_score >= 4 and f_score >= 4:
+                insight = (
+                    "Customer has recent and frequent business activity, "
+                    "but the overall monetary contribution is moderate."
+                )
+                action = (
+                    "Identify relevant additional services and opportunities "
+                    "to increase the value of future business."
+                )
+
+            elif r_score >= 4 and f_score <= 2:
+                insight = (
+                    f"Customer has recent activity recorded {recency} days ago, "
+                    "but limited transaction frequency and repeat engagement."
+                )
+                action = (
+                    "Follow up with the customer and encourage repeat "
+                    "business through relevant offerings."
+                )
+
+            elif r_score <= 2 and m_score >= 4:
+                insight = (
+                    f"Customer activity was last recorded {recency} days ago. "
+                    "Recorded monetary contribution is relatively strong, "
+                    "but recent engagement needs attention."
+                )
+                action = (
+                    "Reconnect with the customer and explore opportunities "
+                    "to maintain the existing business relationship."
+                )
+
+            elif r_score <= 2 and f_score <= 2:
+                insight = (
+                    f"Customer activity was last recorded {recency} days ago, "
+                    "with limited repeat interactions despite a medium "
+                    "overall RFM classification."
+                )
+                action = (
+                    "Review previous business interactions and initiate "
+                    "a follow-up to understand current requirements."
+                )
+
+            else:
+                insight = (
+                    f"Customer has a moderate RFM profile with "
+                    f"{frequency} recorded business interactions and "
+                    f"a monetary value of {monetary_text}."
+                )
+                action = (
+                    "Maintain customer engagement and explore opportunities "
+                    "to improve transaction frequency and business value."
+                )
+
+        # ---------------- LOW VALUE CUSTOMERS ----------------
         else:
-            insight = (
-                "Customer has a relatively low overall RFM profile, "
-                "indicating scope to improve customer engagement and value."
-            )
-            action = (
-                "Review customer history, understand current requirements "
-                "and identify suitable engagement opportunities."
-            )
+
+            if r_score <= 2 and f_score <= 2 and m_score <= 2:
+                insight = (
+                    f"Customer activity was last recorded {recency} days ago. "
+                    "Low scores across all three RFM dimensions indicate "
+                    "limited recent engagement, frequency and monetary value."
+                )
+                action = (
+                    "Initiate customer re-engagement and understand whether "
+                    "there are opportunities to restart business interactions."
+                )
+
+            elif r_score >= 4 and f_score <= 2:
+                insight = (
+                    "Customer has relatively recent activity, but limited "
+                    "transaction frequency and recorded monetary contribution."
+                )
+                action = (
+                    "Follow up to understand current requirements and "
+                    "encourage additional business interactions."
+                )
+
+            elif r_score <= 2 and f_score >= 4:
+                insight = (
+                    f"Customer activity was last recorded {recency} days ago. "
+                    "Previous transaction frequency is relatively strong, "
+                    "but recent engagement is limited."
+                )
+                action = (
+                    "Reconnect with the customer and explore opportunities "
+                    "to resume regular business activity."
+                )
+
+            elif m_score >= 4:
+                insight = (
+                    f"Customer has a relatively strong recorded monetary "
+                    f"value of {monetary_text}, but the overall RFM "
+                    "classification is low due to weaker performance "
+                    "in other dimensions."
+                )
+                action = (
+                    "Review the customer's previous business activity "
+                    "and prioritise suitable retention opportunities."
+                )
+
+            else:
+                insight = (
+                    f"Customer has {frequency} recorded business interactions "
+                    f"and a monetary value of {monetary_text}, indicating "
+                    "scope to improve the overall customer relationship."
+                )
+                action = (
+                    "Understand customer requirements and identify suitable "
+                    "services to encourage further business engagement."
+                )
+
 
         rfm_insights.append({
             "customer_id": customer_id,
@@ -11533,9 +11685,8 @@ def customer_intelligence(request):
     # 15. Send data to dashboard
     context = {
         "total_customers": total_customers,
-        "customers_with_leads": customers_with_leads,
-        "customers_with_business_activity": customers_with_business_activity,
-        "total_revenue": total_revenue,
+        "rfm_evaluated": rfm_evaluated,
+        "rfm_not_evaluated": rfm_not_evaluated,
 
         "rfm_labels": json.dumps(rfm_labels),
         "rfm_values": json.dumps(rfm_values),
@@ -11560,10 +11711,25 @@ def customer_intelligence(request):
         "customer_directory": customer_directory,
 
         "best_k": best_k,
-        "rfm_customer_count": len(rfm_results),
+        "rfm_customer_count": rfm_evaluated,
     }
 
+    return context
+
+@login_required
+@role_required(['admin', 'branch_manager', 'sales'])
+def customer_intelligence(request):
+
+    context = _build_customer_intelligence_context()
+
+    print("\n========== FRESH KPI DEBUG ==========")
+    print("Total Customers:", context.get("total_customers"))
+    print("RFM Evaluated:", context.get("rfm_evaluated"))
+    print("RFM Not Evaluated:", context.get("rfm_not_evaluated"))
+    print("=====================================\n")
+
     return render(request, "customer_intelligence.html", context)
+
 # Ensure C:\Projects\teim_crm\ml is importable
 ML_DIR = Path(__file__).resolve().parent.parent / "ml"
 if str(ML_DIR) not in sys.path:
