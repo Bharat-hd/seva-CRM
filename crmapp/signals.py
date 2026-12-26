@@ -1,4 +1,5 @@
 # signals.py
+import logging
 import requests
 from django.db.models.signals import post_save, m2m_changed,  pre_delete
 from django.dispatch import receiver, Signal
@@ -6,6 +7,8 @@ from django.db import transaction
 from django.contrib.auth.models import User
 from .models import UserProfile, TechWorkList, TechnicianProfile, service_management,WorkAllocation,MessageTemplates, SalesPerson,lead_management
 from crmapp.tasks import send_email_task  # , send_whatsapp_task
+
+logger = logging.getLogger(__name__)
 
 
 @receiver(post_save, sender=User)
@@ -117,14 +120,21 @@ def send_service_scheduled_email(sender, service_id, created, **kwargs):
                 "Service Appointment Updated – Seva Facility Services"
             )
 
-            send_email_task.delay(
-                subject,
-                email_body,
-                recipient=customer.primaryemail,
-                attachment_path=None,
-                attachment_name=None,
-            )
-            print("📧 Email queued for:", customer.primaryemail)
+            try:
+                send_email_task.delay(
+                    subject,
+                    email_body,
+                    recipient=customer.primaryemail,
+                    attachment_path=None,
+                    attachment_name=None,
+                )
+                print("📧 Email queued for:", customer.primaryemail)
+            except Exception as exc:
+                logger.warning(
+                    "Could not queue service scheduled email for %s (broker unavailable?): %s",
+                    customer.primaryemail,
+                    exc,
+                )
 
     # ------------------- WhatsApp -------------------
     # if customer.primarycontact:

@@ -2275,7 +2275,6 @@ from django.http import HttpResponse
 from django.template.loader import render_to_string
 from django.shortcuts import get_object_or_404
 from django.contrib.auth.decorators import login_required
-from weasyprint import HTML
 
 from .models import DeliveryChallan
 from .utils import get_destination_details
@@ -2302,6 +2301,8 @@ def dc_pdf_view(request, pk):
     )
 
     # Generate PDF (IMPORTANT: base_url)
+    from weasyprint import HTML
+
     pdf_file = HTML(
         string=html_string,
         base_url=request.build_absolute_uri('/')

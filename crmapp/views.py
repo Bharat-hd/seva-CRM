@@ -7792,12 +7792,6 @@ def complete_work(request, work_id):
     # 🔍 Get related work
     work_allocation = tech_work.work.first()
 
-    # ✅ 👉 YAHI ADD KIYA HAI
-    if work_allocation and work_allocation.service:
-        if not work_allocation.service.is_approved:
-            messages.error(request, "Service not approved yet.")
-            return redirect('technician_dashboard')
-
     if request.method == 'POST':
         # Get related work object (WorkAllocation)
         work_allocation = tech_work.work.first()  # Assuming only 1 work per tech_work
@@ -10565,7 +10559,6 @@ from dateutil.relativedelta import relativedelta
 from django.shortcuts import get_object_or_404
 from django.http import HttpResponse
 from django.template.loader import render_to_string
-from weasyprint import HTML
 
 from crmapp.models import (
     service_management,
@@ -10913,6 +10906,8 @@ def work_order_pdf(request, service_id):
     )
 
     base_url = request.build_absolute_uri("/") if hasattr(request, "build_absolute_uri") else "/"
+
+    from weasyprint import HTML
 
     pdf = HTML(
         string=html,

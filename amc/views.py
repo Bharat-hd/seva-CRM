@@ -170,15 +170,6 @@ def amc_detail(request, pk):
 
         technicians = visit.technicians.all()
 
-        schedule = AMCServiceSchedule.objects.filter(
-            amc=amc,
-            service_date=visit.service_date
-        ).first()
-
-        if not schedule or not schedule.is_approved:
-            messages.warning(request, "AMC service is not approved.")
-            return redirect("amc:detail", amc.id)
-
         service = service_management.objects.create(
             customer=amc.customer,
             branch=amc.branch,
@@ -186,7 +177,7 @@ def amc_detail(request, pk):
             service_date=visit.service_date,
             contract_type="AMC",
             gps_location=amc.default_gps_location,
-            is_approved=schedule.is_approved
+            is_approved=True
         )
 
         work = WorkAllocation.objects.create(

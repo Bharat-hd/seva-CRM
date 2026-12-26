@@ -297,7 +297,7 @@
     /* Pastel KPI Grid */
     .qp-kpi-grid {
         display: grid;
-        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-template-columns: repeat(5, minmax(0, 1fr));
         gap: 14px;
         margin-bottom: 18px;
     }
@@ -960,15 +960,6 @@
             </div>
             <div class="qp-kpi-value">{{ total_quotations }}</div>
             <div class="qp-kpi-sub">{{ latest_quotations }} latest active versions</div>
-        </div>
-
-        <div class="qp-kpi-card qp-kpi-sky">
-            <div class="qp-kpi-top">
-                <span class="qp-kpi-label">Pending Pipeline</span>
-                <span class="qp-kpi-icon qp-ic-sky"><i class="fa-solid fa-indian-rupee-sign"></i></span>
-            </div>
-            <div class="qp-kpi-value">₹{{ total_pending_value|floatformat:2 }}</div>
-            <div class="qp-kpi-sub">{{ pending_quotations }} open latest quotations</div>
         </div>
 
         <div class="qp-kpi-card qp-kpi-rose">

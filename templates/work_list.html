@@ -515,21 +515,12 @@
                                             {{ tech_work.status }}
                                             <div class="btn-container">
                                                 {% if tech_work.status == 'Pending' %}
-
-                                                    {% if work.service.is_approved %}
-                                                        <form action="{% url 'complete_work' tech_work.id %}" method="get">
-                                                            <button style="width: 110px;font-size: 12px;" type="submit"
-                                                                class="btn btn-sm btn-success">
-                                                                Complete Work
-                                                            </button>
-                                                        </form>
-                                                    {% else %}
-                                                        <button style="width: 110px;font-size: 12px;"
-                                                            class="btn btn-sm btn-secondary" disabled>
-                                                            Waiting Approval
+                                                    <form action="{% url 'complete_work' tech_work.id %}" method="get">
+                                                        <button style="width: 110px;font-size: 12px;" type="submit"
+                                                            class="btn btn-sm btn-success">
+                                                            Complete Work
                                                         </button>
-                                                    {% endif %}
-
+                                                    </form>
                                                 {% endif %}
                                             </div>
                                         </td>

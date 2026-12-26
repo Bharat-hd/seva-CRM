@@ -16,6 +16,19 @@ import os
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+# Ensure WeasyPrint can locate GTK DLLs on Windows when installed in a non-default path.
+if os.name == 'nt' and not os.environ.get('WEASYPRINT_DLL_DIRECTORIES'):
+    _gtk_bin_candidates = (
+        r'C:\msys64\ucrt64\bin',
+        r'C:\msys64\mingw64\bin',
+        r'C:\Program Files\GTK3-Runtime Win64\bin',
+        r'C:\Program Files\GTK-for-Windows-Runtime-Environment-Installer-master'
+        r'\GTK-for-Windows-Runtime-Environment-Installer-master\gtk-nsis-pack\bin',
+    )
+    _existing_gtk_dirs = [p for p in _gtk_bin_candidates if os.path.isdir(p)]
+    if _existing_gtk_dirs:
+        os.environ['WEASYPRINT_DLL_DIRECTORIES'] = ';'.join(_existing_gtk_dirs)
+
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.0/howto/deployment/checklist/

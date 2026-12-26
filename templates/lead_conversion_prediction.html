@@ -289,21 +289,16 @@
         font-weight: 500;
     }
 
-    /* 3-Chart Grid */
+    /* 2-Chart Grid */
     .lc-charts-grid {
         display: grid;
-        grid-template-columns: 1fr 1.15fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 16px;
         margin-bottom: 18px;
     }
 
-    @media (max-width: 1200px) {
-        .lc-charts-grid { grid-template-columns: 1fr 1fr; }
-        .lc-chart-span { grid-column: span 2; }
-    }
     @media (max-width: 768px) {
         .lc-charts-grid { grid-template-columns: 1fr; }
-        .lc-chart-span { grid-column: span 1; }
     }
 
     .lc-card {
@@ -791,7 +786,7 @@
         </div>
     </div>
 
-    <!-- 3 Proper Interactive Pastel Charts -->
+    <!-- 2 Proper Interactive Pastel Charts -->
     <div class="lc-charts-grid">
         <!-- Chart 1: Outcome Status Breakdown -->
         <div class="lc-card">
@@ -830,22 +825,6 @@
                         <canvas id="lcMixChart"></canvas>
                     </div>
                     <div class="lc-legend-list" id="lcMixLegend"></div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Chart 3: Leads by Stage -->
-        <div class="lc-card lc-chart-span">
-            <div class="lc-card-head">
-                <div>
-                    <h2 class="lc-card-title"><i class="fa-solid fa-chart-column" style="color:#0284c7;"></i> Leads by Pipeline Stage</h2>
-                    <p class="lc-card-subtitle">Count of leads across follow-up stages</p>
-                </div>
-                <span class="badge rounded-pill" style="background:#f0f9ff;color:#0369a1;border:1px solid #bae6fd;">Live Stages</span>
-            </div>
-            <div class="lc-chart-body">
-                <div class="lc-canvas-rect">
-                    <canvas id="lcStageChart"></canvas>
                 </div>
             </div>
         </div>
@@ -937,7 +916,6 @@
                         <th>Lead</th>
                         <th>Source</th>
                         <th>Segment</th>
-                        <th>Stage</th>
                         <th>Enquiry Date</th>
                         <th>Lead Status</th>
                         <th>Conversion Probability</th>
@@ -963,7 +941,6 @@
                             </span>
                         </td>
                         <td>{{ item.lead.customersegment|default:'&mdash;' }}</td>
-                        <td><span class="lc-stage-pill">Stage {{ item.lead.stage|default:0 }}</span></td>
                         <td>
                             <div class="fw-medium">{{ item.lead.enquirydate|date:'d M Y'|default:'&mdash;' }}</div>
                             {% if item.age_days != None %}
@@ -1011,7 +988,7 @@
                         </td>
                     </tr>
                     <tr id="lc-detail-{{ forloop.counter }}" class="lc-detail-drawer" style="display: none;">
-                        <td colspan="9">
+                        <td colspan="8">
                             <div class="lc-detail-box">
                                 <span><strong>Category:</strong> {{ item.lead.maincategory|default:"&mdash;" }} / {{ item.lead.subcategory|default:"&mdash;" }}</span>
                                 <span><strong>Follow-ups Recorded:</strong> {{ item.followup_count }}</span>
@@ -1049,7 +1026,7 @@
                     </tr>
                 {% empty %}
                     <tr>
-                        <td colspan="9" class="text-center text-muted py-5">No leads match your current filters.</td>
+                        <td colspan="8" class="text-center text-muted py-5">No leads match your current filters.</td>
                     </tr>
                 {% endfor %}
                 </tbody>
@@ -1212,40 +1189,6 @@ document.addEventListener('DOMContentLoaded', function () {
             renderMix(this.getAttribute('data-mix'));
         });
     });
-
-    // 3. Stage Distribution Bar Chart
-    const stageCanvas = document.getElementById('lcStageChart');
-    if (stageCanvas && payload.stageLabels.length > 0) {
-        new Chart(stageCanvas, {
-            type: 'bar',
-            data: {
-                labels: payload.stageLabels,
-                datasets: [{
-                    label: 'Leads',
-                    data: payload.stageCounts,
-                    backgroundColor: ['#93c5fd', '#a5b4fc', '#86efac', '#fde68a', '#fbcfe8'],
-                    borderRadius: 8,
-                    maxBarThickness: 42
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: { legend: { display: false } },
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        grid: { color: '#f1f5f9' },
-                        ticks: { stepSize: 1, precision: 0, color: '#64748b' }
-                    },
-                    x: {
-                        grid: { display: false },
-                        ticks: { color: '#334155', font: { weight: '600', size: 11 } }
-                    }
-                }
-            }
-        });
-    }
 });
 </script>
 </body>
